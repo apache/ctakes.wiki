@@ -15,7 +15,7 @@ All -res modules have been removed.\
 Files that are meant to be edited by the user have been moved to the [ctakes-user-resources](https://github.com/apache/ctakes/tree/main/ctakes-user-resources) for binary builds, or \
 applicable ctakes-{module}/src/user/resources/ locations within the source code.  
 e.g. [ctakes-core/src/user/resources/](https://github.com/apache/ctakes/tree/main/ctakes-core/src/user/resources/)\
-**ctakes-dict-lookup** has been depreciated 
+**ctakes-dict-lookup** has been deprecated 
 
 New Collection Readers:
 

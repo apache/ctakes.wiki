@@ -41,7 +41,7 @@
 > $\textcolor{gray}{\textsf{\\# }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](auto/modules/ctakes-pbj.md#Pbj-Starter)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Start another instance of cTAKES, running the pipeline in StartAllExample\\_end.piper }}$<br>
@@ -49,7 +49,7 @@
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](auto/modules/ctakes-core.md#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -58,12 +58,12 @@
 > <br>
 > $\textcolor{gray}{\textsf{// pip the cnlp\\_transformers project and its dependencies. }}$<br>
 > $\textcolor{gray}{\textsf{//add PythonRunner Command="-m pip install resources/org/apache/ctakes/examples/ctakes\\_cnlpt\\_py/" Wait=yes }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonPipper](auto/modules/ctakes-core.md#PythonPipper) $\textcolor{purple}{\textsf{PipPackage}}$= $\textcolor{violet}{\textsf{"resources/org/apache/ctakes/examples/ctakes_cnlpt_py/"}}$ $\textcolor{purple}{\textsf{Wait}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonPipper](ctakes-core#PythonPipper) $\textcolor{purple}{\textsf{PipPackage}}$= $\textcolor{violet}{\textsf{"resources/org/apache/ctakes/examples/ctakes_cnlpt_py/"}}$ $\textcolor{purple}{\textsf{Wait}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
 > $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
 > $\textcolor{gray}{\textsf{// TODO: Right now cnlpt isn't using --output\\_dir.  Need to figure out why. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](auto/modules/ctakes-core.md#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ ctakes_cnlpt.negation_pipeline --receive_queue JavaToPy --send_queue PyToJava --output_dir $OutputDirectory" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{negation_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ ctakes_cnlpt.negation_pipeline --receive_queue JavaToPy --send_queue PyToJava --output_dir $OutputDirectory" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{negation_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -71,11 +71,11 @@
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](auto/modules/ctakes-core.md#Default-Tokenizer-Pipeline)<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](auto/modules/ctakes-dictionary-lookup-fast.md#Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](auto/modules/ctakes-pbj.md#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 </details>
 
 
