@@ -12,17 +12,17 @@ Apache ActiveMQ Message Broker combined with DKPro Cassis became apparent as the
 
 # How It Works
 
-![](images/step_1.png)
+![alt text](images/step_1)
 
-![](images/step_2.png)
+![alt text](images/step_2.png)
 
-![](images/step_3.png)
+![alt text](images/step_3.png)
 
-![](images/step_4.png)
+![alt text](images/step_4.png)
 
 # Other configuration 
 
-![](images/other_configs.png)
+![alt text](images/other_configs.png)
 
 
 
