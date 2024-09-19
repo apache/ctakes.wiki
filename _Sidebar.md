@@ -68,7 +68,7 @@
 ### Python Bridge to Java
 
 - [ctakes-pbj](ctakes-pbj)
-- Python COMPONENTS
+- [pbj_component](Python+COMPONENTS)
 - [examples](ctakes+pbj+and+ctakes+cnlpt+examples)
 
 ### General
