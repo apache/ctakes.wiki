@@ -25,7 +25,7 @@
 - PLACEHOLDER
 ### Code Modules
 
-- [ctakes-assertion](auto/modules/ctakes-assertion.md)
+- [ctakes-assertion](ctakes-assertion.md)
 - [ctakes-chunker](auto/modules/ctakes-chunker.md)
 - [ctakes-clinical-pipeline](auto/modules/ctakes-clinical-pipeline.md)
 - [ctakes-constituency-parser](auto/modules/ctakes-constituency-parser.md)
