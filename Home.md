@@ -3,6 +3,10 @@
 ## Introduction
 
 
+[ctakes-fake-dash](ctakes-fake.md)
+
+[ctakesFake](ctakesFake.md)
+
 The Apache™ clinical Text Analysis and Knowledge Extraction System (cTAKES™) focuses on extracting knowledge
 from clinical text through Natural Language Processing (NLP) techniques.
 
