@@ -8,14 +8,14 @@ Step-by-step guide
 Before or while using the Simple Pipeline Fabricator GUI, reference the [information on Piper Files](https://github.com/apache/ctakes/wiki/Piper+Files)
 
 1.  From a command-line in the cTAKES root directory, execute: `bin/runPiperCreator` 
-    ![](images/PiperPreScan.jpg)
+    ![](../../images/PiperPreScan.jpg)
 2.  Click **Scan** to allow the tool to discover all pipeline components (Pipe Bits) available to cTAKES. The scan may take several seconds.  
-    ![](images/PiperEmpty.jpg)
+    ![](../../images/PiperEmpty.jpg)
 3.  Select a **Pipe Bit** on the left. Information on the Pipe Bit will be displayed in the center pane.
 4.  Select a **Parameter Name** in the center table. Information on the Parameter will be displayed below the table.
 5.  Enter a **Value** in the table for any parameter that requires one. An 'open file' button makes file selection easy.
 6.  Click **Add** when all parameter requirements are met. The Pipe Bit will be added to the piper file on the right.  
-    ![](images/ReaderAdded.jpg)
+    ![](../../images/ReaderAdded.jpg)
 7.  Continue to **Add** pipe bits in order to create your pipeline.
 8.  Click **Validate** at any time. A valid piper will activate the run button.
 9.  Click **Save** to save your piper file for future use.
@@ -37,7 +37,7 @@ Lines added by the tool are verbose. You can manually edit or rearrange them to 
 
 Occasionally **Validate** will "time out" - there will be a message in the bottom log panel. Click **Validate** again.
 
-![](images/DataTypes.jpg)
+![](../../images/DataTypes.jpg)
 ------------------------------------------------------------------------------------------------------------
 
 General datatypes and their associated icons in the **Available Pipe Bit** list

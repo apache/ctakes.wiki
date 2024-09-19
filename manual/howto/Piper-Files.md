@@ -4,7 +4,7 @@ There are four methods available to create custom pipelines.
 
 1.  [XML Descriptor files](http://uima.apache.org/downloads/releaseDocs/2.2.2-incubating/docs/html/tutorials_and_users_guides/tutorials_and_users_guides.html#ugr.tug.aae.creating_xml_descriptor) are the original method used to create pipelines in [Apache UIMA™](https://uima.apache.org/). Though self-descriptive, they are verbose and error prone.
 2.  [uimaFIT](https://uima.apache.org/uimafit.html)™ enables creation of pipelines through Java code. This greatly simplifies unit testing and experimentation.
-3.  The [PipelineBuilder](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PipelineBuilder.java) class in [ctakes-core](auto/modules/ctakes-core.md) is a facade for uimaFIT™ factories and objects.
+3.  The [PipelineBuilder](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PipelineBuilder.java) class in [ctakes-core](../../auto/modules/ctakes-core.md) is a facade for uimaFIT™ factories and objects.
    
 4.  Piper files are a modern equivalent of the XML descriptor files. Piper files list basic commands and parameters in a flat format.
 
@@ -47,7 +47,7 @@ Step-by-step guide
    
     ![Use of cli](https://cwiki.apache.org/confluence/download/attachments/69405901/Use%20of%20cli.png?version=2&modificationDate=1492203602000&api=v2)
    
-    **\* cli** can only be used with the [PiperFileRunner](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PiperFileRunner.java) class, the [bin/runPiperFile](https://github.com/apache/ctakes/blob/main/ctakes-distribution/src/main/bin/RunPiperFile.sh) script or the [Piper File Submitter](Piper-File-Submitter) GUI.  
+    **\* cli** can only be used with the [PiperFileRunner](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PiperFileRunner.java) class, the [bin/runPiperFile](https://github.com/apache/ctakes/blob/main/ctakes-distribution/src/main/bin/RunPiperFile.sh) script or the [Piper File Submitter](../tools/Piper-File-Submitter.md) GUI.  
     \* Reserved parameters unavailable for **cli** are listed in Table 3.
    
 9.  **addDescription** is a special type of add that utilizes a component's static `addDescription(..)` method.
@@ -66,7 +66,7 @@ Step-by-step guide
    
 3.  There are examples of piper file use in the ctakes-examples module.
    
-4.  A piper file can also be loaded and run by the [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator) GUI and the [Piper File Submitter](Piper-File-Submitter) GUI.
+4.  A piper file can also be loaded and run by the [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator) GUI and the [Piper File Submitter](../tools/Piper-File-Submitter.md) GUI.
 
 This wiki contains a list of [standard piper files distributed with cTAKES](Piper+File+List).
 

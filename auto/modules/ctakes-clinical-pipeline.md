@@ -45,20 +45,20 @@ No available configuration parameters.
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{WriteBanner}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker.md#Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast.md#Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion.md#Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Log run time stats and completion }}$<br>
 > $\textcolor{green}{\textsf{addLast}}$ $\textcolor{blue}{\textsf{util.log.FinishedLogger}}$<br>
@@ -75,20 +75,20 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [FullTokenizerPipeline](ctakes-core.md#Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [FullTokenizerPipeline](ctakes-core#Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker.md#Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast.md#Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion.md#Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
 </details>
 
 
@@ -104,20 +104,20 @@ No available configuration parameters.
 > threads 3<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultTokenizerPipeline](ctakes-core.md#Ts-Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultTokenizerPipeline](ctakes-core#Ts-Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker.md#Ts-Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker#Ts-Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDictionarySubPipe](ctakes-dictionary-lookup-fast.md#Ts-Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsDictionarySubPipe](ctakes-dictionary-lookup-fast#Ts-Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsAttributeCleartkSubPipe](ctakes-assertion.md#Ts-Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsAttributeCleartkSubPipe](ctakes-assertion#Ts-Attribute-Cleartk-Sub-Pipe)<br>
 </details>
 
 
@@ -133,20 +133,20 @@ No available configuration parameters.
 > threads 3<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core.md#Ts-Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker.md#Ts-Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker#Ts-Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDictionarySubPipe](ctakes-dictionary-lookup-fast.md#Ts-Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsDictionarySubPipe](ctakes-dictionary-lookup-fast#Ts-Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsAttributeCleartkSubPipe](ctakes-assertion.md#Ts-Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsAttributeCleartkSubPipe](ctakes-assertion#Ts-Attribute-Cleartk-Sub-Pipe)<br>
 </details>
 
 

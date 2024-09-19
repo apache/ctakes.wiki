@@ -40,7 +40,7 @@ $ mvn -version
 ```
 3. A license for the [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html)
    is required to use the named entity recognition module (dictionary lookup) with the default dictionary.
-4. **Python 3** is required to use cTAKES [Python Bridge to Java (PBJ)](https://github.com/apache/ctakes/wiki/pbj_intro).
+4. **Python 3** is required to use cTAKES [Python Bridge to Java (PBJ)](ctakes-pbj).
    Run this to command to check your Python version:
 ```
 $ python -V

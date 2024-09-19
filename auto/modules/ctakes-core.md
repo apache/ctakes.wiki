@@ -1225,9 +1225,9 @@ No available configuration parameters.
 
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small tokenization pipeline. }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [SimpleSegmentAnnotator](ctakes-core.md#Single-Sectionizer)<br>
-> $\textcolor{green}{\textsf{add}}$ [SentenceDetector](ctakes-core.md#Sentence-Detector)<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core.md#PTB-Tokenizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [SimpleSegmentAnnotator](ctakes-core#Single-Sectionizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [SentenceDetector](ctakes-core#Sentence-Detector)<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core#PTB-Tokenizer)<br>
 </details>
 
 
@@ -1240,27 +1240,27 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small tokenization pipeline with sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Annotate sections by known regex }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [BsvRegexSectionizer](ctakes-core.md#Regex-Sectionizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [BsvRegexSectionizer](ctakes-core#Regex-Sectionizer)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// The sentence detector needs our custom model path, otherwise default values are used. }}$<br>
 > $\textcolor{gray}{\textsf{//add SentenceDetectorAnnotatorBIO classifierJarPath=/org/apache/ctakes/core/models/sentdetect/model.jar }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// The SentenceDetectorAnnotatorBIO is a "lumper" that works well for notes in which end of line does not indicate a sentence. }}$<br>
 > $\textcolor{gray}{\textsf{// If that is not your case, then you may get better results using the more standard SentenceDetector }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SentenceDetector](ctakes-core.md#Sentence-Detector)<br>
+> $\textcolor{green}{\textsf{add}}$ [SentenceDetector](ctakes-core#Sentence-Detector)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// By default, paragraphs are parsed using empty lines as separators and Part \\#: }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ParagraphAnnotator](ctakes-core.md#Paragraph-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ParagraphAnnotator](ctakes-core#Paragraph-Annotator)<br>
 > $\textcolor{gray}{\textsf{// Fix sentences so that no sentence spans across two or more paragraphs. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ParagraphSentenceFixer](ctakes-core.md#Paragraph-Sentence-Splitter)<br>
+> $\textcolor{green}{\textsf{add}}$ [ParagraphSentenceFixer](ctakes-core#Paragraph-Sentence-Splitter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use regular expressions created for the Pitt notes to discover formatted lists and tables. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ListAnnotator](ctakes-core.md#List-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ListAnnotator](ctakes-core#List-Annotator)<br>
 > $\textcolor{gray}{\textsf{// Fix sentences so that no sentence spans across two or more list entries. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ListSentenceFixer](ctakes-core.md#List-Sentence-Splitter)<br>
+> $\textcolor{green}{\textsf{add}}$ [ListSentenceFixer](ctakes-core#List-Sentence-Splitter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core.md#PTB-Tokenizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core#PTB-Tokenizer)<br>
 </details>
 
 
@@ -1272,9 +1272,9 @@ No available configuration parameters.
 
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small thread-safe tokenization pipeline. }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [SimpleSegmentAnnotator](ctakes-core.md#Single-Sectionizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [SimpleSegmentAnnotator](ctakes-core#Single-Sectionizer)<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeSentenceDetector}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core.md#PTB-Tokenizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core#PTB-Tokenizer)<br>
 </details>
 
 
@@ -1287,7 +1287,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small thread-safe tokenization pipeline with sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Annotate sections by known regex }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [BsvRegexSectionizer](ctakes-core.md#Regex-Sectionizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [BsvRegexSectionizer](ctakes-core#Regex-Sectionizer)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// The sentence detector needs our custom model path, otherwise default values are used. }}$<br>
 > $\textcolor{gray}{\textsf{//add concurrent.ThreadSafeSentenceDetectorBio classifierJarPath=/org/apache/ctakes/core/models/sentdetect/model.jar }}$<br>
@@ -1297,17 +1297,17 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeSentenceDetector}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// By default, paragraphs are parsed using empty lines as separators and Part \\#: }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ParagraphAnnotator](ctakes-core.md#Paragraph-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ParagraphAnnotator](ctakes-core#Paragraph-Annotator)<br>
 > $\textcolor{gray}{\textsf{// Fix sentences so that no sentence spans across two or more paragraphs. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ParagraphSentenceFixer](ctakes-core.md#Paragraph-Sentence-Splitter)<br>
+> $\textcolor{green}{\textsf{add}}$ [ParagraphSentenceFixer](ctakes-core#Paragraph-Sentence-Splitter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use regular expressions created for the Pitt notes to discover formatted lists and tables. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ListAnnotator](ctakes-core.md#List-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ListAnnotator](ctakes-core#List-Annotator)<br>
 > $\textcolor{gray}{\textsf{// Fix sentences so that no sentence spans across two or more list entries. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ListSentenceFixer](ctakes-core.md#List-Sentence-Splitter)<br>
+> $\textcolor{green}{\textsf{add}}$ [ListSentenceFixer](ctakes-core#List-Sentence-Splitter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core.md#PTB-Tokenizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenizerAnnotatorPTB](ctakes-core#PTB-Tokenizer)<br>
 </details>
 
 
