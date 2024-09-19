@@ -1,4 +1,4 @@
-The default configuration of [Dictionary Lookup](/confluence/display/CTAKES/cTAKES+4.0+-+Fast+Dictionary+Lookup) uses an hsqldb database containing terms and normalized codes ([CUI](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html)s).  Dictionary databases containing typically desired information from the [UMLS](https://www.nlm.nih.gov/research/umls/) are available at [sourceforge](https://sourceforge.net/projects/ctakesresources/files/) .
+The default configuration of [Dictionary Lookup](ctakes-dictionary-lookup-fast) uses an hsqldb database containing terms and normalized codes ([CUI](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html)s).  Dictionary databases containing typically desired information from the [UMLS](https://www.nlm.nih.gov/research/umls/) are available at [sourceforge](https://sourceforge.net/projects/ctakesresources/files/) .
 
 However, there may be cases for which the standard dictionaries are not applicable.  For this reason, cTAKES has a GUI that can assist in the creation of custom dictionaries.  The GUI currently only allows the most basic customization: Desired [source vocabularies](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_002.html), [semantic types](https://www.nlm.nih.gov/research/umls/new_users/online_learning/SEM_003.html), and [additional vocabulary codes](https://www.nlm.nih.gov/research/umls/sourcereleasedocs/index.html) of interest.  
 
@@ -48,5 +48,4 @@ Please ensure that you comply with the [UMLS License](https://uts.nlm.nih.gov/li
 
 Related articles
 ----------------
-* [cTAKES 4.0.0.1](/confluence/display/CTAKES/cTAKES+4.0.0.1)  
-* [Piper Files](https://github.com/apache/ctakes/wiki/Piper+Files)
+* [Piper Files](Piper+Files)

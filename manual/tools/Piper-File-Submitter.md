@@ -1,6 +1,6 @@
 # Introduction
 
-[Piper Files](https://github.com/apache/ctakes/wiki/Piper+Files) contain cTAKES pipelines in a simple flat file format. 
+[Piper Files](Piper+Files) contain cTAKES pipelines in a simple flat file format. 
 They can be run via command line using the bin/**runPiperFile** script. If you are running from a development environment (checked out trunk from SVN) they can also be run using the Piper File Submitter GUI.
 The GUI allows the user to enter and save command line parameters, making any future re-run of a piper file quick and easy.
 
@@ -15,7 +15,7 @@ Step-by-step guide
  
 2. Load a Piper File using the Open Piper File button.  (Blue folder with blue gear)
 * The contents of the selected piper file will appear in the panel on the right.
-* In the image below the [Default Clinical Pipeline](https://github.com/apache/ctakes/wiki/Default-Clinical-Pipeline) was selected.
+* In the image below the [Default Clinical Pipeline](Default-Clinical-Pipeline) was selected.
 * If the piper loads additional piper files they can be viewed by selecting labeled tabs.
     ![](../../images/PiperSubmitter2.png)
 <br><br><br>
@@ -38,7 +38,7 @@ Step-by-step guide
 
 Related articles
 ----------------
-* [Piper Files](https://github.com/apache/ctakes/wiki/Piper+Files)
-* [Default Clinical Pipeline](https://github.com/apache/ctakes/wiki/Default-Clinical-Pipeline)
-* [Simple Pipeline Fabricator](https://github.com/apache/ctakes/wiki/Simple-Pipeline-Fabricator)
+* [Piper Files](Piper+Files)
+* [Default Clinical Pipeline](Default-Clinical-Pipeline)
+* [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)
     

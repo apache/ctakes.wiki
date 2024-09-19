@@ -72,7 +72,7 @@ This wiki contains a list of [standard piper files distributed with cTAKES](Pipe
 
 ![DefaultFastPipeline.piper](https://cwiki.apache.org/confluence/download/attachments/69405901/DefaultFastPipeline.piper.png?version=3&modificationDate=1492195144000&api=v2)
 
-Diagram 1. Piper files used in the cTAKES default Clinical Pipeline. Upper left is [DefaultFastPipeline.piper]((https://github.com/apache/ctakes/wiki/ctakes-clinical#Default+Fast+Pipeline))
+Diagram 1. Piper files used in the cTAKES default Clinical Pipeline. Upper left is [DefaultFastPipeline.piper](ctakes-clinical#Default+Fast+Pipeline)
 
 | cli    | Equivalent Parameter Name | Description                         |
 |--------|---------------------------|-------------------------------------|

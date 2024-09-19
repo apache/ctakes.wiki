@@ -23,11 +23,11 @@ There will be html files in your output directory that display the note text wit
 
 If **runClinicalPipeline** fails with "ERROR PipelineBuilder - No Collection Reader specified.", verify that you used \-i _inputDirectory_
 
-The command line bin/**runClinicalPipeline** runs the [Piper File](https://cwiki.apache.org/confluence/display/CTAKES/Piper+Files) `DefaultFastPipeline.piper` in `resources/org/apache/ctakes/clinical/pipeline/`
+The script bin/[runClinicalPipeline](Shell+Scripts#runclinicalpipelinebat) runs the Default Clinical Pipeline [Piper File](Piper-Files): [DefaultFastPipeline.piper](ctakes-clinical-pipeline#default-fast-pipeline).
 
 Related articles
 ----------------
 
-* [Piper Files](https://github.com/apache/ctakes/wiki/Piper+Files)  
-* [Piper File Submitter](https://github.com/apache/ctakes/wiki/Piper-File-Submitter)  
-* [Simple Pipeline Fabricator](https://github.com/apache/ctakes/wiki/Simple-Pipeline-Fabricator)
+* [Piper Files](Piper+Files)  
+* [Piper File Submitter](Piper-File-Submitter)  
+* [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)

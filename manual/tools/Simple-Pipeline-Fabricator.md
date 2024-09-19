@@ -1,11 +1,11 @@
 Creating a custom pipeline in cTAKES can be a daunting task. One of the most challenging elements is simply knowing what Pipe Bits and pieces are available to create a pipeline, as well as what data types those Pipe Bits depend upon and produce. The Simple Pipeline Fabricator GUI can help provide this information.
 
-The Simple Pipeline Fabricator can save your pipeline in a reusable [Piper File](https://github.com/apache/ctakes/wiki/Piper+Files), as well as load and run Piper Files. It only assists creating cTAKES pipelines, displaying information and allowing selection of available Readers, Annotators and Writers (Pipe Bits). It also displays information and facilitates assigning values to Pipe Bit parameters. However, creating a proper working pipeline requires knowledge of basic NLP artifacts and dataflow.
+The Simple Pipeline Fabricator can save your pipeline in a reusable [Piper File](Piper+Files), as well as load and run Piper Files. It only assists creating cTAKES pipelines, displaying information and allowing selection of available Readers, Annotators and Writers (Pipe Bits). It also displays information and facilitates assigning values to Pipe Bit parameters. However, creating a proper working pipeline requires knowledge of basic NLP artifacts and dataflow.
 
 Step-by-step guide
 ------------------
 
-Before or while using the Simple Pipeline Fabricator GUI, reference the [information on Piper Files](https://github.com/apache/ctakes/wiki/Piper+Files)
+Before or while using the Simple Pipeline Fabricator GUI, reference the [information on Piper Files](Piper+Files)
 
 1.  From a command-line in the cTAKES root directory, execute: `bin/runPiperCreator` 
     ![](../../images/PiperPreScan.jpg)
@@ -19,7 +19,7 @@ Before or while using the Simple Pipeline Fabricator GUI, reference the [informa
 7.  Continue to **Add** pipe bits in order to create your pipeline.
 8.  Click **Validate** at any time. A valid piper will activate the run button.
 9.  Click **Save** to save your piper file for future use.
-10.  Click **Run** to run your pipeline within the GUI. If your pipeline is complex or you have a large amount of input/output, [running](https://github.com/apache/ctakes/wiki/Piper+Files) with a `bin/runPiperFile` script is recommended.
+10.  Click **Run** to run your pipeline within the GUI. If your pipeline is complex or you have a large amount of input/output, [running](Piper+Files) with a `bin/runPiperFile` script is recommended.
 
 There are four basic types of pipe bit: Reader, Annotator, Writer, and Utility
 
@@ -44,8 +44,8 @@ General datatypes and their associated icons in the **Available Pipe Bit** list
 
 Related articles
 ----------------
-* [Piper Files](https://github.com/apache/ctakes/wiki/Piper+Files)   
-* [Default Clinical Pipeline](https://github.com/apache/ctakes/wiki/Default+Clinical+Pipeline)  
-* [Piper File Submitter](https://github.com/apache/ctakes/wiki/Piper-File-Submitter)
+* [Piper Files](Piper+Files)   
+* [Default Clinical Pipeline](Default+Clinical+Pipeline)  
+* [Piper File Submitter](Piper-File-Submitter)
 
     
