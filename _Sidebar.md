@@ -16,7 +16,7 @@
 ### Pipelines
 
 - [Pipeline Introduction](Default-Clinical-Pipeline)
-- [Default Clinical Pipelines](ctakes-clinical-pipeline.md)
+- [Default Clinical Pipelines](ctakes-clinical-pipeline)
 - [Piper File Introduction](Piper+Files)
 - [Piper File List](Piper+File+List)
 
@@ -25,10 +25,6 @@
 - PLACEHOLDER
 ### Code Modules
 
-- [ctakes-fake-dashnomd](ctakes-fake)
-- [ctakesFakenomd](ctakesFake)
-- [ctakes-fake-dash](ctakes-fake.md)
-- [ctakesFake](ctakesFake.md)
 - [ctakes-assertion](ctakes-assertion)
 - [ctakes-chunker](ctakes-chunker)
 - [ctakes-clinical-pipeline](ctakes-clinical-pipeline)
@@ -74,7 +70,7 @@
 ### General
 
 - [History](history)
-- [Citation](Citation)
+- [Citation](manual/Citation.md)
 - [License](https://www.apache.org/licenses)
 - [Security](https://www.apache.org/security)
 - [Get Involved](Get-Involved)
