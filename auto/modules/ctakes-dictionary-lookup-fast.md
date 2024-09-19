@@ -18,7 +18,7 @@ The Fast Dictionary Lookup module has six basic processes performed by three com
 5.	For each _Full Text_ match, create _Concepts_
 6.	Store appropriate _Concepts_ in **CAS** as **Annotations**
 
-![Structure Diagram](../../images/EnumeratedFlow2.png)
+![Structure Diagram](./images/EnumeratedFlow2.png)
 </details>
 
 <details>

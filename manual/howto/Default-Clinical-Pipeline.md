@@ -8,7 +8,7 @@ plus values for negation, uncertainty and subject.
 
 # The CT scan
 ### The patient underwent a CT scan in April which did not reveal lesions in his liver.
-![](../../images/DefaultClinical1.png)
+![](./images/DefaultClinical1.png)
 
 Figure 1. A sample sentence processed by the Default Clinical Pipeline.
 
