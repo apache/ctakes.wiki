@@ -27,176 +27,23 @@ allowing what we hoped for above and more.
 <details>
 <summary>How it Works</summary>
 
-![](./images/step_1.png)
+![](images/step_1.png)
 
-![](./images/step_2.png)
+![](images/step_2.png)
 
-![](./images/step_3.png)
+![](images/step_3.png)
 
-![](./images/step_4.png)
+![](images/step_4.png)
 </details>
 
 <details>
 <summary>Other Configurations</summary>
 
-![](./images/other_configs.png)
+![](images/other_configs.png)
 </details>
 
 > 
-[Annotation Engines](#Annotation-Engines)  
-[Utilities](#Utilities)  
 [Piper Files](#Piper-Files)
-
-
----
-## Annotation Engines
-
-### PbjReceiverAE
-<details>
-<summary>Annotation Engine wrapper for the PbjReceiver.</summary>
-
-**Source class:** [```PbjReceiverAE```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/PbjReceiverAE.java)  
-**Source package:** ```org.apache.ctakes.pbj.ae```  
-**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|ReceiveQueue|The Artemis Queue from which this pipeline receives information.|String|Yes||
-|AcceptStop|Yes to shut down when this pipeline receives a stop signal.|String|No|yes|
-|ReceiveHost|The Artemis Host from which this pipeline receives information.|String|No|localhost|
-|ReceiveName|Your Artemis Username.|String|No|guest|
-|ReceivePass|Your Artemis Password.|String|No|guest|
-|ReceivePort|The Artemis Port from which this pipeline receives information.|int|No||
-
-</details>
-
-
----
-## Utilities
-
-### ArtemisStarter
-<details>
-<summary>Starts an Apache Artemis broker.</summary>
-
-**Source class:** [```ArtemisStarter```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/ArtemisStarter.java)  
-**Source package:** ```org.apache.ctakes.pbj.ae```  
-**Parent class:** [```org.apache.ctakes.pbj.util.ArtemisController```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/util/ArtemisController.java)  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|ArtemisBroker|Your Artemis broker's root directory.|String|Yes||
-|OutputDirectory|Directory for all output files.|File|Yes||
-|LogFile|File to which cTAKES output should be sent.|String|No||
-|Pause|Pause for some seconds.  Default is 0|int|No||
-|Wait|Wait for the process to finish.  Default is no.|String|No|no|
-
-</details>
-
-
-### ArtemisStopper
-<details>
-<summary>Stops an Apache Artemis broker.</summary>
-
-**Source class:** [```ArtemisStopper```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/ArtemisStopper.java)  
-**Source package:** ```org.apache.ctakes.pbj.ae```  
-**Parent class:** [```org.apache.ctakes.pbj.util.ArtemisController```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/util/ArtemisController.java)  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|ArtemisBroker|Your Artemis broker's root directory.|String|Yes||
-|OutputDirectory|Directory for all output files.|File|Yes||
-|LogFile|File to which cTAKES output should be sent.|String|No||
-|Pause|Pause for some seconds.  Default is 0|int|No||
-|Wait|Wait for the process to finish.  Default is no.|String|No|no|
-
-</details>
-
-
-### PbjJmsSender
-<details>
-<summary>Sends jcas to Artemis Queue using JMS</summary>
-
-**Source class:** [```PbjJmsSender```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/PbjJmsSender.java)  
-**Source package:** ```org.apache.ctakes.pbj.ae```  
-**Parent class:** [```org.apache.ctakes.pbj.ae.PbjSender```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/PbjSender.java)  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|SendQueue|The Artemis Queue to which this pipeline sends information.|String|Yes||
-|QueueSize|The size of the message queue.  Default is 5 messages.|int|No||
-|SendHost|The Artemis Host to which this pipeline sends information.|String|No|localhost|
-|SendName|Your Artemis Username.|String|No|guest|
-|SendPass|Your Artemis Password.|String|No|guest|
-|SendPort|The Artemis Port to which this pipeline sends information.|int|No||
-|SendStop|Yes to send a stop signal to receiving pipelines.|String|No|yes|
-
-</details>
-
-
-### PbjPipper
-<details>
-<summary>Will pip PBJ based upon user request.</summary>
-
-**Source class:** [```PbjPipper```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/PbjPipper.java)  
-**Source package:** ```org.apache.ctakes.pbj.ae```  
-**Parent class:** [```org.apache.ctakes.core.ae.PythonRunner```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/ae/PythonRunner.java)  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|OutputDirectory|Directory for all output files.|File|Yes||
-|Command|A full command line to be executed. Make sure to quote.|String|No||
-|CommandDir|The Command Executable's directory.|String|No||
-|Log|A name for the streaming logger.  Default is the Command.|String|No||
-|LogFile|File to which cTAKES output should be sent.|String|No||
-|Pause|Pause for some seconds.  Default is 0|int|No||
-|PerDoc|yes to run the command once per document. Default is no.|String|No|no|
-|PipPbj|pip or do not pip PBJ python code.  Default is yes.|String|No|yes|
-|VirtualEnv|Path to Python virtual environment.|String|No||
-|Wait|Wait for the process to finish.  Default is no.|String|No|no|
-|WorkingDir|The Working Directory directory.|String|No||
-
-</details>
-
-
-### PbjReceiver
-<details>
-<summary>Populates JCas based upon XMI content read from an Artemis Queue.</summary>
-
-**Source class:** [```PbjReceiver```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/cr/PbjReceiver.java)  
-**Source package:** ```org.apache.ctakes.pbj.cr```  
-**Parent class:** ```org.apache.uima.fit.component.JCasCollectionReader_ImplBase```  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|ReceiveQueue|The Artemis Queue from which this pipeline receives information.|String|Yes||
-|AcceptStop|Yes to shut down when this pipeline receives a stop signal.|String|No|yes|
-|ReceiveHost|The Artemis Host from which this pipeline receives information.|String|No|localhost|
-|ReceiveName|Your Artemis Username.|String|No|guest|
-|ReceivePass|Your Artemis Password.|String|No|guest|
-|ReceivePort|The Artemis Port from which this pipeline receives information.|int|No||
-
-</details>
-
-
-### PbjStompSender
-<details>
-<summary>Sends jcas to Artemis Queue using Stomp</summary>
-
-**Source class:** [```PbjStompSender```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/PbjStompSender.java)  
-**Source package:** ```org.apache.ctakes.pbj.ae```  
-**Parent class:** [```org.apache.ctakes.pbj.ae.PbjSender```](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/main/java/org/apache/ctakes/pbj/ae/PbjSender.java)  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|SendQueue|The Artemis Queue to which this pipeline sends information.|String|Yes||
-|QueueSize|The size of the message queue.  Default is 5 messages.|int|No||
-|SendHost|The Artemis Host to which this pipeline sends information.|String|No|localhost|
-|SendName|Your Artemis Username.|String|No|guest|
-|SendPass|Your Artemis Password.|String|No|guest|
-|SendPort|The Artemis Port to which this pipeline sends information.|int|No||
-|SendStop|Yes to send a stop signal to receiving pipelines.|String|No|yes|
-
-</details>
 
 
 ---
@@ -206,7 +53,7 @@ allowing what we hoped for above and more.
 <details>
 <summary>  This is a piper file that will perform initial steps required for running a ctakes-pbj pipeline.</summary>
 
-[Pbj Starter](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/user/main/org/apache/ctakes/pbj/pipeline/PbjStarter.piper)  
+[Pbj Starter](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/user/resources/org/apache/ctakes/pbj/pipeline/PbjStarter.piper)  
 
 > $\textcolor{gray}{\textsf{//  This is a piper file that will perform initial steps required for running a ctakes-pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -240,12 +87,12 @@ allowing what we hoped for above and more.
 > $\textcolor{gray}{\textsf{// The ArtemisBroker must point to the directory of the broker that you create. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStarter](ctakes-pbj#ArtemisStarter) $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{5}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ArtemisStarter}}$ $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{5}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// pip the dependency packages in case your environment doesn't have them or needs an update. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjPipper](ctakes-pbj#PbjPipper)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjPipper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the Finished Logger for some run statistics. }}$<br>
 > $\textcolor{green}{\textsf{addLast}}$ $\textcolor{blue}{\textsf{util.log.FinishedLogger}}$<br>
@@ -260,7 +107,7 @@ allowing what we hoped for above and more.
 <details>
 <summary>  This is a piper file that will perform final steps required for stopping a ctakes-pbj pipeline.</summary>
 
-[Pbj Stopper](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/user/main/org/apache/ctakes/pbj/pipeline/PbjStopper.piper)  
+[Pbj Stopper](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/user/resources/org/apache/ctakes/pbj/pipeline/PbjStopper.piper)  
 
 > $\textcolor{gray}{\textsf{//  This is a piper file that will perform final steps required for stopping a ctakes-pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -273,7 +120,7 @@ allowing what we hoped for above and more.
 > $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{ArtemisBroker}}$= $\textcolor{violet}{\textsf{a}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Stop the Artemis Broker }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj#ArtemisStopper)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ArtemisStopper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the Finished Logger for some run statistics. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{util.log.FinishedLogger}}$<br>

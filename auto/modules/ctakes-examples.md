@@ -1,141 +1,6 @@
 # ctakes-examples
 > 
-[Collection Readers](#Collection-Readers)  
-[Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
 [Piper Files](#Piper-Files)
-
-# Example Piper File Run in an IDE:
-I'll show you step by step on how to run BigPipeline in an IDE below.
-
-1. Find BigPipeline in the file list under ```src/user/resources/org/apache/ctakes/examples/pipeline/BigPipeline.piper ```
-
-2. Create a configuration with the necessary parameters.
-
-![alt text](images/piper_config_img.PNG)
-
-3. Example parameters:
-```
--i (example input folder)
-org\apache\ctakes\examples\notes\annotated
---htmlOut (output)
-C:\Users\ch229935\Desktop/testOutput
---key (UMLS Key)
-**********
--p (The piper name you would like to run)
-BigPipeline
-
-```
-
----
-## Collection Readers
-
-### LetterColumnReader
-<details>
-<summary>Build Patient document text from columnar Letter text.</summary>
-
-**Source class:** [```LetterColumnReader```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cr/LetterColumnReader.java)  
-**Source package:** ```org.apache.ctakes.examples.cr```  
-**Parent class:** [```org.apache.ctakes.core.cr.AbstractFileTreeReader```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cr/AbstractFileTreeReader.java)  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|InputDirectory|Directory for all input files.|String|Yes||
-|CRtoSpace|Change windows-format CR + LF character sequences to LF + <Space>.|boolean|No||
-|Encoding|The character encoding used by the input files.|String|No||
-|Extensions|The extensions of the files that the collection reader will read.|String[]|No|*|
-|KeepCR|Keep windows-format carriage return characters at line endings.  This will only keep existing characters, it will not add them.|boolean|No||
-|PatientLevel|The level in the directory hierarchy at which patient identifiers exist.Default value is 1; directly under root input directory.|int|No||
-|StripQuotes|Replace document-enclosing quote characters with space characters.|boolean|No||
-|WriteBanner|Write a large banner at each major step of the pipeline.|String|No|no|
-
-</details>
-
-
----
-## Annotation Engines
-
-### BodySideFinder
-<details>
-<summary>Assigns Body Side to Anatomic Sites.</summary>
-
-**Source class:** [```BodySideFinder```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/ae/BodySideFinder.java)  
-**Source package:** ```org.apache.ctakes.examples.ae```  
-**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
-
-No available configuration parameters.  
-
-</details>
-
-
-### RegexBpFinder
-<details>
-<summary>Detect Blood Pressure values in Vital Signs Section</summary>
-
-**Source class:** [```RegexBpFinder```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/ae/RegexBpFinder.java)  
-**Source package:** ```org.apache.ctakes.examples.ae```  
-**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
-
-No available configuration parameters.  
-
-</details>
-
-
----
-## Writers or Consumers
-
-### Procedure Table Writer
-<details>
-<summary>Writes a table of Procedure information to file, sorted by character index.</summary>
-
-**Source class:** [```RTTableFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cc/RTTableFileWriter.java)  
-**Source package:** ```org.apache.ctakes.examples.cc```  
-**Parent class:** [```org.apache.ctakes.core.cc.AbstractTableFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cc/AbstractTableFileWriter.java)  
-**Dependencies:** Document Id, Identified Annotation  
-**Usables:** Document Id Prefix  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|OutputDirectory|Directory for all output files.|File|Yes||
-|SubDirectory|SubDirectory for files.|String|No||
-|TableType|Type of Table to write to File. Possible values are: BSV, CSV, HTML, TAB|String|No||
-
-</details>
-
-
-### TokenSpanWriter
-<details>
-<summary>Writes files listing base tokens and their spans in a directory tree.</summary>
-
-**Source class:** [```TokenSpanWriter```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cc/TokenSpanWriter.java)  
-**Source package:** ```org.apache.ctakes.examples.cc```  
-**Parent class:** [```org.apache.ctakes.core.cc.AbstractJCasFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cc/AbstractJCasFileWriter.java)  
-**Usables:** Document Id Prefix, Base Token  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|OutputDirectory|Directory for all output files.|File|Yes||
-|SubDirectory|SubDirectory for files.|String|No||
-
-</details>
-
-
-### XMI Writer (Dir Tree, Views)
-<details>
-<summary>Writes XMI files with full representation of input text and all extracted information per View.</summary>
-
-**Source class:** [```FileTreeViewXmiWriter```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cc/FileTreeViewXmiWriter.java)  
-**Source package:** ```org.apache.ctakes.examples.cc```  
-**Parent class:** [```org.apache.ctakes.core.cc.AbstractJCasFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cc/AbstractJCasFileWriter.java)  
-**Dependencies:** Document Id  
-**Usables:** Document Id Prefix  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|OutputDirectory|Directory for all output files.|File|Yes||
-|SubDirectory|SubDirectory for files.|String|No||
-
-</details>
 
 
 ---
@@ -145,7 +10,7 @@ No available configuration parameters.
 <details>
 <summary> Pipeline that has a lot of annotation engines and writes files in FHIR format.</summary>
 
-[Advanced Clinical To Fhir](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/AdvancedClinicalToFhir.piper)  
+[Advanced Clinical To Fhir](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/AdvancedClinicalToFhir.piper)  
 
 > $\textcolor{gray}{\textsf{// Pipeline that has a lot of annotation engines and writes files in FHIR format. }}$<br>
 > <br>
@@ -155,7 +20,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{WriteNlpFhir}}$= $\textcolor{violet}{\textsf{true}}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [FhirJsonFileWriter](ctakes-fhir#FHIR-JSON-File-Writer-(Dir-Tree))<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{FhirJsonFileWriter}}$<br>
 > <br>
 </details>
 
@@ -164,7 +29,7 @@ No available configuration parameters.
 <details>
 <summary> Demo pipeline for case-sensitive dictionary lookup with custom reader.</summary>
 
-[Apache Con Demo](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/ApacheConDemo.piper)  
+[Apache Con Demo](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemo.piper)  
 
 > $\textcolor{gray}{\textsf{// Demo pipeline for case-sensitive dictionary lookup with custom reader. }}$<br>
 > <br>
@@ -177,8 +42,8 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers. }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -187,7 +52,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// Use the new case sensitive dictionary lookup. }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{CasedAnnotationFinder}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators. }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
@@ -207,7 +72,7 @@ No available configuration parameters.
 <details>
 <summary> Demo pipeline with a simple custom reader, custom annotation engine and custom writer.</summary>
 
-[Apache Con Demo Basic](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/ApacheConDemoBasic.piper)  
+[Apache Con Demo Basic](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemoBasic.piper)  
 
 > $\textcolor{gray}{\textsf{// Demo pipeline with a simple custom reader, custom annotation engine and custom writer. }}$<br>
 > <br>
@@ -238,7 +103,7 @@ No available configuration parameters.
 <details>
 <summary> Demo pipeline with coreference resolution and a custom writer.</summary>
 
-[Apache Con Demo Relation](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/ApacheConDemoRelation.piper)  
+[Apache Con Demo Relation](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemoRelation.piper)  
 
 > $\textcolor{gray}{\textsf{// Demo pipeline with coreference resolution and a custom writer. }}$<br>
 > <br>
@@ -246,8 +111,8 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Always need these ... }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
-> $\textcolor{green}{\textsf{add}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -276,7 +141,7 @@ No available configuration parameters.
 <details>
 <summary> Demo pipeline with a custom writer.</summary>
 
-[Apache Con Demo Section](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/ApacheConDemoSection.piper)  
+[Apache Con Demo Section](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemoSection.piper)  
 
 > $\textcolor{gray}{\textsf{// Demo pipeline with a custom writer. }}$<br>
 > <br>
@@ -298,7 +163,7 @@ No available configuration parameters.
 <details>
 <summary> Piper file that sets parameters for a pipeline but does not add components.</summary>
 
-[Assertion Defaults](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/AssertionDefaults.piper)  
+[Assertion Defaults](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/AssertionDefaults.piper)  
 
 > $\textcolor{gray}{\textsf{// Piper file that sets parameters for a pipeline but does not add components. }}$<br>
 > <br>
@@ -315,7 +180,7 @@ No available configuration parameters.
 <details>
 <summary>     An example pipeline that does a lot of stuff.</summary>
 
-[Big Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/BigPipeline.piper)  
+[Big Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/BigPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{//     An example pipeline that does a lot of stuff. }}$<br>
 > <br>
@@ -328,8 +193,8 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{//load DefaultTokenizerPipeline }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Refined tokens, Parts of Speech. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
-> $\textcolor{green}{\textsf{add}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -372,7 +237,7 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ [FileTreeXmiWriter](ctakes-core#XMI-Writer-(Dir-Tree)) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{xmi}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Temporal Events and Times in Anafora format, write to subdirectory. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [EventTimeAnaforaWriter](ctakes-temporal#Event-Time-Anafora-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{anafora}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{EventTimeAnaforaWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{anafora}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Write some information about the run. }}$<br>
 > $\textcolor{green}{\textsf{addLast}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.core.util.log.FinishedLogger}}$<br>
@@ -383,7 +248,7 @@ No available configuration parameters.
 <details>
 <summary> Demo pipeline for case-sensitive dictionary lookup.</summary>
 
-[Cased2020aa](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/Cased2020aa.piper)  
+[Cased2020aa](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/Cased2020aa.piper)  
 
 > $\textcolor{gray}{\textsf{// Demo pipeline for case-sensitive dictionary lookup. }}$<br>
 > <br>
@@ -391,11 +256,11 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// New case-sensitive dictionary lookup }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa_2}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{CasedAnnotationFinder}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Simple writer for Demo }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConAnnotationWriter}}$<br>
@@ -406,13 +271,13 @@ No available configuration parameters.
 <details>
 <summary> Pipeline that simply reads a FHIR json file and writes a marked-up html file.</summary>
 
-[Fhir To Output](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/FhirToOutput.piper)  
+[Fhir To Output](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/FhirToOutput.piper)  
 
 > $\textcolor{gray}{\textsf{// Pipeline that simply reads a FHIR json file and writes a marked-up html file. }}$<br>
 > <br>
 > $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.fhir.cr}}$<br>
 > <br>
-> $\textcolor{teal}{\textsf{reader}}$ [FhirJsonFileReader](ctakes-fhir#FhirJsonFileReader)<br>
+> $\textcolor{teal}{\textsf{reader}}$ $\textcolor{blue}{\textsf{FhirJsonFileReader}}$<br>
 > <br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$<br>
 </details>
@@ -422,7 +287,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to run the ctakes-examples "Hello World" pipeline.</summary>
 
-[Hello World](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/HelloWorld.piper)  
+[Hello World](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorld.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the ctakes-examples "Hello World" pipeline. }}$<br>
 > <br>
@@ -430,9 +295,9 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// add the simple Hello World Annotator }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.examples.ae.ExampleHelloWorldAnnotator}}$<br>
@@ -443,7 +308,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to run the "Hello World" pipeline with Entity Property output.</summary>
 
-[Hello World Assert Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/HelloWorldAssertProps.piper)  
+[Hello World Assert Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldAssertProps.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output. }}$<br>
 > <br>
@@ -451,9 +316,9 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/examples/pipeline/HelloWorld.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Assertion engines require dependencies }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{ClearNLPDependencyParserAE}}$<br>
 > $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by assertion }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ClearNLPSemanticRoleLabelerAE}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use the assertion mini pipeline }}$<br>
 > $\textcolor{gray}{\textsf{// load parameters used by the following engines }}$<br>
@@ -473,7 +338,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to run the "Hello World" pipeline with UMLS Concept Unique Identifiers (CUI) output.</summary>
 
-[Hello World Cui](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/HelloWorldCui.piper)  
+[Hello World Cui](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldCui.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with UMLS Concept Unique Identifiers (CUI) output. }}$<br>
 > <br>
@@ -481,9 +346,9 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/core/pipeline/DefaultTokenizerPipeline.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Change the umls and password parameters below }}$<br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ctakes.umlsuser}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$ $\textcolor{purple}{\textsf{ctakes.umlspw}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$<br>
@@ -500,7 +365,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to run the "Hello World" pipeline with Entity Property output</summary>
 
-[Hello World Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/HelloWorldProps.piper)  
+[Hello World Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldProps.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output }}$<br>
 > <br>
@@ -519,7 +384,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to run the "Hello World" pipeline with Entity Property output.</summary>
 
-[Hello World Tk Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/HelloWorldTkProps.piper)  
+[Hello World Tk Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldTkProps.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output. }}$<br>
 > <br>
@@ -538,7 +403,7 @@ No available configuration parameters.
 <details>
 <summary> An example piper file that will spin up a complete pbj pipeline.</summary>
 
-[Pbj Sentence Printer](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/PbjSentencePrinter.piper)  
+[Pbj Sentence Printer](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjSentencePrinter.piper)  
 
 > $\textcolor{gray}{\textsf{// An example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -598,7 +463,7 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjJmsSender}}$ $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > $\textcolor{gray}{\textsf{//add PbjStompSender SendQueue=JavaToPy SendStop=yes }}$<br>
 </details>
 
@@ -607,13 +472,13 @@ No available configuration parameters.
 <details>
 <summary>  This piper file just listens to a queue and saves cas information to output files.</summary>
 
-[Pbj Third Step](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/PbjThirdStep.piper)  
+[Pbj Third Step](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjThirdStep.piper)  
 
 > $\textcolor{gray}{\textsf{//  This piper file just listens to a queue and saves cas information to output files. }}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Get cas from Artemis. }}$<br>
-> $\textcolor{teal}{\textsf{reader}}$ [PbjReceiver](ctakes-pbj#PbjReceiver) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
+> $\textcolor{teal}{\textsf{reader}}$ $\textcolor{blue}{\textsf{PbjReceiver}}$ $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
@@ -633,7 +498,7 @@ No available configuration parameters.
 <details>
 <summary>  This is an example piper file that will spin up a complete pbj pipeline.</summary>
 
-[Pbj Word Finder](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/PbjWordFinder.piper)  
+[Pbj Word Finder](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinder.piper)  
 
 > $\textcolor{gray}{\textsf{//  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -693,7 +558,7 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjJmsSender}}$ $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 </details>
 
@@ -702,7 +567,7 @@ No available configuration parameters.
 <details>
 <summary>  This is an example piper file that will spin up a complete pbj pipeline.</summary>
 
-[Pbj Word Finder In One](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/PbjWordFinderInOne.piper)  
+[Pbj Word Finder In One](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinderInOne.piper)  
 
 > $\textcolor{gray}{\textsf{//  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -750,12 +615,12 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjJmsSender}}$ $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// At this point the python process should handle the cas, before sending it "back". }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Receive CAS from Artemis at the specified queue. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjReceiverAE](ctakes-pbj#PbjReceiverAE) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjReceiverAE}}$ $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
@@ -767,7 +632,7 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.plaintext.PrettyTextWriterFit}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{text}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Stop the Artemis Broker }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj#ArtemisStopper)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ArtemisStopper}}$<br>
 > <br>
 </details>
 
@@ -776,7 +641,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to run the "Hello World" pipeline with Entity Property output.</summary>
 
-[Process Dir](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/ProcessDir.piper)  
+[Process Dir](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ProcessDir.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output. }}$<br>
 > <br>
@@ -786,12 +651,12 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{//addDescription LvgAnnotator }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ThreadSafeLvg](ctakes-lvg#Thread-Safe-LVG)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{ThreadSafeLvg}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe.piper](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
@@ -804,80 +669,11 @@ No available configuration parameters.
 </details>
 
 
-### Sentence Printer
-<details>
-<summary>This is an example piper file that will spin up a complete pbj pipeline.</summary>
-
-[Sentence Printer](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/SentencePrinter.piper)  
-
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will start the Apache Artemis broker pointed to by the -a parameter on the command line. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  It will pause for 5 seconds to allow Artemis to fully launch. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will then launch another instance of Apache cTAKES. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  That instance of cTAKES will run the third and final bit of the entire PBJ pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will then launch a python PBJ bit of the entire pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{SetJavaHome}}$= $\textcolor{violet}{\textsf{no}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  To run this pipeline from the command line, use the parameters: }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -p SentencePrinter }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -v \\{python environment Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -a \\{Artemis Broker Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -i \\{Input Document Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -o \\{Output Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  A standard command-line option is the specification of whether or not to pip the ctakes-pbj package. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  By default ctakes-pbj will be pip ed at the beginning of a run.  You can turn this off with: }}$<br>
-> $\textcolor{gray}{\textsf{\\#  --pipPbj no }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> <br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ForceExit}}$= $\textcolor{violet}{\textsf{no}}$<br>
-> $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// Start another instance of cTAKES, running the pipeline in StartAllExample\\_end.piper }}$<br>
-> $\textcolor{gray}{\textsf{// \\$OutputDirectory will substitute the value of this cTAKES pipeline's value for OutputDirectory. }}$<br>
-> $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
-> <br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// Start the python bit of the full pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Declare the python pipeline defining the second step in the total pipeline. }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes_pbj.examples.sentence_printer_pipeline}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
-> $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{sentence_printer_pipeline.log}}$<br>
-> <br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// The pipeline run by this instance of cTAKES. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
-</details>
-
-
 ### Thread Safe Full Pipeline
 <details>
 <summary> Pipeline for: sections, paragraphs, sentences, lists, entities and attributes, relations, temporal info, coreferences.</summary>
 
-[Thread Safe Full Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/ThreadSafeFullPipeline.piper)  
+[Thread Safe Full Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ThreadSafeFullPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Pipeline for: sections, paragraphs, sentences, lists, entities and attributes, relations, temporal info, coreferences. }}$<br>
 > <br>
@@ -888,7 +684,7 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Always need these ... }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafePosTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
@@ -916,156 +712,11 @@ No available configuration parameters.
 </details>
 
 
-### Word Finder
-<details>
-<summary>This is an example piper file that will spin up a complete pbj pipeline.</summary>
-
-[Word Finder](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/WordFinder.piper)  
-
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will start the Apache Artemis broker pointed to by the -a parameter on the command line. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  It will pause for 5 seconds to allow Artemis to fully launch. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will then launch another instance of Apache cTAKES. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  That instance of cTAKES will run the third and final bit of the entire PBJ pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will then launch a python PBJ bit of the entire pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{SetJavaHome}}$= $\textcolor{violet}{\textsf{no}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  To run this pipeline from the command line, use the parameters: }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -p WordFinder }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -v \\{python environment Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -a \\{Artemis Broker Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -i \\{Input Document Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -o \\{Output Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  A standard command-line option is the specification of whether or not to pip the ctakes-pbj package. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  By default ctakes-pbj will be pip ed at the beginning of a run.  You can turn this off with: }}$<br>
-> $\textcolor{gray}{\textsf{\\#  --pipPbj no }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> <br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ForceExit}}$= $\textcolor{violet}{\textsf{no}}$<br>
-> $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// Start another instance of cTAKES, running the pipeline in StartAllExample\\_end.piper }}$<br>
-> $\textcolor{gray}{\textsf{// \\$OutputDirectory will substitute the value of this cTAKES pipeline's value for OutputDirectory. }}$<br>
-> $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
-> <br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// Start the python bit of the full pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Declare the python pipeline defining the second step in the total pipeline. }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes_pbj.examples.word_finder_pipeline}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
-> $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{word_finder_pipeline.log}}$<br>
-> <br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// The pipeline run by this instance of cTAKES. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
-> <br>
-</details>
-
-
-### Word Finder In One
-<details>
-<summary>This is an example piper file that will spin up a complete pbj pipeline.</summary>
-
-[Word Finder In One](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/WordFinderInOne.piper)  
-
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will start the Apache Artemis broker pointed to by the -a parameter on the command line. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  It will pause for 5 seconds to allow Artemis to fully launch. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  This piper will then launch a python PBJ bit of the entire pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{SetJavaHome}}$= $\textcolor{violet}{\textsf{no}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  To run this pipeline from the command line, use the parameters: }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -p WordFinder }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -v \\{python environment Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -a \\{Artemis Broker Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -i \\{Input Document Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\#  -o \\{Output Directory\\} }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> $\textcolor{gray}{\textsf{\\#  A standard command-line option is the specification of whether or not to pip the ctakes-pbj package. }}$<br>
-> $\textcolor{gray}{\textsf{\\#  By default ctakes-pbj will be pip ed at the beginning of a run.  You can turn this off with: }}$<br>
-> $\textcolor{gray}{\textsf{\\#  --pipPbj no }}$<br>
-> $\textcolor{gray}{\textsf{\\# }}$<br>
-> <br>
-> <br>
-> $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// Start the python bit of the full pipeline. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Declare the python pipeline defining the second step in the total pipeline. }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes_pbj.examples.word_finder_pipeline}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
-> $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava"<br>
-> <br>
-> <br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{gray}{\textsf{// The pipeline run by this instance of cTAKES.  It includes a pbj sender and receiver. }}$<br>
-> $\textcolor{gray}{\textsf{// }}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// At this point the python process should handle the cas, before sending it "back". }}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Receive CAS from Artemis at the specified queue. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjReceiverAE](ctakes-pbj#PbjReceiverAE) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Save HTML. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Save marked text. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.plaintext.PrettyTextWriterFit}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{text}}$<br>
-> <br>
-> $\textcolor{gray}{\textsf{// Stop the Artemis Broker }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj#ArtemisStopper)<br>
-> <br>
-</details>
-
-
 ### Xmi To Pretty
 <details>
 <summary> Pipeline with an XMI reader component to feed ctakes XMI files as input instead of plain text files.</summary>
 
-[Xmi To Pretty](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/main/org/apache/ctakes/examples/pipeline/XmiToPretty.piper)  
+[Xmi To Pretty](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/XmiToPretty.piper)  
 
 > $\textcolor{gray}{\textsf{// Pipeline with an XMI reader component to feed ctakes XMI files as input instead of plain text files. }}$<br>
 > <br>

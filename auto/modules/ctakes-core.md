@@ -1221,7 +1221,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters for a small tokenization pipeline.</summary>
 
-[Default Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/main/org/apache/ctakes/core/pipeline/DefaultTokenizerPipeline.piper)  
+[Default Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/DefaultTokenizerPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small tokenization pipeline. }}$<br>
 > <br>
@@ -1235,7 +1235,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters for a small tokenization pipeline with sections, paragraphs and lists.</summary>
 
-[Full Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/main/org/apache/ctakes/core/pipeline/FullTokenizerPipeline.piper)  
+[Full Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/FullTokenizerPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small tokenization pipeline with sections, paragraphs and lists. }}$<br>
 > <br>
@@ -1268,7 +1268,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters for a small thread-safe tokenization pipeline.</summary>
 
-[Ts Default Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/main/org/apache/ctakes/core/pipeline/TsDefaultTokenizerPipeline.piper)  
+[Ts Default Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/TsDefaultTokenizerPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small thread-safe tokenization pipeline. }}$<br>
 > <br>
@@ -1282,7 +1282,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters for a small thread-safe tokenization pipeline with sections, paragraphs and lists.</summary>
 
-[Ts Full Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/main/org/apache/ctakes/core/pipeline/TsFullTokenizerPipeline.piper)  
+[Ts Full Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/TsFullTokenizerPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small thread-safe tokenization pipeline with sections, paragraphs and lists. }}$<br>
 > <br>

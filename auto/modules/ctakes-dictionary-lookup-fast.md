@@ -18,7 +18,7 @@ The Fast Dictionary Lookup module has six basic processes performed by three com
 5.	For each _Full Text_ match, create _Concepts_
 6.	Store appropriate _Concepts_ in **CAS** as **Annotations**
 
-![Structure Diagram](./images/EnumeratedFlow2.png)
+![Structure Diagram](images/EnumeratedFlow2.png)
 </details>
 
 <details>
@@ -97,106 +97,7 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 </details>
 
 > 
-[Annotation Engines](#Annotation-Engines)  
 [Piper Files](#Piper-Files)
-
-
----
-## Annotation Engines
-
-### CasedAnnotationFinder
-<details>
-<summary>Finds all-uppercase or normal terms in text.</summary>
-
-**Source class:** [```CasedAnnotationFinder```](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/main/java/org/apache/ctakes/dictionary/cased/ae/CasedAnnotationFinder.java)  
-**Source package:** ```org.apache.ctakes.dictionary.cased.ae```  
-**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
-**Dependencies:** Base Token, Sentence  
-**Products:** Identified Annotation  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|dictionaries|Dictionaries to use for lookup.|String[]|Yes||
-|encoders|Term Encoders with schemas and schema codes.|String[]|Yes||
-|allowWordSkips|Terms may include words that do not match.  So-called loose matching.|String|No||
-|consecutiveSkips|Number of consecutive non-comma tokens that can be skipped.|int|No||
-|lookupAdjectives|Use Adjective parts of speech for lookup.|String|No||
-|lookupAdverbs|Use Adverb parts of speech for lookup.|String|No||
-|lookupNouns|Use Noun parts of speech for lookup.|String|No||
-|lookupVerbs|Use Verb parts of speech for lookup.|String|No||
-|minimumSpan|Minimum number of characters for a term.|int|No||
-|otherLookups|List of other parts of speech for lookup.|String[]|No||
-|reassignSemantics|Reassign Semantic Types (TUIs) to non-default Semantic Groups.|String[]|No||
-|subsume|Subsume contained terms of the same semantic group.|String|No|yes|
-|subsumeSemantics|Subsume contained terms of the same and certain other semantic groups.|String|No|yes|
-|totalSkips|Number of total tokens that can be skipped.|int|No||
-
-</details>
-
-
-### Dictionary Lookup (Default)
-<details>
-<summary>Annotates clinically-relevant terms.  Terms must match dictionary entries exactly.</summary>
-
-**Source class:** [```DefaultJCasTermAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/main/java/org/apache/ctakes/dictionary/lookup2/ae/DefaultJCasTermAnnotator.java)  
-**Source package:** ```org.apache.ctakes.dictionary.lookup2.ae```  
-**Parent class:** [```org.apache.ctakes.dictionary.lookup2.ae.AbstractJCasTermAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/main/java/org/apache/ctakes/dictionary/lookup2/ae/AbstractJCasTermAnnotator.java)  
-**Dependencies:** Sentence, Base Token  
-**Products:** Identified Annotation  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|DictionaryDescriptor|Path to Dictionary spec xml|String|No|org/apache/ctakes/dictionary/lookup/fast/ sno_rx_16ab.xml|
-|exclusionTags|Set of exclusion POS tags|String|No|VB,VBD,VBG,VBN,VBP,VBZ,CC,CD,DT,EX,IN,LS,MD,PDT,POS,PP,PP$,PRP,PRP$,RP,TO,WDT,WP,WPS,WRB|
-|LookupXml|Path to the xml file containing information for dictionary lookup configuration.|String|No|org/apache/ctakes/dictionary/lookup/fast/ sno_rx_16ab.xml|
-|minimumSpan|Minimum number of characters for a term|int|No||
-|windowAnnotations|Type of Lookup window to use|String|No|org.apache.ctakes.typesystem.type.textspan. Sentence|
-
-</details>
-
-
-### Dictionary Lookup (Overlap)
-<details>
-<summary>Annotates clinically-relevant terms.  Terms can overlap dictionary entries.</summary>
-
-**Source class:** [```OverlapJCasTermAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/main/java/org/apache/ctakes/dictionary/lookup2/ae/OverlapJCasTermAnnotator.java)  
-**Source package:** ```org.apache.ctakes.dictionary.lookup2.ae```  
-**Parent class:** [```org.apache.ctakes.dictionary.lookup2.ae.AbstractJCasTermAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/main/java/org/apache/ctakes/dictionary/lookup2/ae/AbstractJCasTermAnnotator.java)  
-**Dependencies:** Sentence, Base Token  
-**Products:** Identified Annotation  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|consecutiveSkips|Number of consecutive non-comma tokens that can be skipped|int|No||
-|DictionaryDescriptor|Path to Dictionary spec xml|String|No|org/apache/ctakes/dictionary/lookup/fast/ sno_rx_16ab.xml|
-|exclusionTags|Set of exclusion POS tags|String|No|VB,VBD,VBG,VBN,VBP,VBZ,CC,CD,DT,EX,IN,LS,MD,PDT,POS,PP,PP$,PRP,PRP$,RP,TO,WDT,WP,WPS,WRB|
-|LookupXml|Path to the xml file containing information for dictionary lookup configuration.|String|No|org/apache/ctakes/dictionary/lookup/fast/ sno_rx_16ab.xml|
-|minimumSpan|Minimum number of characters for a term|int|No||
-|totalTokenSkips|Number of total tokens that can be skipped|int|No||
-|windowAnnotations|Type of Lookup window to use|String|No|org.apache.ctakes.typesystem.type.textspan. Sentence|
-
-</details>
-
-
-### Thread safe Dictionary Lookup (Default)
-<details>
-<summary>Annotates clinically-relevant terms.  Terms must match dictionary entries exactly.</summary>
-
-**Source class:** [```ThreadSafeFastLookup```](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/main/java/org/apache/ctakes/dictionary/lookup2/concurrent/ThreadSafeFastLookup.java)  
-**Source package:** ```org.apache.ctakes.dictionary.lookup2.concurrent```  
-**Parent class:** [```org.apache.ctakes.dictionary.lookup2.ae.DefaultJCasTermAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/main/java/org/apache/ctakes/dictionary/lookup2/ae/DefaultJCasTermAnnotator.java)  
-**Dependencies:** Sentence, Base Token  
-**Products:** Identified Annotation  
-
-|Parameter|Description|Class|Required|Default|
-|---|---|:---:|:---:|---|
-|DictionaryDescriptor|Path to Dictionary spec xml|String|No|org/apache/ctakes/dictionary/lookup/fast/ sno_rx_16ab.xml|
-|exclusionTags|Set of exclusion POS tags|String|No|VB,VBD,VBG,VBN,VBP,VBZ,CC,CD,DT,EX,IN,LS,MD,PDT,POS,PP,PP$,PRP,PRP$,RP,TO,WDT,WP,WPS,WRB|
-|LookupXml|Path to the xml file containing information for dictionary lookup configuration.|String|No|org/apache/ctakes/dictionary/lookup/fast/ sno_rx_16ab.xml|
-|minimumSpan|Minimum number of characters for a term|int|No||
-|windowAnnotations|Type of Lookup window to use|String|No|org.apache.ctakes.typesystem.type.textspan. Sentence|
-
-</details>
 
 
 ---
@@ -206,7 +107,7 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 <details>
 <summary>  Commands and parameters to create a dictionary lookup sub-pipeline.</summary>
 
-[Dictionary Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/main/org/apache/ctakes/dictionary/lookup/fast/pipeline/DictionarySubPipe.piper)  
+[Dictionary Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/resources/org/apache/ctakes/dictionary/lookup/fast/pipeline/DictionarySubPipe.piper)  
 
 > $\textcolor{gray}{\textsf{//  Commands and parameters to create a dictionary lookup sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
@@ -217,7 +118,7 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 > $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{umlsKey}}$= $\textcolor{violet}{\textsf{key}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [DefaultJCasTermAnnotator](ctakes-dictionary-lookup-fast#Dictionary-Lookup-(Default))<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{DefaultJCasTermAnnotator}}$<br>
 </details>
 
 
@@ -225,7 +126,7 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 <details>
 <summary>  Commands and parameters to create a default dictionary lookup sub-pipeline.</summary>
 
-[Ts Dictionary Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/main/org/apache/ctakes/dictionary/lookup/fast/pipeline/TsDictionarySubPipe.piper)  
+[Ts Dictionary Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/resources/org/apache/ctakes/dictionary/lookup/fast/pipeline/TsDictionarySubPipe.piper)  
 
 > $\textcolor{gray}{\textsf{//  Commands and parameters to create a default dictionary lookup sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>

@@ -9,25 +9,7 @@ The Default ClinicalPipeline is a great place for the new user of a binary insta
 New developers should look at the ctakes-examples project to start.
 
 > 
-[Annotation Engines](#Annotation-Engines)  
 [Piper Files](#Piper-Files)
-
-
----
-## Annotation Engines
-
-### Extraction Prepper
-<details>
-<summary>Assigns IDs and Canonical text to Identified Annotations.</summary>
-
-**Source class:** [```ExtractionPrepAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/main/java/org/apache/ctakes/clinicalpipeline/ae/ExtractionPrepAnnotator.java)  
-**Source package:** ```org.apache.ctakes.clinicalpipeline.ae```  
-**Parent class:** ```org.apache.uima.analysis_component.JCasAnnotator_ImplBase```  
-**Dependencies:** Section, Identified Annotation  
-
-No available configuration parameters.  
-
-</details>
 
 
 ---
@@ -37,7 +19,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup.</summary>
 
-[Default Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/main/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper)  
+[Default Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup. }}$<br>
 > <br>
@@ -48,8 +30,8 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -68,18 +50,18 @@ No available configuration parameters.
 
 ### Sectioned Fast Pipeline
 <details>
-<summary> Clinical Pipeline with section, paragraph and list detection</summary>
+<summary> Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists.</summary>
 
-[Sectioned Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/main/org/apache/ctakes/clinical/pipeline/SectionedFastPipeline.piper)  
+[Sectioned Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/SectionedFastPipeline.piper)  
 
-> $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection }}$<br>
+> $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [FullTokenizerPipeline](ctakes-core#Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -96,7 +78,7 @@ No available configuration parameters.
 <details>
 <summary> Commands and parameters to create a thread-safe plaintext document processing pipeline with UMLS lookup.</summary>
 
-[Ts Default Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/main/org/apache/ctakes/clinical/pipeline/TsDefaultFastPipeline.piper)  
+[Ts Default Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/TsDefaultFastPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe plaintext document processing pipeline with UMLS lookup. }}$<br>
 > <br>
@@ -107,8 +89,8 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [TsDefaultTokenizerPipeline](ctakes-core#Ts-Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker#Ts-Chunker-Sub-Pipe)<br>
@@ -123,11 +105,11 @@ No available configuration parameters.
 
 ### Ts Sectioned Fast Pipeline
 <details>
-<summary> Thread Safe Clinical Pipeline with section, paragraph and list detection</summary>
+<summary> Commands and parameters to create a thread-safe plaintext document processing pipeline with Sections, paragraphs and lists.</summary>
 
-[Ts Sectioned Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/main/org/apache/ctakes/clinical/pipeline/TsSectionedFastPipeline.piper)  
+[Ts Sectioned Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/TsSectionedFastPipeline.piper)  
 
-> $\textcolor{gray}{\textsf{// Thread Safe Clinical Pipeline with section, paragraph and list detection }}$<br>
+> $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe plaintext document processing pipeline with Sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// set the thread count }}$<br>
 > threads 3<br>
@@ -136,8 +118,8 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker#Ts-Chunker-Sub-Pipe)<br>
