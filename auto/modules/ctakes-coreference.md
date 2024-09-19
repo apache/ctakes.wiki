@@ -32,7 +32,345 @@ to a node of type EmptyFSList when the chain is complete.
 
 
 > 
+[Annotation Engines](#Annotation-Engines)  
+[Writers or Consumers](#Writers-or-Consumers)  
+[Utilities](#Utilities)  
 [Piper Files](#Piper-Files)
+
+
+---
+## Annotation Engines
+
+### AbstractPatientConsumer
+<details>
+<summary>Abstract Engine to take action on a patient level instead of document level.</summary>
+
+**Source class:** [```PatientMentionClusterCoreferencer```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/PatientMentionClusterCoreferencer.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** [```org.apache.ctakes.core.patient.AbstractPatientConsumer```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/patient/AbstractPatientConsumer.java)  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|RemovePatient|The Patient Consumer should remove the patient from the cache when finished.|boolean|Yes|true|
+|EngineName|The Name to use for this Patient Consumer.  Must be unique in the pipeline|String|No||
+
+</details>
+
+
+### AbstractPatientConsumer
+<details>
+<summary>Abstract Engine to take action on a patient level instead of document level.</summary>
+
+**Source class:** [```PatientScoringWriter```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/PatientScoringWriter.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** [```org.apache.ctakes.core.patient.AbstractPatientConsumer```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/patient/AbstractPatientConsumer.java)  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|Config|Descriptive string representing configuration of this run|String|Yes||
+|OutputDirectory|Name of chain file in CoNLL format|String|Yes||
+|RemovePatient|The Patient Consumer should remove the patient from the cache when finished.|boolean|Yes|true|
+|EngineName|The Name to use for this Patient Consumer.  Must be unique in the pipeline|String|No||
+
+</details>
+
+
+### AbstractPatientConsumer
+<details>
+<summary>Abstract Engine to take action on a patient level instead of document level.</summary>
+
+**Source class:** [```ThymeAnaforaCrossDocCorefXmlReader```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/ThymeAnaforaCrossDocCorefXmlReader.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** [```org.apache.ctakes.core.patient.AbstractPatientConsumer```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/patient/AbstractPatientConsumer.java)  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|IsTraining|Whether this reader is being called at training or test time, and thus whether gold annotations should be put in document or gold CAS|boolean|Yes||
+|RemovePatient|The Patient Consumer should remove the patient from the cache when finished.|boolean|Yes|true|
+|XmlDirectory|Directory containing cross-document coreference annotations|String|Yes||
+|EngineName|The Name to use for this Patient Consumer.  Must be unique in the pipeline|String|No||
+
+</details>
+
+
+### Coreference (Cluster Rank)
+<details>
+<summary>Coreference annotator using mention-synchronous paradigm.</summary>
+
+**Source class:** [```MentionClusterRankingCoreferenceAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MentionClusterRankingCoreferenceAnnotator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.cleartk.ml.CleartkAnnotator```  
+**Dependencies:** Base Token, Sentence, Section, Paragraph, Identified Annotation, Markable  
+**Products:** Coreference Relation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|classifierFactoryClassName|provides the full name of the ClassifierFactory class to be used.|String|No|org.cleartk.ml.jar. JarClassifierFactory|
+|dataWriterFactoryClassName|provides the full name of the DataWriterFactory class to be used.|String|No|org.cleartk.ml.jar. DefaultDataWriterFactory|
+|isTraining|determines whether this annotator is writing training data or using a classifier to annotate. Normally inferred automatically based on whether or not a DataWriterFactory class has been set.|Boolean|No||
+|ProbabilityOfKeepingANegativeExample|probability that a negative example should be retained for training|double|No||
+
+</details>
+
+
+### Coreference (Clusters)
+<details>
+<summary>Coreference annotator using mention-synchronous paradigm.</summary>
+
+**Source class:** [```MentionClusterCoreferenceAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MentionClusterCoreferenceAnnotator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.cleartk.ml.CleartkAnnotator```  
+**Dependencies:** Base Token, Sentence, Section, Identified Annotation, Markable  
+**Products:** Coreference Relation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|classifierFactoryClassName|provides the full name of the ClassifierFactory class to be used.|String|No|org.cleartk.ml.jar. JarClassifierFactory|
+|dataWriterFactoryClassName|provides the full name of the DataWriterFactory class to be used.|String|No|org.cleartk.ml.jar. DefaultDataWriterFactory|
+|isTraining|determines whether this annotator is writing training data or using a classifier to annotate. Normally inferred automatically based on whether or not a DataWriterFactory class has been set.|Boolean|No||
+|ProbabilityOfKeepingANegativeExample|probability that a negative example should be retained for training|double|No||
+|SingleDocument|Specify that coreferences should be sought for a single document.|boolean|No|true|
+|UseExistingEncoders|Whether to use encoders in output directory during data writing; if we are making multiple calls|boolean|No||
+
+</details>
+
+
+### Event Coreference Annotator
+<details>
+<summary>Annotates Event Coreferences.</summary>
+
+**Source class:** [```EventCoreferenceAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/EventCoreferenceAnnotator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** [```org.apache.ctakes.relationextractor.ae.RelationExtractorAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-relation-extractor/src/main/java/org/apache/ctakes/relationextractor/ae/RelationExtractorAnnotator.java)  
+**Dependencies:** Section, Dependency Node, Identified Annotation, Markable  
+**Products:** Coreference Relation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|classifierFactoryClassName|provides the full name of the ClassifierFactory class to be used.|String|No|org.cleartk.ml.jar. JarClassifierFactory|
+|dataWriterFactoryClassName|provides the full name of the DataWriterFactory class to be used.|String|No|org.cleartk.ml.jar. DefaultDataWriterFactory|
+|isTraining|determines whether this annotator is writing training data or using a classifier to annotate. Normally inferred automatically based on whether or not a DataWriterFactory class has been set.|Boolean|No||
+|PararaphSimilarity|Similarity required to pair paragraphs for coreference|double|No||
+|ProbabilityOfKeepingANegativeExample|probability that a negative example should be retained for training|double|No||
+|ScoreAllPairs|Whether to score all pairs (as in a feature detector|boolean|No||
+|SentenceDistance|Number of sentences allowed between coreferent mentions|int|No||
+
+</details>
+
+
+### Markable Annotator (Deterministic)
+<details>
+<summary>Annotates Markables for use by Coreference Annotators.</summary>
+
+**Source class:** [```DeterministicMarkableAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/DeterministicMarkableAnnotator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Section, Sentence, Identified Annotation, Dependency Node, Tree Node, Timex  
+**Products:** Markable  
+
+No available configuration parameters.  
+
+</details>
+
+
+### Markable Creator (MiPACQ)
+<details>
+<summary>Annotates Markables using a word list.</summary>
+
+**Source class:** [```MipacqMarkableCreator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MipacqMarkableCreator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Base Token, Chunk  
+**Products:** Markable  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|cogVeds||File|No|org/apache/ctakes/coreference/ cogVeds.txt|
+|modalAdj||File|No|org/apache/ctakes/coreference/ modalAdjs.txt|
+|otherVerbs||File|No|org/apache/ctakes/coreference/ otherVerbs.txt|
+
+</details>
+
+
+### Markable Salience Annotator
+<details>
+<summary>Annotates Markable Salience.</summary>
+
+**Source class:** [```MarkableSalienceAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MarkableSalienceAnnotator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.cleartk.ml.CleartkAnnotator```  
+**Dependencies:** Paragraph, Sentence, Markable, Dependency Node  
+**Usables:** Identified Annotation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|classifierFactoryClassName|provides the full name of the ClassifierFactory class to be used.|String|No|org.cleartk.ml.jar. JarClassifierFactory|
+|dataWriterFactoryClassName|provides the full name of the DataWriterFactory class to be used.|String|No|org.cleartk.ml.jar. DefaultDataWriterFactory|
+|isTraining|determines whether this annotator is writing training data or using a classifier to annotate. Normally inferred automatically based on whether or not a DataWriterFactory class has been set.|Boolean|No||
+
+</details>
+
+
+### Person Coreference Annotator
+<details>
+<summary>Annotates coreferences between person mentions.</summary>
+
+**Source class:** [```PersonChainAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/PersonChainAnnotator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Base Token  
+**Products:** Markable, Coreference Relation  
+
+No available configuration parameters.  
+
+</details>
+
+
+### SVM Chain Creator (MiPACQ)
+<details>
+<summary>Creates Coreferences using a Simple Vector Machine.</summary>
+
+**Source class:** [```MipacqSvmChainCreator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MipacqSvmChainCreator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Document Id, Markable  
+**Products:** Coreference Relation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|FragsFile||File|No|org/apache/ctakes/coreference/models/ frags.txt|
+|ModelFile||File|No|org/apache/ctakes/coreference/models/ ne.mayo.rbf.model|
+|StopWords||File|No|org/apache/ctakes/coreference/models/ stop.txt|
+
+</details>
+
+
+### Thread safe Coreference (Clusters)
+<details>
+<summary>Coreference annotator using mention-synchronous paradigm.</summary>
+
+**Source class:** [```ThreadSafeMentionClusterCoreferencer```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/concurrent/ThreadSafeMentionClusterCoreferencer.java)  
+**Source package:** ```org.apache.ctakes.coreference.concurrent```  
+**Parent class:** [```org.apache.ctakes.coreference.ae.MentionClusterCoreferenceAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MentionClusterCoreferenceAnnotator.java)  
+**Dependencies:** Base Token, Sentence, Section, Identified Annotation, Markable  
+**Products:** Coreference Relation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|classifierFactoryClassName|provides the full name of the ClassifierFactory class to be used.|String|No|org.cleartk.ml.jar. JarClassifierFactory|
+|dataWriterFactoryClassName|provides the full name of the DataWriterFactory class to be used.|String|No|org.cleartk.ml.jar. DefaultDataWriterFactory|
+|isTraining|determines whether this annotator is writing training data or using a classifier to annotate. Normally inferred automatically based on whether or not a DataWriterFactory class has been set.|Boolean|No||
+|ProbabilityOfKeepingANegativeExample|probability that a negative example should be retained for training|double|No||
+|SingleDocument|Specify that coreferences should be sought for a single document.|boolean|No|true|
+|UseExistingEncoders|Whether to use encoders in output directory during data writing; if we are making multiple calls|boolean|No||
+
+</details>
+
+
+### Thread safe Markable Salience Annotator
+<details>
+<summary>Annotates Markable Salience.</summary>
+
+**Source class:** [```ThreadSafeMarkableSalienceAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/concurrent/ThreadSafeMarkableSalienceAnnotator.java)  
+**Source package:** ```org.apache.ctakes.coreference.concurrent```  
+**Parent class:** [```org.apache.ctakes.coreference.ae.MarkableSalienceAnnotator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MarkableSalienceAnnotator.java)  
+**Dependencies:** Paragraph, Sentence, Markable, Dependency Node  
+**Usables:** Identified Annotation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|classifierFactoryClassName|provides the full name of the ClassifierFactory class to be used.|String|No|org.cleartk.ml.jar. JarClassifierFactory|
+|dataWriterFactoryClassName|provides the full name of the DataWriterFactory class to be used.|String|No|org.cleartk.ml.jar. DefaultDataWriterFactory|
+|isTraining|determines whether this annotator is writing training data or using a classifier to annotate. Normally inferred automatically based on whether or not a DataWriterFactory class has been set.|Boolean|No||
+
+</details>
+
+
+---
+## Writers or Consumers
+
+### ODIE Vector File Writer
+<details>
+<summary>Write ODIE Vector File.</summary>
+
+**Source class:** [```ODIEVectorFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/cc/ODIEVectorFileWriter.java)  
+**Source package:** ```org.apache.ctakes.coreference.cc```  
+**Parent class:** ```org.apache.uima.analysis_component.JCasAnnotator_ImplBase```  
+**Dependencies:** Document Id, Markable  
+
+No available configuration parameters.  
+
+</details>
+
+
+---
+## Utilities
+
+### Coreference Copier
+<details>
+<summary>Copy relations from Gold viewCas to current</summary>
+
+**Source class:** [```CopyCoreferenceRelations```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/CopyCoreferenceRelations.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Markable, Coreference Relation, Dependency Node  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|Dropout||boolean|No||
+|GoldViewName|View containing gold standard annotations|String|No||
+
+</details>
+
+
+### Coreference Score Writer
+<details>
+<summary>Writes scores of system coreference chains compared to chains in a Gold View.</summary>
+
+**Source class:** [```CoreferenceChainScoringOutput```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/CoreferenceChainScoringOutput.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Markable, Coreference Relation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|Append|Whether output should be appended or newly created|boolean|Yes||
+|Config|Descriptive string representing configuration of this run|String|Yes||
+|OutputDirectory|Name of chain file in CoNLL format|String|Yes||
+|GoldViewName|Name of gold view in jcas|String|No||
+
+</details>
+
+
+### Markable Expander (MiPACQ)
+<details>
+<summary>Expands Markable text spans to cover a noun phrase.</summary>
+
+**Source class:** [```MipacqMarkableExpander```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MipacqMarkableExpander.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Markable, Chunk  
+
+No available configuration parameters.  
+
+</details>
+
+
+### Markable Pair Creator (MiPACQ)
+<details>
+<summary>Pairs Markables using a stop word list.</summary>
+
+**Source class:** [```MipacqMarkablePairGenerator```](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/main/java/org/apache/ctakes/coreference/ae/MipacqMarkablePairGenerator.java)  
+**Source package:** ```org.apache.ctakes.coreference.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+**Dependencies:** Sentence, Markable, Chunk  
+**Usables:** Identified Annotation  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|StopFile||File|No|org/apache/ctakes/coreference/models/ stop.txt|
+
+</details>
 
 
 ---
@@ -50,11 +388,11 @@ to a node of type EmptyFSList when the chain is complete.
 > $\textcolor{gray}{\textsf{// A Dependency Parser is necessary, but is usually added for assertion so don't add one here }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Constituency Parser adds Terminal Treebank Nodes, needed to create Markables }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ConstituencyParser}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ConstituencyParser](ctakes-constituency-parser#Constituency-Parser)<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{DeterministicMarkableAnnotator}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{MarkableSalienceAnnotator}}$ /org/apache/ctakes/temporal/models/salience/model.jar<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{MentionClusterCoreferenceAnnotator}}$ /org/apache/ctakes/coreference/models/mention-cluster/model.jar<br>
+> $\textcolor{green}{\textsf{add}}$ [DeterministicMarkableAnnotator](ctakes-coreference#Markable-Annotator-(Deterministic))<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [MarkableSalienceAnnotator](ctakes-coreference#Markable-Salience-Annotator) /org/apache/ctakes/temporal/models/salience/model.jar<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [MentionClusterCoreferenceAnnotator](ctakes-coreference#Coreference-(Clusters)) /org/apache/ctakes/coreference/models/mention-cluster/model.jar<br>
 </details>
 
 
@@ -201,7 +539,7 @@ to a node of type EmptyFSList when the chain is complete.
 > $\textcolor{gray}{\textsf{// Constituency Parser adds Terminal Treebank Nodes, needed to create Markables }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeConstituencyParser}}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{DeterministicMarkableAnnotator}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [DeterministicMarkableAnnotator](ctakes-coreference#Markable-Annotator-(Deterministic))<br>
 > $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeMarkableSalienceAnnotator}}$ /org/apache/ctakes/temporal/models/salience/model.jar<br>
 > $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeMentionClusterCoreferencer}}$ /org/apache/ctakes/coreference/models/mention-cluster/model.jar<br>
 </details>

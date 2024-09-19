@@ -1,6 +1,120 @@
 # ctakes-examples
 > 
+[Collection Readers](#Collection-Readers)  
+[Annotation Engines](#Annotation-Engines)  
+[Writers or Consumers](#Writers-or-Consumers)  
 [Piper Files](#Piper-Files)
+
+
+---
+## Collection Readers
+
+### LetterColumnReader
+<details>
+<summary>Build Patient document text from columnar Letter text.</summary>
+
+**Source class:** [```LetterColumnReader```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cr/LetterColumnReader.java)  
+**Source package:** ```org.apache.ctakes.examples.cr```  
+**Parent class:** [```org.apache.ctakes.core.cr.AbstractFileTreeReader```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cr/AbstractFileTreeReader.java)  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|InputDirectory|Directory for all input files.|String|Yes||
+|CRtoSpace|Change windows-format CR + LF character sequences to LF + <Space>.|boolean|No||
+|Encoding|The character encoding used by the input files.|String|No||
+|Extensions|The extensions of the files that the collection reader will read.|String[]|No|*|
+|KeepCR|Keep windows-format carriage return characters at line endings.  This will only keep existing characters, it will not add them.|boolean|No||
+|PatientLevel|The level in the directory hierarchy at which patient identifiers exist.Default value is 1; directly under root input directory.|int|No||
+|StripQuotes|Replace document-enclosing quote characters with space characters.|boolean|No||
+|WriteBanner|Write a large banner at each major step of the pipeline.|String|No|no|
+
+</details>
+
+
+---
+## Annotation Engines
+
+### BodySideFinder
+<details>
+<summary>Assigns Body Side to Anatomic Sites.</summary>
+
+**Source class:** [```BodySideFinder```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/ae/BodySideFinder.java)  
+**Source package:** ```org.apache.ctakes.examples.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+
+No available configuration parameters.  
+
+</details>
+
+
+### RegexBpFinder
+<details>
+<summary>Detect Blood Pressure values in Vital Signs Section</summary>
+
+**Source class:** [```RegexBpFinder```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/ae/RegexBpFinder.java)  
+**Source package:** ```org.apache.ctakes.examples.ae```  
+**Parent class:** ```org.apache.uima.fit.component.JCasAnnotator_ImplBase```  
+
+No available configuration parameters.  
+
+</details>
+
+
+---
+## Writers or Consumers
+
+### Procedure Table Writer
+<details>
+<summary>Writes a table of Procedure information to file, sorted by character index.</summary>
+
+**Source class:** [```RTTableFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cc/RTTableFileWriter.java)  
+**Source package:** ```org.apache.ctakes.examples.cc```  
+**Parent class:** [```org.apache.ctakes.core.cc.AbstractTableFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cc/AbstractTableFileWriter.java)  
+**Dependencies:** Document Id, Identified Annotation  
+**Usables:** Document Id Prefix  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|OutputDirectory|Directory for all output files.|File|Yes||
+|SubDirectory|SubDirectory for files.|String|No||
+|TableType|Type of Table to write to File. Possible values are: BSV, CSV, HTML, TAB|String|No||
+
+</details>
+
+
+### TokenSpanWriter
+<details>
+<summary>Writes files listing base tokens and their spans in a directory tree.</summary>
+
+**Source class:** [```TokenSpanWriter```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cc/TokenSpanWriter.java)  
+**Source package:** ```org.apache.ctakes.examples.cc```  
+**Parent class:** [```org.apache.ctakes.core.cc.AbstractJCasFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cc/AbstractJCasFileWriter.java)  
+**Usables:** Document Id Prefix, Base Token  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|OutputDirectory|Directory for all output files.|File|Yes||
+|SubDirectory|SubDirectory for files.|String|No||
+
+</details>
+
+
+### XMI Writer (Dir Tree, Views)
+<details>
+<summary>Writes XMI files with full representation of input text and all extracted information per View.</summary>
+
+**Source class:** [```FileTreeViewXmiWriter```](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/main/java/org/apache/ctakes/examples/cc/FileTreeViewXmiWriter.java)  
+**Source package:** ```org.apache.ctakes.examples.cc```  
+**Parent class:** [```org.apache.ctakes.core.cc.AbstractJCasFileWriter```](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/cc/AbstractJCasFileWriter.java)  
+**Dependencies:** Document Id  
+**Usables:** Document Id Prefix  
+
+|Parameter|Description|Class|Required|Default|
+|---|---|:---:|:---:|---|
+|OutputDirectory|Directory for all output files.|File|Yes||
+|SubDirectory|SubDirectory for files.|String|No||
+
+</details>
 
 
 ---
@@ -20,7 +134,7 @@
 > <br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{WriteNlpFhir}}$= $\textcolor{violet}{\textsf{true}}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{FhirJsonFileWriter}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [FhirJsonFileWriter](ctakes-fhir#FHIR-JSON-File-Writer-(Dir-Tree))<br>
 > <br>
 </details>
 
@@ -42,8 +156,8 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers. }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -52,7 +166,7 @@
 > <br>
 > $\textcolor{gray}{\textsf{// Use the new case sensitive dictionary lookup. }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa}}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{CasedAnnotationFinder}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators. }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
@@ -111,8 +225,8 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Always need these ... }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -193,8 +307,8 @@
 > $\textcolor{gray}{\textsf{//load DefaultTokenizerPipeline }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Refined tokens, Parts of Speech. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
@@ -237,7 +351,7 @@
 > $\textcolor{green}{\textsf{add}}$ [FileTreeXmiWriter](ctakes-core#XMI-Writer-(Dir-Tree)) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{xmi}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Temporal Events and Times in Anafora format, write to subdirectory. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{EventTimeAnaforaWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{anafora}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [EventTimeAnaforaWriter](ctakes-temporal#Event-Time-Anafora-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{anafora}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Write some information about the run. }}$<br>
 > $\textcolor{green}{\textsf{addLast}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.core.util.log.FinishedLogger}}$<br>
@@ -256,11 +370,11 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// New case-sensitive dictionary lookup }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa_2}}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{CasedAnnotationFinder}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Simple writer for Demo }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConAnnotationWriter}}$<br>
@@ -277,7 +391,7 @@
 > <br>
 > $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.fhir.cr}}$<br>
 > <br>
-> $\textcolor{teal}{\textsf{reader}}$ $\textcolor{blue}{\textsf{FhirJsonFileReader}}$<br>
+> $\textcolor{teal}{\textsf{reader}}$ [FhirJsonFileReader](ctakes-fhir#FhirJsonFileReader)<br>
 > <br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$<br>
 </details>
@@ -295,9 +409,9 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// add the simple Hello World Annotator }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.examples.ae.ExampleHelloWorldAnnotator}}$<br>
@@ -316,9 +430,9 @@
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/examples/pipeline/HelloWorld.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Assertion engines require dependencies }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{ClearNLPDependencyParserAE}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
 > $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by assertion }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ClearNLPSemanticRoleLabelerAE}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use the assertion mini pipeline }}$<br>
 > $\textcolor{gray}{\textsf{// load parameters used by the following engines }}$<br>
@@ -346,9 +460,9 @@
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/core/pipeline/DefaultTokenizerPipeline.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Change the umls and password parameters below }}$<br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ctakes.umlsuser}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$ $\textcolor{purple}{\textsf{ctakes.umlspw}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$<br>
@@ -463,7 +577,7 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjJmsSender}}$ $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > $\textcolor{gray}{\textsf{//add PbjStompSender SendQueue=JavaToPy SendStop=yes }}$<br>
 </details>
 
@@ -478,7 +592,7 @@
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Get cas from Artemis. }}$<br>
-> $\textcolor{teal}{\textsf{reader}}$ $\textcolor{blue}{\textsf{PbjReceiver}}$ $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
+> $\textcolor{teal}{\textsf{reader}}$ [PbjReceiver](ctakes-pbj#PbjReceiver) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
@@ -558,7 +672,7 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjJmsSender}}$ $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 </details>
 
@@ -615,12 +729,12 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjJmsSender}}$ $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// At this point the python process should handle the cas, before sending it "back". }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Receive CAS from Artemis at the specified queue. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{PbjReceiverAE}}$ $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjReceiverAE](ctakes-pbj#PbjReceiverAE) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
@@ -632,7 +746,7 @@
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.plaintext.PrettyTextWriterFit}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{text}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Stop the Artemis Broker }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ArtemisStopper}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj#ArtemisStopper)<br>
 > <br>
 </details>
 
@@ -651,12 +765,12 @@
 > $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{POSTagger}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{//addDescription LvgAnnotator }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{ThreadSafeLvg}}$<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [ThreadSafeLvg](ctakes-lvg#Thread-Safe-LVG)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe.piper](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
@@ -684,7 +798,7 @@
 > $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Always need these ... }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafePosTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
