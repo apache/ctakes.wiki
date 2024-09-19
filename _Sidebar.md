@@ -16,7 +16,7 @@
 ### Pipelines
 
 - [Pipeline Introduction](Pipeline_Intro)
-- [Default Clinical Pipelines](ctakes-clinical-pipeline)
+- [Default Clinical Pipelines](ctakes-default-clinical-pipeline)
 - [Piper File Introduction](Piper+Files)
 - [Piper File List](Piper+File+List)
 
