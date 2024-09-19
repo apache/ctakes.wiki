@@ -81,7 +81,7 @@ This project provides a [Apache UIMA](https://uima.apache.org/) wrapper around t
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a default chunker processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [Chunker](ctakes-chunker#Chunker)<br>
+> $\textcolor{green}{\textsf{add}}$ [Chunker](ctakes-chunker.md#Chunker)<br>
 > $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,NP 1<br>
 > $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,PP,NP 2<br>
 </details>

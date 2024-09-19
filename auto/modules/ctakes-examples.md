@@ -155,7 +155,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{WriteNlpFhir}}$= $\textcolor{violet}{\textsf{true}}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [FhirJsonFileWriter](ctakes-fhir#FHIR-JSON-File-Writer-(Dir-Tree))<br>
+> $\textcolor{green}{\textsf{add}}$ [FhirJsonFileWriter](ctakes-fhir.md#FHIR-JSON-File-Writer-(Dir-Tree))<br>
 > <br>
 </details>
 
@@ -174,23 +174,23 @@ No available configuration parameters.
 > $\textcolor{teal}{\textsf{reader}}$ $\textcolor{blue}{\textsf{ApacheConDemoReader}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Chunkers. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker.md#Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{//load DictionarySubPipe }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use the new case sensitive dictionary lookup. }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
+> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast.md#CasedAnnotationFinder)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion.md#Attribute-Cleartk-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Html output }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
@@ -230,7 +230,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Use our simple extension of AbstractJCasFileWriter. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConDemoWriter}}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [FileTreeXmiWriter](ctakes-core#XMI-Writer-(Dir-Tree)) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{XMI}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [FileTreeXmiWriter](ctakes-core.md#XMI-Writer-(Dir-Tree)) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{XMI}}$<br>
 </details>
 
 
@@ -243,21 +243,21 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Demo pipeline with coreference resolution and a custom writer. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// use the standard tokenizer pipeline: }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Always need these ... }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{add}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker.md#Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
 > $\textcolor{gray}{\textsf{//set minimumSpan=2 }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast.md#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Cleartk Entity Attributes (negation, uncertainty, etc.) }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion.md#Attribute-Cleartk-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Location. }}$<br>
 > $\textcolor{gray}{\textsf{//add LocationOfRelationExtractorAnnotator classifierJarPath=/org/apache/ctakes/relationextractor/models/location\\_of/model.jar }}$<br>
@@ -266,7 +266,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{//load TemporalSubPipe }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreferences (e.g. patient = he) }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference.md#Coref-Sub-Pipe)<br>
 > <br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConCorefWriter}}$<br>
 </details>
@@ -282,12 +282,12 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// Annotate sections by known regex }}$<br>
 > $\textcolor{gray}{\textsf{//add BsvRegexSectionizer }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SimpleSegmentAnnotator](ctakes-core#Single-Sectionizer)<br>
+> $\textcolor{green}{\textsf{add}}$ [SimpleSegmentAnnotator](ctakes-core.md#Single-Sectionizer)<br>
 > <br>
 > $\textcolor{gray}{\textsf{//add ParagraphAnnotator }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{//add SentenceDetector }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SentenceDetectorAnnotatorBIO](ctakes-core#Prose-Sentence-Detector) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/core/models/sentdetect/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SentenceDetectorAnnotatorBIO](ctakes-core.md#Prose-Sentence-Detector) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/core/models/sentdetect/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save simple information }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConSentenceWriter}}$<br>
@@ -323,23 +323,23 @@ No available configuration parameters.
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{WriteBanner}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, BIO Sentence Detector (lumper), Paragraphs, Lists. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [FullTokenizerPipeline](ctakes-core#Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [FullTokenizerPipeline](ctakes-core.md#Full-Tokenizer-Pipeline)<br>
 > $\textcolor{gray}{\textsf{// OR use the standard tokenizer pipeline: }}$<br>
 > $\textcolor{gray}{\textsf{//load DefaultTokenizerPipeline }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Refined tokens, Parts of Speech. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{add}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker#Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [ChunkerSubPipe](ctakes-chunker.md#Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup. }}$<br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{minimumSpan}}$= $\textcolor{violet}{\textsf{2}}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast.md#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Cleartk Entity Attributes (negation, uncertainty, etc.). }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe](ctakes-assertion.md#Attribute-Cleartk-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Entity Relations (degree/severity, anatomical location). }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [RelationSubPipe](ctakes-relation-extractor#Relation-Sub-Pipe)<br>
@@ -348,11 +348,11 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal#Temporal-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreferences (e.g. patient = he). }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference.md#Coref-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Token covered text and token span offsets.  Write bev (default) and html styles. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv_tokens}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html_tokens}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core.md#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv_tokens}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core.md#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html_tokens}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Html output, write to subdirectory. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html}}$<br>
@@ -364,12 +364,12 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.fhir.cc.FhirJsonFileWriter}}$ $\textcolor{purple}{\textsf{WriteNlpFhir}}$= $\textcolor{violet}{\textsf{true}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{fhir}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Table output, write to subdirectory.  Write bsv (default), csv and html styles. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv_table}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{csv_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{CSV}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core.md#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv_table}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core.md#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{csv_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{CSV}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core.md#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// XMI output, write to subdirectory.  Warning: these can be very large. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [FileTreeXmiWriter](ctakes-core#XMI-Writer-(Dir-Tree)) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{xmi}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [FileTreeXmiWriter](ctakes-core.md#XMI-Writer-(Dir-Tree)) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{xmi}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Temporal Events and Times in Anafora format, write to subdirectory. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ [EventTimeAnaforaWriter](ctakes-temporal#Event-Time-Anafora-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{anafora}}$<br>
@@ -388,14 +388,14 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Demo pipeline for case-sensitive dictionary lookup. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// New case-sensitive dictionary lookup }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa_2}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
+> $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast.md#CasedAnnotationFinder)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Simple writer for Demo }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConAnnotationWriter}}$<br>
@@ -412,7 +412,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.fhir.cr}}$<br>
 > <br>
-> $\textcolor{teal}{\textsf{reader}}$ [FhirJsonFileReader](ctakes-fhir#FhirJsonFileReader)<br>
+> $\textcolor{teal}{\textsf{reader}}$ [FhirJsonFileReader](ctakes-fhir.md#FhirJsonFileReader)<br>
 > <br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$<br>
 </details>
@@ -427,10 +427,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the ctakes-examples "Hello World" pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
@@ -451,9 +451,9 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/examples/pipeline/HelloWorld.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Assertion engines require dependencies }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser.md#ClearNLP-Dependency-Parser)<br>
 > $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by assertion }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
+> $\textcolor{green}{\textsf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser.md#ClearNLP-Semantic-Role-Labeler)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use the assertion mini pipeline }}$<br>
 > $\textcolor{gray}{\textsf{// load parameters used by the following engines }}$<br>
@@ -481,7 +481,7 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/core/pipeline/DefaultTokenizerPipeline.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
@@ -489,7 +489,7 @@ No available configuration parameters.
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ctakes.umlsuser}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$ $\textcolor{purple}{\textsf{ctakes.umlspw}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe.piper](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe.piper](ctakes-dictionary-lookup-fast.md#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Collect discovered UMLS Concept Unique Identifiers (CUI) for post-run information }}$<br>
 > collectCuis<br>
@@ -508,7 +508,7 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/examples/pipeline/HelloWorld.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Named Entity Context Entity Attribute annotators }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [NeContextsSubPipe.piper](ctakes-ne-contexts#Ne-Contexts-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [NeContextsSubPipe.piper](ctakes-ne-contexts.md#Ne-Contexts-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Collect discovered Entity information for post-run access }}$<br>
 > collectEntities<br>
@@ -527,7 +527,7 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{org/apache/ctakes/examples/pipeline/HelloWorld.piper}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe.piper](ctakes-assertion#Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [AttributeCleartkSubPipe.piper](ctakes-assertion.md#Attribute-Cleartk-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Collect discovered Entity information for post-run access }}$<br>
 > collectEntities<br>
@@ -567,7 +567,7 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj.md#Pbj-Starter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Start another instance of cTAKES, running the pipeline in StartAllExample\\_end.piper }}$<br>
@@ -575,7 +575,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core.md#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -587,7 +587,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{sentence_printer_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core.md#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{sentence_printer_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -595,10 +595,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj.md#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > $\textcolor{gray}{\textsf{//add PbjStompSender SendQueue=JavaToPy SendStop=yes }}$<br>
 </details>
 
@@ -613,10 +613,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Get cas from Artemis. }}$<br>
-> $\textcolor{teal}{\textsf{reader}}$ [PbjReceiver](ctakes-pbj#PbjReceiver) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
+> $\textcolor{teal}{\textsf{reader}}$ [PbjReceiver](ctakes-pbj.md#PbjReceiver) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core.md#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save HTML. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html}}$<br>
@@ -625,7 +625,7 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.plaintext.PrettyTextWriterFit}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{text}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Perform steps to stop the pbj pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStopper](ctakes-pbj#Pbj-Stopper)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStopper](ctakes-pbj.md#Pbj-Stopper)<br>
 </details>
 
 
@@ -662,7 +662,7 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj.md#Pbj-Starter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Start another instance of cTAKES, running the pipeline in StartAllExample\\_end.piper }}$<br>
@@ -670,7 +670,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core.md#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -682,7 +682,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{word_finder_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core.md#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{word_finder_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -690,10 +690,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj.md#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 </details>
 
@@ -728,7 +728,7 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj.md#Pbj-Starter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Start the python bit of the full pipeline. }}$<br>
@@ -739,7 +739,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava"<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core.md#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava"<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -747,18 +747,18 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj.md#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// At this point the python process should handle the cas, before sending it "back". }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Receive CAS from Artemis at the specified queue. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjReceiverAE](ctakes-pbj#PbjReceiverAE) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjReceiverAE](ctakes-pbj.md#PbjReceiverAE) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core.md#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save HTML. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html}}$<br>
@@ -767,7 +767,7 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.plaintext.PrettyTextWriterFit}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{text}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Stop the Artemis Broker }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj#ArtemisStopper)<br>
+> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj.md#ArtemisStopper)<br>
 > <br>
 </details>
 
@@ -783,21 +783,21 @@ No available configuration parameters.
 > readFiles org/apache/ctakes/examples/notes<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline.piper](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
 > $\textcolor{gray}{\textsf{// The POSTagger has a -complex- startup, but it can create its own description to handle it }}$<br>
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{//addDescription LvgAnnotator }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ThreadSafeLvg](ctakes-lvg#Thread-Safe-LVG)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [ThreadSafeLvg](ctakes-lvg.md#Thread-Safe-LVG)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe.piper](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe.piper](ctakes-dictionary-lookup-fast.md#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Named Entity Context Entity Attribute annotators }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [NeContextsSubPipe.piper](ctakes-ne-contexts#Ne-Contexts-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [NeContextsSubPipe.piper](ctakes-ne-contexts.md#Ne-Contexts-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Collect discovered Entity information for post-run access }}$<br>
 > collectEntities<br>
@@ -838,7 +838,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ForceExit}}$= $\textcolor{violet}{\textsf{no}}$<br>
 > $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj.md#Pbj-Starter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Start another instance of cTAKES, running the pipeline in StartAllExample\\_end.piper }}$<br>
@@ -846,7 +846,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core.md#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -858,7 +858,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{sentence_printer_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core.md#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{sentence_printer_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -866,10 +866,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj.md#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 </details>
 
 
@@ -885,21 +885,21 @@ No available configuration parameters.
 > threads 3<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, BIO Sentence Detector (lumper), Paragraphs, Lists }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core.md#Ts-Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Always need these ... }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
+> $\textcolor{green}{\textsf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer.md#Context-Dependent-Annotator)<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafePosTagger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Chunkers }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker#Ts-Chunker-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsChunkerSubPipe](ctakes-chunker.md#Ts-Chunker-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{minimumSpan}}$= $\textcolor{violet}{\textsf{2}}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDictionarySubPipe](ctakes-dictionary-lookup-fast#Ts-Dictionary-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsDictionarySubPipe](ctakes-dictionary-lookup-fast.md#Ts-Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Cleartk Entity Attributes (negation, uncertainty, etc.) }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsAttributeCleartkSubPipe](ctakes-assertion#Ts-Attribute-Cleartk-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsAttributeCleartkSubPipe](ctakes-assertion.md#Ts-Attribute-Cleartk-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Entity Relations (degree/severity, anatomical location) }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [TsRelationSubPipe](ctakes-relation-extractor#Ts-Relation-Sub-Pipe)<br>
@@ -908,7 +908,7 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreferences (e.g. patient = he) }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference.md#Ts-Coref-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Html output }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$<br>
@@ -950,7 +950,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ForceExit}}$= $\textcolor{violet}{\textsf{no}}$<br>
 > $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj.md#Pbj-Starter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Start another instance of cTAKES, running the pipeline in StartAllExample\\_end.piper }}$<br>
@@ -958,7 +958,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textsf{add}}$ [CtakesRunner](ctakes-core.md#CtakesRunner) $\textcolor{purple}{\textsf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -970,7 +970,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
 > $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{word_finder_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core.md#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{word_finder_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -978,10 +978,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj.md#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 </details>
 
@@ -1017,7 +1017,7 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{//  Sets up required parameters, starts your Artemis Broker, pips the PBJ project. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj#Pbj-Starter)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [PbjStarter](ctakes-pbj.md#Pbj-Starter)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Start the python bit of the full pipeline. }}$<br>
@@ -1028,7 +1028,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
 > $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava"<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core.md#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava"<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -1036,18 +1036,18 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjJmsSender](ctakes-pbj.md#PbjJmsSender) $\textcolor{purple}{\textsf{SendQueue}}$= $\textcolor{violet}{\textsf{JavaToPy}}$ $\textcolor{purple}{\textsf{SendStop}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// At this point the python process should handle the cas, before sending it "back". }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Receive CAS from Artemis at the specified queue. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjReceiverAE](ctakes-pbj#PbjReceiverAE) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjReceiverAE](ctakes-pbj.md#PbjReceiverAE) $\textcolor{purple}{\textsf{ReceiveQueue}}$= $\textcolor{violet}{\textsf{PyToJava}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save a nice table. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core.md#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{table}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Save HTML. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html}}$<br>
@@ -1056,7 +1056,7 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.plaintext.PrettyTextWriterFit}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{text}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Stop the Artemis Broker }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj#ArtemisStopper)<br>
+> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj.md#ArtemisStopper)<br>
 > <br>
 </details>
 
@@ -1070,7 +1070,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with an XMI reader component to feed ctakes XMI files as input instead of plain text files. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Read XMI File using -i from the command line to specify input file }}$<br>
-> $\textcolor{teal}{\textsf{reader}}$ [XmiTreeReader](ctakes-core#XMI-Tree-Reader)<br>
+> $\textcolor{teal}{\textsf{reader}}$ [XmiTreeReader](ctakes-core.md#XMI-Tree-Reader)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Write html }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
@@ -1082,7 +1082,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{//add property.plaintext.PropertyTextWriterFit }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Writes a list of Semantic information about discovered annotations to files. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{TUI}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core.md#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{TUI}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Announce completion }}$<br>
 > $\textcolor{green}{\textsf{addLast}}$ $\textcolor{blue}{\textsf{util.log.FinishedLogger}}$<br>
