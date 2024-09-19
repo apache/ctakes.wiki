@@ -27,13 +27,13 @@ allowing what we hoped for above and more.
 <details>
 <summary>How it Works</summary>
 
-![](../../images/step_1.png)
+![](./images/step_1.png)
 
-![](../../images/step_2.png)
+![](./images/step_2.png)
 
-![](../../images/step_3.png)
+![](./images/step_3.png)
 
-![](../../images/step_4.png)
+![](./images/step_4.png)
 </details>
 
 <details>
