@@ -8,11 +8,11 @@
 # Example Piper File Run in an IDE:
 I'll show you step by step on how to run BigPipeline in an IDE below.
 
-1. Find BigPipeline in the file list under ```ctakes\ctakes-examples\src\user\resources\org\apache\ctakes\examples\pipeline\BigPipeline.piper ```
+1. Find BigPipeline in the file list under ```src/user/resources/org/apache/ctakes/examples/pipeline/BigPipeline.piper ```
 
 2. Create a configuration with the necessary parameters.
 
-![alt text](https://github.com/apache/ctakes/blob/main/ctakes-ytex-web/src/main/webapp/images/piper_config_img.PNG)
+![alt text](images/piper_config_img.PNG)
 
 3. Example parameters:
 ```
