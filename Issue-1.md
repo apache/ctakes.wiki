@@ -1,0 +1,1 @@
+PBJ has many moving parts, relies upon 3rd party executables and properly configured system.  It attempts to make everything transparent for the user, but on some systems parts of the pbj process may require steps to be performed manually. etc. etc.”
