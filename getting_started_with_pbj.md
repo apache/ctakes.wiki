@@ -1,9 +1,5 @@
 -recc python virtual env (venv)
 
--install artemis
-
--create a broker 
-
 # Artemis Instructions For making a Broker:
 -First download ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
 -Naviagate to the downloaded apache-artemis folder in your command line<br/>
