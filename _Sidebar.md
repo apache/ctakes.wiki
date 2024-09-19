@@ -5,7 +5,7 @@
 
 - [New in v6](Differences+between+5.0+and+6.0)
 - [New in v5](Differences+between+4.0+and+5.0)
-- [Videos](Videos)
+- [Videos](manual/howto/Videos.md)
 
 ### Running cTAKES
 
@@ -15,8 +15,8 @@
 
 ### Pipelines
 
-- [Pipeline Introduction](Default-Clinical-Pipeline)
-- [Default Clinical Pipelines](ctakes-clinical-pipeline)
+- [Pipeline Introduction](Pipeline_Intro)
+- [Default Clinical Pipelines](ctakes-default-clinical-pipeline)
 - [Piper File Introduction](Piper+Files)
 - [Piper File List](Piper+File+List)
 
@@ -53,7 +53,7 @@
 - [Collection Readers](Collection-Readers)
 - [Annotation Engines](Annotation-Engines)
 - [Writers or Consumers](Writers-or-Consumers)
-- [Utilities](Utilities)
+- [Utilities](auto/utils/Utilities.md)
 
 ### Examples
 
@@ -69,10 +69,10 @@
 
 ### General
 
-- [History](history)
+- [History](manual/history.md)
 - [Citation](manual/Citation.md)
 - [License](https://www.apache.org/licenses)
 - [Security](https://www.apache.org/security)
-- [Get Involved](Get-Involved)
+- [Get Involved](manual/Get-Involved.md)
 - [Apache™ Sponsorship](https://www.apache.org/foundation/sponsorship.html)
 - [Thank you](https://www.apache.org/foundation/thanks.html)

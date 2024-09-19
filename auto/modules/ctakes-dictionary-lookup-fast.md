@@ -217,7 +217,7 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 > $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{umlsKey}}$= $\textcolor{violet}{\textsf{key}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [DefaultJCasTermAnnotator](ctakes-dictionary-lookup-fast.md#Dictionary-Lookup-(Default))<br>
+> $\textcolor{green}{\textsf{add}}$ [DefaultJCasTermAnnotator](ctakes-dictionary-lookup-fast#Dictionary-Lookup-(Default))<br>
 </details>
 
 

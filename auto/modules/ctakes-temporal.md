@@ -1093,10 +1093,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with degree-of, location-of, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with degree-of and location-of relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultRelationPipeline](ctakes-relation-extractor.md#Default-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultRelationPipeline](ctakes-relation-extractor#Default-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal.md#Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal#Temporal-Sub-Pipe)<br>
 </details>
 
 
@@ -1109,10 +1109,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with events, times, event-event and event-time relations plus event-document creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultFastPipeline](ctakes-clinical-pipeline.md#Default-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultFastPipeline](ctakes-clinical-pipeline#Default-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal.md#Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal#Temporal-Sub-Pipe)<br>
 </details>
 
 
@@ -1125,10 +1125,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection with degree-of and location-of relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [SectionedRelationPipeline](ctakes-relation-extractor.md#Sectioned-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [SectionedRelationPipeline](ctakes-relation-extractor#Sectioned-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal.md#Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal#Temporal-Sub-Pipe)<br>
 </details>
 
 
@@ -1141,10 +1141,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [SectionedFastPipeline](ctakes-clinical-pipeline.md#Sectioned-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [SectionedFastPipeline](ctakes-clinical-pipeline#Sectioned-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal.md#Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TemporalSubPipe](ctakes-temporal#Temporal-Sub-Pipe)<br>
 </details>
 
 
@@ -1158,19 +1158,19 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// 'Generic' Events.  Use addDescription and let the EventAnnotator set itself up with defaults. }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [EventAnnotator](ctakes-temporal.md#Event-Annotator)<br>
+> $\textcolor{green}{\textsf{addDescription}}$ [EventAnnotator](ctakes-temporal#Event-Annotator)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Times.  Use addLogged to log start and finish of processing.  There aren't default models, so set specifically }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [BackwardsTimeAnnotator](ctakes-temporal.md#Backward-Timex-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/timeannotator/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [BackwardsTimeAnnotator](ctakes-temporal#Backward-Timex-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/timeannotator/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// DocTimeRel: the relation bin for Events to the Document Creation Time. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [DocTimeRelAnnotator](ctakes-temporal.md#DocTimeRel-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/doctimerel/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [DocTimeRelAnnotator](ctakes-temporal#DocTimeRel-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/doctimerel/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Event - Time binary relations. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [EventTimeRelationAnnotator](ctakes-temporal.md#E-T-TLinker) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/eventtime/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [EventTimeRelationAnnotator](ctakes-temporal#E-T-TLinker) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/eventtime/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Event - Event binary relations. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [EventEventRelationAnnotator](ctakes-temporal.md#E-E-TLinker) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/eventevent/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [EventEventRelationAnnotator](ctakes-temporal#E-E-TLinker) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/temporal/models/eventevent/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{//  Need to improve.  Generic Events (head words) should be replaced by overlapping subclasses with relations adjusted. }}$<br>
 > $\textcolor{gray}{\textsf{//add FullTemporalExtractionPipeline.CopyPropertiesToTemporalEventAnnotator }}$<br>
@@ -1186,10 +1186,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Thread Safe Clinical Pipeline with degree-of and location-of relations, events, times, temporal abd event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe Clinical Pipeline with degree-of and location-of relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultRelationPipeline](ctakes-relation-extractor.md#Ts-Default-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultRelationPipeline](ctakes-relation-extractor#Ts-Default-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal.md#Ts-Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)<br>
 </details>
 
 
@@ -1202,10 +1202,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Thread Safe Default Clinical Pipeline with events, times, event-event and event-time relations plus event-document creation time relations }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe Clinical Pipeline. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultFastPipeline](ctakes-clinical-pipeline.md#Ts-Default-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultFastPipeline](ctakes-clinical-pipeline#Ts-Default-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal.md#Ts-Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)<br>
 </details>
 
 
@@ -1219,10 +1219,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection with degree-of and location-of relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedRelationPipeline](ctakes-relation-extractor.md#Ts-Sectioned-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedRelationPipeline](ctakes-relation-extractor#Ts-Sectioned-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal.md#Ts-Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)<br>
 </details>
 
 
@@ -1236,10 +1236,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedFastPipeline](ctakes-clinical-pipeline.md#Ts-Sectioned-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedFastPipeline](ctakes-clinical-pipeline#Ts-Sectioned-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe events, times, event-event, event-time and event-doc creation time relations. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal.md#Ts-Temporal-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsTemporalSubPipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)<br>
 </details>
 
 
