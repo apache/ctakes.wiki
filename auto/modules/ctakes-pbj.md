@@ -39,7 +39,7 @@ allowing what we hoped for above and more.
 <details>
 <summary>Other Configurations</summary>
 
-![](../../images/other_configs.png)
+![](./images/other_configs.png)
 </details>
 
 > 
