@@ -25,6 +25,8 @@
 - PLACEHOLDER
 ### Code Modules
 
+- [ctakes-fake-dash](ctakes-fake.md)
+- [ctakes-fake-space](ctakes fake.md)
 - [ctakes-assertion](ctakes-assertion.md)
 - [ctakes-chunker](auto/modules/ctakes-chunker.md)
 - [ctakes-clinical-pipeline](auto/modules/ctakes-clinical-pipeline.md)
