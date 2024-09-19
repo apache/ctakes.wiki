@@ -27,19 +27,19 @@ allowing what we hoped for above and more.
 <details>
 <summary>How it Works</summary>
 
-![](images/step_1.png)
+![](../../images/step_1.png)
 
-![](images/step_2.png)
+![](../../images/step_2.png)
 
-![](images/step_3.png)
+![](../../images/step_3.png)
 
-![](images/step_4.png)
+![](../../images/step_4.png)
 </details>
 
 <details>
 <summary>Other Configurations</summary>
 
-![](images/other_configs.png)
+![](../../images/other_configs.png)
 </details>
 
 > 
@@ -240,19 +240,19 @@ allowing what we hoped for above and more.
 > $\textcolor{gray}{\textsf{// The ArtemisBroker must point to the directory of the broker that you create. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStarter](ctakes-pbj#ArtemisStarter) $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{5}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ArtemisStarter](ctakes-pbj.md#ArtemisStarter) $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{5}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// pip the dependency packages in case your environment doesn't have them or needs an update. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PbjPipper](ctakes-pbj#PbjPipper)<br>
+> $\textcolor{green}{\textsf{add}}$ [PbjPipper](ctakes-pbj.md#PbjPipper)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the Finished Logger for some run statistics. }}$<br>
 > $\textcolor{green}{\textsf{addLast}}$ $\textcolor{blue}{\textsf{util.log.FinishedLogger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Force a stop, just in case some external process is trying to stay connected. }}$<br>
 > $\textcolor{gray}{\textsf{// To disable the forced exit, use "set ForceExit=no" }}$<br>
-> $\textcolor{green}{\textsf{addLast}}$ [ExitForcer](ctakes-core#ExitForcer) $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
+> $\textcolor{green}{\textsf{addLast}}$ [ExitForcer](ctakes-core.md#ExitForcer) $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
 </details>
 
 
@@ -273,14 +273,14 @@ allowing what we hoped for above and more.
 > $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{ArtemisBroker}}$= $\textcolor{violet}{\textsf{a}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Stop the Artemis Broker }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj#ArtemisStopper)<br>
+> $\textcolor{green}{\textsf{add}}$ [ArtemisStopper](ctakes-pbj.md#ArtemisStopper)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the Finished Logger for some run statistics. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{util.log.FinishedLogger}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Force a stop, just in case some external process is trying to stay connected. }}$<br>
 > $\textcolor{gray}{\textsf{// To disable the forced exit, use "set ForceExit=no" }}$<br>
-> $\textcolor{green}{\textsf{addLast}}$ [ExitForcer](ctakes-core#ExitForcer) $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
+> $\textcolor{green}{\textsf{addLast}}$ [ExitForcer](ctakes-core.md#ExitForcer) $\textcolor{purple}{\textsf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
 </details>
 
 

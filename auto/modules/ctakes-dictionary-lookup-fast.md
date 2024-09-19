@@ -18,7 +18,7 @@ The Fast Dictionary Lookup module has six basic processes performed by three com
 5.	For each _Full Text_ match, create _Concepts_
 6.	Store appropriate _Concepts_ in **CAS** as **Annotations**
 
-![Structure Diagram](images/EnumeratedFlow2.png)
+![Structure Diagram](../../images/EnumeratedFlow2.png)
 </details>
 
 <details>
@@ -217,7 +217,7 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 > $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{umlsKey}}$= $\textcolor{violet}{\textsf{key}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [DefaultJCasTermAnnotator](ctakes-dictionary-lookup-fast#Dictionary-Lookup-(Default))<br>
+> $\textcolor{green}{\textsf{add}}$ [DefaultJCasTermAnnotator](ctakes-dictionary-lookup-fast.md#Dictionary-Lookup-(Default))<br>
 </details>
 
 

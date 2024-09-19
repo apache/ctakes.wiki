@@ -16,7 +16,7 @@
 ### Pipelines
 
 - [Pipeline Introduction](Default-Clinical-Pipeline)
-- [Default Clinical Pipelines](ctakes-clinical-pipeline)
+- [Default Clinical Pipelines](auto/modules/ctakes-clinical-pipeline.md)
 - [Piper File Introduction](Piper+Files)
 - [Piper File List](Piper+File+List)
 
@@ -25,28 +25,28 @@
 - PLACEHOLDER
 ### Code Modules
 
-- [ctakes-assertion](ctakes-assertion)
-- [ctakes-chunker](ctakes-chunker)
-- [ctakes-clinical-pipeline](ctakes-clinical-pipeline)
-- [ctakes-constituency-parser](ctakes-constituency-parser)
-- [ctakes-context-tokenizer](ctakes-context-tokenizer)
-- [ctakes-core](ctakes-core)
-- [ctakes-coreference](ctakes-coreference)
-- [ctakes-dependency-parser](ctakes-dependency-parser)
-- [ctakes-dictionary-lookup](ctakes-dictionary-lookup)
-- [ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast)
-- [ctakes-drug-ner](ctakes-drug-ner)
+- [ctakes-assertion](auto/modules/ctakes-assertion.md)
+- [ctakes-chunker](auto/modules/ctakes-chunker.md)
+- [ctakes-clinical-pipeline](auto/modules/ctakes-clinical-pipeline.md)
+- [ctakes-constituency-parser](auto/modules/ctakes-constituency-parser.md)
+- [ctakes-context-tokenizer](auto/modules/ctakes-context-tokenizer.md)
+- [ctakes-core](auto/modules/ctakes-core.md)
+- [ctakes-coreference](auto/modules/ctakes-coreference.md)
+- [ctakes-dependency-parser](auto/modules/ctakes-dependency-parser.md)
+- [ctakes-dictionary-lookup](auto/modules/ctakes-dictionary-lookup.md)
+- [ctakes-dictionary-lookup-fast](auto/modules/ctakes-dictionary-lookup-fast.md)
+- [ctakes-drug-ner](auto/modules/ctakes-drug-ner.md)
 - [ctakes-examples-ctakes_cnlpt_py](ctakes-examples-ctakes_cnlpt_py)
-- [ctakes-fhir](ctakes-fhir)
-- [ctakes-lvg](ctakes-lvg)
-- [ctakes-ne-contexts](ctakes-ne-contexts)
-- [ctakes-pbj](ctakes-pbj)
-- [ctakes-pos-tagger](ctakes-pos-tagger)
-- [ctakes-preprocessor](ctakes-preprocessor)
-- [ctakes-relation-extractor](ctakes-relation-extractor)
-- [ctakes-smoking-status](ctakes-smoking-status)
-- [ctakes-temporal](ctakes-temporal)
-- [ctakes-ytex](ctakes-ytex)
+- [ctakes-fhir](auto/modules/ctakes-fhir.md)
+- [ctakes-lvg](auto/modules/ctakes-lvg.md)
+- [ctakes-ne-contexts](auto/modules/ctakes-ne-contexts.md)
+- [ctakes-pbj](auto/modules/ctakes-pbj.md)
+- [ctakes-pos-tagger](auto/modules/ctakes-pos-tagger.md)
+- [ctakes-preprocessor](auto/modules/ctakes-preprocessor.md)
+- [ctakes-relation-extractor](auto/modules/ctakes-relation-extractor.md)
+- [ctakes-smoking-status](auto/modules/ctakes-smoking-status.md)
+- [ctakes-temporal](auto/modules/ctakes-temporal.md)
+- [ctakes-ytex](auto/modules/ctakes-ytex.md)
 
 ### Pipeline Components
 
@@ -57,13 +57,13 @@
 
 ### Examples
 
-- [ctakes-examples](ctakes-examples)
+- [ctakes-examples](auto/modules/ctakes-examples.md)
 - [Notes](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated)
 - [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
 
 ### Python Bridge to Java
 
-- [ctakes-pbj](ctakes-pbj)
+- [ctakes-pbj](auto/modules/ctakes-pbj.md)
 - Python COMPONENTS
 - [examples](ctakes+pbj+and+ctakes+cnlpt+examples)
 
