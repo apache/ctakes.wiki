@@ -12,7 +12,7 @@ I'll show you step by step on how to run BigPipeline in an IDE below.
 
 2. Create a configuration with the necessary parameters.
 
-![alt text](https://github.com/apache/ctakes/blob/main/ctakes-ytex-web/src/main/webapp/images/piper_config_img.PNG)
+![alt text](images/piper_config_img.PNG)
 
 3. Example parameters:
 ```
