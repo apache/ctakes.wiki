@@ -65,11 +65,11 @@
 
 - [ctakes-pbj](ctakes-pbj)
 - [pbj-component](pbj_component)
-- [pbj-pipeline] (pbj_pipeline)
-- [pbj-scripts] (pbj_scripts)
-- [pbj-tools] (pbj_tools)
-- [pbj-typesystem] (pbj_type_system)
-- [pbj-user-pipeline] (pbj_user_pipeline)
+- [pbj-pipeline](pbj_pipeline)
+- [pbj-scripts](pbj_scripts)
+- [pbj-tools](pbj_tools)
+- [pbj-typesystem](pbj_type_system)
+- [pbj-user-pipeline](pbj_user_pipeline)
 - [examples](ctakes+pbj+and+ctakes+cnlpt+examples)
 
 ### General
