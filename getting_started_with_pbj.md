@@ -20,7 +20,7 @@ We want java 17
 1. Start by creating an application configuration in your IDE (I will be using Intellij for this example) <br/>
 2. Create a name for it and copy down the information you see in the picture below <br/>
 
-![step3](https://user-images.githubusercontent.com/34665038/181270724-c1dbc854-397a-4b1f-b5db-e194adf074d5.png)<br/>
+![step3](images/pbj_example_1.png)<br/>
 
 3. In this next step you will need to have made an artimis broker as well as have python installed, we also recommend creating a venv for this project which you can do by following this [guide](https://docs.python.org/3/library/venv.html) 
 4. In the program arguments section include these parameters <br/>
@@ -29,6 +29,6 @@ We want java 17
 `-a "[Destination of your Artemis Broker]"` <br/>
 `-v "[Destinaiton of your virtual env]"` <br/>
 `-o "output folder" ` <br/>
-![step1](https://user-images.githubusercontent.com/34665038/181271047-cf112a93-0d8c-4734-aa21-1281377e6762.png)<br/>
+![step1](images/pbj_example_1.png)<br/>
 
 
