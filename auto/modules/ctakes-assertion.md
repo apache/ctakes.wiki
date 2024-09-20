@@ -556,12 +556,12 @@ No available configuration parameters.
 
 [Windowed Attribute Cleartk Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-assertion/src/user/resources/org/apache/ctakes/assertion/pipeline/WindowedAttributeCleartkSubPipe.piper)  
 
-\documentclass[12pt, letterpaper]{article}
-> $\textcolor{gray}{\textsf{// Commands and parameters to create a default entity attributes processing sub-pipeline for large files.  This is not a full pipeline. }}$<br>
+
+> \documentclass[12pt, letterpaper]{article}$\textcolor{gray}{\textsf{// Commands and parameters to create a default entity attributes processing sub-pipeline for large files.  This is not a full pipeline. }}$<br>
 > <br>
-> $\textcolor{gray}{\textsf{// Add the Dependency parser for use by cleartk }}$<br>
-> $\textcolor{green}{\textbf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
-> $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by cleartk }}$<br>
+> \documentclass[12pt, letterpaper]{article}$\textcolor{gray}{\textsf{// Add the Dependency parser for use by cleartk }}$<br>
+> \documentclass[12pt, letterpaper]{article}$\textcolor{green}{\textbf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
+> \documentclass[12pt, letterpaper]{article}$\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by cleartk }}$<br>
 > $\textcolor{green}{\textbf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the cleartk package for cleartk class lookups }}$<br>
