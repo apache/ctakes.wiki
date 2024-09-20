@@ -1,6 +1,8 @@
 Prerequisites:
 
 Have latest cTAKES program installed 
+you need python installed on your computer
+
 
 -recc python virtual env (venv)
 
