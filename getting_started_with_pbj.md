@@ -10,7 +10,7 @@
 3. Navigate into bin, then use these commands `./artemis create [name of your broker]` for MAC or `artemis create [name of your broker]` for Windows (These commands will create brokers that are needed to run PBJ) <br/>
 4. You will be prompted to create a username and password, as well as `--allow-anonymous`, Press `Y` for this option <br/>
 5. Now navigate into your brokers' bin folder <br/>
-6. Run the command `./artemis run` for MAC or `artemis run` for Windows to start the broker <br/>
+Optional: cTakes should run your broker for you but if it does not work, run the command `./artemis run` for MAC or `artemis run` for Windows to start the broker <br/>
 
 In case you have any more questions follow this [link](https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html) for further documentation. <br/>
 
