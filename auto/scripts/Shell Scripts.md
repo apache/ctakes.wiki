@@ -2,8 +2,8 @@ Shell Scripts included in the bin/ directory of a cTAKES installation.
 These scripts can only be run in a cTAKES installation.  
 They cannot be used within a source code project.
 
-[Linux / Mac shell scripts](Linux-Mac-shell-scripts)  
-[Windows batch shell scripts](Windows-batch-shell-scripts)  
+[Linux / Mac shell scripts](#Linux-Mac-shell-scripts)  
+[Windows batch shell scripts](#Windows-batch-shell-scripts)  
 ---
 ## Linux Mac shell scripts
 
