@@ -6,7 +6,7 @@ Contains code and resources required by all or most other cTAKES modules.
 > 
 [Collection Readers](#Collection-Readers)  
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  
 [Piper Files](#Piper-Files)
 
@@ -552,7 +552,7 @@ No available configuration parameters.
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### CUI Count Writer
 <details>

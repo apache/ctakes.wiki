@@ -58,12 +58,12 @@
 > <br>
 > $\textcolor{gray}{\textsf{// pip the cnlp\\_transformers project and its dependencies. }}$<br>
 > $\textcolor{gray}{\textsf{//add PythonRunner Command="-m pip install resources/org/apache/ctakes/examples/ctakes\\_cnlpt\\_py/" Wait=yes }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonPipper](ctakes-core#PythonPipper) $\textcolor{purple}{\textsf{PipPackage}}$= $\textcolor{violet}{\textsf{"resources/org/apache/ctakes/examples/ctakes_cnlpt_py/"}}$ $\textcolor{purple}{\textsf{Wait}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonPipper](ctakes-core#PythonPipper) $\textcolor{purple}{\textsf{PipPackage}}$= $\textcolor{violet}{\textsf{"resources/org/apache/ctakes/examples/ctakes\\_cnlpt\\_py/"}}$ $\textcolor{purple}{\textsf{Wait}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
 > $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
 > $\textcolor{gray}{\textsf{// TODO: Right now cnlpt isn't using --output\\_dir.  Need to figure out why. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ ctakes_cnlpt.negation_pipeline --receive_queue JavaToPy --send_queue PyToJava --output_dir $OutputDirectory" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{negation_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ ctakes_cnlpt.negation_pipeline --receive_queue JavaToPy --send_queue PyToJava --output_dir $OutputDirectory" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{negation\\_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>

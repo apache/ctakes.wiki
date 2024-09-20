@@ -69,7 +69,7 @@ All the above annotators were trained and tested on colon cancer notes from the 
 
 > 
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  
 [Piper Files](#Piper-Files)
 
@@ -971,7 +971,7 @@ No available configuration parameters.
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### Event Time Anafora Writer
 <details>

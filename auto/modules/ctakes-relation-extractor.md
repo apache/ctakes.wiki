@@ -461,13 +461,13 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Modifiers. Use addLogged to log start and finish of processing.  There aren't default models, so set specifically }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ModifierExtractorAnnotator](ctakes-relation-extractor#Modifier-Extractor) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/modifier_extractor/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [ModifierExtractorAnnotator](ctakes-relation-extractor#Modifier-Extractor) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/modifier\\_extractor/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Degree of severity, etc. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [DegreeOfRelationExtractorAnnotator](ctakes-relation-extractor#Degree-of-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/degree_of/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [DegreeOfRelationExtractorAnnotator](ctakes-relation-extractor#Degree-of-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/degree\\_of/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Location. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [LocationOfRelationExtractorAnnotator](ctakes-relation-extractor#Location-of-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/location_of/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [LocationOfRelationExtractorAnnotator](ctakes-relation-extractor#Location-of-Annotator) $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/location\\_of/model.jar}}$<br>
 </details>
 
 
@@ -513,13 +513,13 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Modifiers. Use addLogged to log start and finish of processing.  There aren't default models, so set specifically }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeModifierExtractor}}$ $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/modifier_extractor/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeModifierExtractor}}$ $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/modifier\\_extractor/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Degree of severity, etc. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeDegreeExtractor}}$ $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/degree_of/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeDegreeExtractor}}$ $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/degree\\_of/model.jar}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Location. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeLocationExtractor}}$ $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/location_of/model.jar}}$<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeLocationExtractor}}$ $\textcolor{purple}{\textsf{classifierJarPath}}$= $\textcolor{violet}{\textsf{/org/apache/ctakes/relation/extractor/models/location\\_of/model.jar}}$<br>
 </details>
 
 

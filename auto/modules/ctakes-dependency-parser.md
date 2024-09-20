@@ -22,7 +22,7 @@ The semantic role labeler assigns the predicate-argument structure of the senten
 > 
 [Collection Readers](#Collection-Readers)  
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  
 
 
@@ -93,7 +93,7 @@ No available configuration parameters.
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### Dependency Node Writer
 <details>

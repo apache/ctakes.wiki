@@ -2,7 +2,7 @@
 > 
 [Collection Readers](#Collection-Readers)  
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 [Piper Files](#Piper-Files)
 
 
@@ -61,7 +61,7 @@ No available configuration parameters.
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### Procedure Table Writer
 <details>
@@ -165,7 +165,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{//load DictionarySubPipe }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use the new case sensitive dictionary lookup. }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa}}$<br>
+> $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased\\_2020aa}}$<br>
 > $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add Cleartk Entity Attribute annotators. }}$<br>
@@ -204,7 +204,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// Add our simple regex engine to the pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// Find Imaging mentions. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConDemoEngine}}$ $\textcolor{purple}{\textsf{REGEX_CUI}}$= $\textcolor{violet}{\textsf{AC456}}$ $\textcolor{purple}{\textsf{REGEX}}$= $\textcolor{violet}{\textsf{"diagnostic}}$ imaging|MRI"<br>
+> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConDemoEngine}}$ $\textcolor{purple}{\textsf{REGEX\\_CUI}}$= $\textcolor{violet}{\textsf{AC456}}$ $\textcolor{purple}{\textsf{REGEX}}$= $\textcolor{violet}{\textsf{"diagnostic}}$ imaging|MRI"<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use our simple extension of AbstractJCasFileWriter. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ApacheConDemoWriter}}$<br>
@@ -330,8 +330,8 @@ No available configuration parameters.
 > $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Token covered text and token span offsets.  Write bev (default) and html styles. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv_tokens}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html_tokens}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv\\_tokens}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [TokenTableFileWriter](ctakes-core#Token-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html\\_tokens}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Html output, write to subdirectory. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{pretty.html.HtmlTextWriter}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html}}$<br>
@@ -343,9 +343,9 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.fhir.cc.FhirJsonFileWriter}}$ $\textcolor{purple}{\textsf{WriteNlpFhir}}$= $\textcolor{violet}{\textsf{true}}$ $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{fhir}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Table output, write to subdirectory.  Write bsv (default), csv and html styles. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv_table}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{csv_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{CSV}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{bsv\\_table}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{csv\\_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{CSV}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [SemanticTableFileWriter](ctakes-core#Semantic-Table-Writer) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{html\\_table}}$ $\textcolor{purple}{\textsf{TableType}}$= $\textcolor{violet}{\textsf{HTML}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// XMI output, write to subdirectory.  Warning: these can be very large. }}$<br>
 > $\textcolor{green}{\textsf{add}}$ [FileTreeXmiWriter](ctakes-core#XMI-Writer-(Dir-Tree)) $\textcolor{purple}{\textsf{SubDirectory}}$= $\textcolor{violet}{\textsf{xmi}}$<br>
@@ -373,7 +373,7 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// New case-sensitive dictionary lookup }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased_2020aa_2}}$<br>
+> $\textcolor{magenta}{\textsf{load}}$ $\textcolor{blue}{\textsf{cased\\_2020aa\\_2}}$<br>
 > $\textcolor{green}{\textsf{add}}$ [CasedAnnotationFinder](ctakes-dictionary-lookup-fast#CasedAnnotationFinder)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Simple writer for Demo }}$<br>
@@ -465,7 +465,7 @@ No available configuration parameters.
 > $\textcolor{green}{\textsf{addDescription}}$ [POSTagger](ctakes-pos-tagger#Part-of-Speech-Tagger)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Change the umls and password parameters below }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ctakes.umlsuser}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$ $\textcolor{purple}{\textsf{ctakes.umlspw}}$= $\textcolor{violet}{\textsf{CHANGE_ME}}$<br>
+> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{ctakes.umlsuser}}$= $\textcolor{violet}{\textsf{CHANGE\\_ME}}$ $\textcolor{purple}{\textsf{ctakes.umlspw}}$= $\textcolor{violet}{\textsf{CHANGE\\_ME}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
 > $\textcolor{magenta}{\textsf{load}}$ [DictionarySubPipe.piper](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
@@ -562,11 +562,11 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Declare the python pipeline defining the second step in the total pipeline. }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes_pbj.examples.sentence_printer_pipeline}}$<br>
+> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes\\_pbj.examples.sentence\\_printer\\_pipeline}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{sentence_printer_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{sentence\\_printer\\_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -657,11 +657,11 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Declare the python pipeline defining the second step in the total pipeline. }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes_pbj.examples.word_finder_pipeline}}$<br>
+> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes\\_pbj.examples.word\\_finder\\_pipeline}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{word_finder_pipeline.log}}$<br>
+> $\textcolor{green}{\textsf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textsf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textsf{LogFile}}$= $\textcolor{violet}{\textsf{word\\_finder\\_pipeline.log}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -714,7 +714,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Declare the python pipeline defining the second step in the total pipeline. }}$<br>
-> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes_pbj.examples.word_finder_pipeline}}$<br>
+> $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{PbjSecondStep}}$= $\textcolor{violet}{\textsf{ctakes\\_pbj.examples.word\\_finder\\_pipeline}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>

@@ -1,7 +1,7 @@
 # ctakes-fhir
 > 
 [Collection Readers](#Collection-Readers)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 
 
 ---
@@ -52,7 +52,7 @@
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### FHIR JSON File Writer (Dir Tree)
 <details>

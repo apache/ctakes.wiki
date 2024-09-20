@@ -33,7 +33,7 @@ to a node of type EmptyFSList when the chain is complete.
 
 > 
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  
 [Piper Files](#Piper-Files)
 
@@ -287,7 +287,7 @@ No available configuration parameters.
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### ODIE Vector File Writer
 <details>
