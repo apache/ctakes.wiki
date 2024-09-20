@@ -78,12 +78,13 @@ This project provides a [Apache UIMA](https://uima.apache.org/) wrapper around t
 
 [Chunker Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-chunker/src/user/resources/org/apache/ctakes/chunker/pipeline/ChunkerSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a default chunker processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [Chunker](ctakes-chunker#Chunker)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,NP 1<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,PP,NP 2<br>
+> $\textcolor{green}{\textbf{add}}$ [Chunker](ctakes-chunker#Chunker)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,NP 1<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,PP,NP 2<br>
 </details>
 
 
@@ -93,12 +94,13 @@ This project provides a [Apache UIMA](https://uima.apache.org/) wrapper around t
 
 [Ts Chunker Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-chunker/src/user/resources/org/apache/ctakes/chunker/pipeline/TsChunkerSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe default chunker processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeChunker}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,NP 1<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,PP,NP 2<br>
+> $\textcolor{green}{\textbf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeChunker}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,NP 1<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{adjuster.ChunkAdjuster}}$ NP,PP,NP 2<br>
 </details>
 
 

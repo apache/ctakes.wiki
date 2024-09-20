@@ -1,7 +1,7 @@
 # ctakes-constituency-parser
 > 
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 
 
 ---
@@ -59,7 +59,7 @@
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### Parser Tree Writer
 <details>

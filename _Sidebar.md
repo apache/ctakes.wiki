@@ -3,26 +3,31 @@
 
 ### [Home](Home)
 
-- [New in v6](Differences+between+5.0+and+6.0)
+- **[New in v6](Differences+between+5.0+and+6.0)**
 - [New in v5](Differences+between+4.0+and+5.0)
 - [Videos](Videos)
 
 ### Running cTAKES
 
-- [Piper File Submitter GUI](Piper+File+Submitter)
+- **[Piper File Submitter](Piper-File-Submitter)**
 - [Scripts](Shell+Scripts)
 - [PiperFileRunner class](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PiperFileRunner.java)
 
 ### Pipelines
 
-- [Pipeline Introduction](Default-Clinical-Pipeline)
-- [Default Clinical Pipelines](ctakes-clinical-pipeline)
+- **[Pipeline Introduction](Default-Clinical-Pipeline)**
+- [Default Clinical Pipeline](ctakes-clinical-pipeline)
 - [Piper File Introduction](Piper+Files)
 - [Piper File List](Piper+File+List)
 
 ### GUI Tools
 
-- PLACEHOLDER
+- **[Piper File Submitter](Piper-File-Submitter)**
+- [UMLS Package Fetcher](cTAKES-UMLS-Package-Fetcher)
+- [Dictionary Creator](Dictionary-Creator)
+- [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)
+- [Pipeline Installation Facility](Installation-Facility)
+
 ### Code Modules
 
 - [ctakes-assertion](ctakes-assertion)
@@ -66,19 +71,19 @@
 
 - [Collection Readers](Collection-Readers)
 - [Annotation Engines](Annotation-Engines)
-- [Writers or Consumers](Writers-or-Consumers)
+- [Output Writers](Writers-or-Consumers)
 - [Utilities](Utilities)
 
 ### Examples
 
-- [ctakes-examples](ctakes-examples)
+- [ctakes-examples module](ctakes-examples)
 - [Notes](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated)
 - [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
 
 ### Python Bridge to Java
 
-- [ctakes-pbj](ctakes-pbj)
-- [Get Started with pbj](getting_started_with_pbj)
+- **[ctakes-pbj module](ctakes-pbj)**
+- **[Get Started with PBJ](getting_started_with_pbj)**
 - [pbj-component](pbj_component)
 - [pbj-pipeline](pbj_pipeline)
 - [pbj-scripts](pbj_scripts)

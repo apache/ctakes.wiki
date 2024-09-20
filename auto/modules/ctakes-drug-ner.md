@@ -9,7 +9,7 @@ This allows for customized processing done on different sections and generally i
 
 > 
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  
 
 
@@ -32,7 +32,7 @@ No available configuration parameters.
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### Database File Writer
 <details>

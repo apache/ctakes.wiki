@@ -14,7 +14,7 @@ The annotators set the value of their attribute using constants in
 > 
 [Collection Readers](#Collection-Readers)  
 [Annotation Engines](#Annotation-Engines)  
-[Writers or Consumers](#Writers-or-Consumers)  
+[Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  
 [Piper Files](#Piper-Files)
 
@@ -384,7 +384,7 @@ No available configuration parameters.
 
 
 ---
-## Writers or Consumers
+## Output Writers
 
 ### Judged Attribute XMI Writer
 <details>
@@ -475,21 +475,22 @@ No available configuration parameters.
 
 [Assertion Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-assertion/src/user/resources/org/apache/ctakes/assertion/pipeline/AssertionSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a default entity attributes processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the Dependency parser for use by assertion }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
 > $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by assertion }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
+> $\textcolor{green}{\textbf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the assertion packages for class lookups }}$<br>
-> $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.assertion.medfacts}}$<br>
-> $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.assertion.attributes}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ConceptConverterAnalysisEngine](ctakes-assertion#Concept-Converter)<br>
-> $\textcolor{green}{\textsf{add}}$ [AssertionAnalysisEngineFit](ctakes-assertion#Assertion-Engine-(FIT))<br>
-> $\textcolor{green}{\textsf{add}}$ [GenericAttributeAnalysisEngine](ctakes-assertion#Generic-Status-Annotator)<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{SubjectAttributeAnalysisEngine}}$<br>
+> $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.assertion.medfacts}}$<br>
+> $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.assertion.attributes}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [ConceptConverterAnalysisEngine](ctakes-assertion#Concept-Converter)<br>
+> $\textcolor{green}{\textbf{add}}$ [AssertionAnalysisEngineFit](ctakes-assertion#Assertion-Engine-(FIT))<br>
+> $\textcolor{green}{\textbf{add}}$ [GenericAttributeAnalysisEngine](ctakes-assertion#Generic-Status-Annotator)<br>
+> $\textcolor{green}{\textbf{add}}$ $\textcolor{blue}{\textsf{SubjectAttributeAnalysisEngine}}$<br>
 </details>
 
 
@@ -499,22 +500,23 @@ No available configuration parameters.
 
 [Attribute Cleartk Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-assertion/src/user/resources/org/apache/ctakes/assertion/pipeline/AttributeCleartkSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a default entity attributes processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the Dependency parser for use by SubjectCleartkAnalysisEngine. }}$<br>
 > $\textcolor{gray}{\textsf{//   If you remove the Subject annotator you might be able to remove the dependency parser. }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
 > $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by cleartk. }}$<br>
 > $\textcolor{gray}{\textsf{// Not necessary for assertion anymore, but it is used for temporal, coref, and others so be careful removing this. }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
+> $\textcolor{green}{\textbf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
 > <br>
-> $\textcolor{green}{\textsf{addDescription}}$ [PolarityCleartkAnalysisEngine](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngine}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [HistoryCleartkAnalysisEngine](ctakes-assertion#History-of-ClearTK-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ConditionalCleartkAnalysisEngine](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [GenericCleartkAnalysisEngine](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngine}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [PolarityCleartkAnalysisEngine](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngine}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [HistoryCleartkAnalysisEngine](ctakes-assertion#History-of-ClearTK-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [ConditionalCleartkAnalysisEngine](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [GenericCleartkAnalysisEngine](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngine}}$<br>
 </details>
 
 
@@ -524,26 +526,27 @@ No available configuration parameters.
 
 [Ts Attribute Cleartk Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-assertion/src/user/resources/org/apache/ctakes/assertion/pipeline/TsAttributeCleartkSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe default entity attributes processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the Dependency parser for use by cleartk }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeClearNlpDepParser}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeClearNlpDepParser}}$<br>
 > $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by cleartk }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeClearNlpSemRoleLabeler}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeClearNlpSemRoleLabeler}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the cleartk package for cleartk class lookups }}$<br>
-> $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk}}$<br>
+> $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the cleartk attribute engines, logging for them as a block }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textsf{LOGGER_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textsf{LOGGER_TASK}}$= $\textcolor{violet}{\textsf{"Assigning}}$ Attributes" $\textcolor{purple}{\textsf{IS_START}}$= $\textcolor{violet}{\textsf{true}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [PolarityCleartkAnalysisEngine](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngine}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [HistoryCleartkAnalysisEngine](ctakes-assertion#History-of-ClearTK-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ConditionalCleartkAnalysisEngine](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [GenericCleartkAnalysisEngine](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngine}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textsf{LOGGER_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textsf{LOGGER_TASK}}$= $\textcolor{violet}{\textsf{"Assigning}}$ Attributes"<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [PolarityCleartkAnalysisEngine](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngine}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [HistoryCleartkAnalysisEngine](ctakes-assertion#History-of-ClearTK-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [ConditionalCleartkAnalysisEngine](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [GenericCleartkAnalysisEngine](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngine}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
 </details>
 
 
@@ -553,26 +556,27 @@ No available configuration parameters.
 
 [Windowed Attribute Cleartk Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-assertion/src/user/resources/org/apache/ctakes/assertion/pipeline/WindowedAttributeCleartkSubPipe.piper)  
 
-> $\textcolor{gray}{\textsf{// Commands and parameters to create a default entity attributes processing sub-pipeline for large files.  This is not a full pipeline. }}$<br>
+
+> $\documentclass[12pt, letterpaper]{article}\textcolor{gray}{\textsf{// Commands and parameters to create a default entity attributes processing sub-pipeline for large files.  This is not a full pipeline. }}$<br>
 > <br>
-> $\textcolor{gray}{\textsf{// Add the Dependency parser for use by cleartk }}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
-> $\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by cleartk }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
+> $\fontsize{12}{13.5}\selectfont\textcolor{gray}{\textsf{// Add the Dependency parser for use by cleartk }}$<br>
+> $\documentclass[12pt, letterpaper]{article}\textcolor{green}{\textbf{addDescription}}$ [ClearNLPDependencyParserAE](ctakes-dependency-parser#ClearNLP-Dependency-Parser)<br>
+> $\fontsize{12}{13.5}\selectfont\textcolor{gray}{\textsf{// Add the Semantic Role Labeler parser for use by cleartk }}$<br>
+> $\textcolor{green}{\textbf{add}}$ [ClearNLPSemanticRoleLabelerAE](ctakes-dependency-parser#ClearNLP-Semantic-Role-Labeler)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the cleartk package for cleartk class lookups }}$<br>
-> $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk}}$<br>
-> $\textcolor{orange}{\textsf{package}}$ $\textcolor{orange}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk.windowed}}$<br>
+> $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk}}$<br>
+> $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk.windowed}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the cleartk attribute engines, logging for them as a block }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textsf{LOGGER_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textsf{LOGGER_TASK}}$= $\textcolor{violet}{\textsf{"Assigning}}$ Attributes" $\textcolor{purple}{\textsf{IS_START}}$= $\textcolor{violet}{\textsf{true}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [PolarityCleartkAnalysisEngineWindowed](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngineWindowed}}$<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [HistoryCleartkAnalysisEngineWindowed](ctakes-assertion#History-of-ClearTK-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [ConditionalCleartkAnalysisEngineWindowed](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [GenericCleartkAnalysisEngineWindowed](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngineWindowed}}$<br>
-> $\textcolor{green}{\textsf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textsf{LOGGER_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textsf{LOGGER_TASK}}$= $\textcolor{violet}{\textsf{"Assigning}}$ Attributes"<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [PolarityCleartkAnalysisEngineWindowed](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngineWindowed}}$<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [HistoryCleartkAnalysisEngineWindowed](ctakes-assertion#History-of-ClearTK-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [ConditionalCleartkAnalysisEngineWindowed](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [GenericCleartkAnalysisEngineWindowed](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngineWindowed}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
 </details>
 
 

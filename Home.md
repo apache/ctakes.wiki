@@ -71,8 +71,9 @@ $ git clone https://github.com/apache/ctakes.git
 ```
 2. Open your local copy of the repository in an IDE of your choice.
 3. Find a maven Tab on your IDE
-4. Expand the Apache cTakes option and then expand the Lifecycle folder 
-5. Run the Ctakes["Package"] option. 
+4. Expand the Apache cTAKES option and then expand the Lifecycle folder 
+5. Run the Maven `Compile` option. <br/>
+Optional: If you want a bundled zip with all libraries run the command `package`
 6. After your run is complete there should be a tar and zip file for ```apache-ctakes-6.0.0-SNAPSHOT-bin``` and ``` apache-ctakes-6.0.0-SNAPSHOT-src```.
 7. With the ```apache-ctakes-6.0.0-SNAPSHOT-bin``` you can unzip it into a new file and start running cTAKES Programs in ```bin``` of ```apache-ctakes-6.0.0-SNAPSHOT-bin```
 
