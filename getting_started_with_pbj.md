@@ -29,6 +29,6 @@ We want java 17
 `-a "[Destination of your Artemis Broker]"` <br/>
 `-v "[Destinaiton of your virtual env]"` <br/>
 `-o "output folder" ` <br/>
-![step1](images/pbj_example_1.png)<br/>
+![step1](images/pbj_example_2.png)<br/>
 
 
