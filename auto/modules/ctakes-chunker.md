@@ -78,7 +78,6 @@ This project provides a [Apache UIMA](https://uima.apache.org/) wrapper around t
 
 [Chunker Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-chunker/src/user/resources/org/apache/ctakes/chunker/pipeline/ChunkerSubPipe.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a default chunker processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>
@@ -94,7 +93,6 @@ This project provides a [Apache UIMA](https://uima.apache.org/) wrapper around t
 
 [Ts Chunker Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-chunker/src/user/resources/org/apache/ctakes/chunker/pipeline/TsChunkerSubPipe.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe default chunker processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>

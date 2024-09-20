@@ -1,5 +1,18 @@
 # Piper File List
 
+[Basic Pipelines](#Basic-Pipelines)  
+&nbsp;&nbsp;&nbsp;[Partial Pipelines](#Partial-Pipelines)  
+[Fuller Pipelines](#Fuller-Pipelines)  
+&nbsp;&nbsp;&nbsp;[Fuller Partial Pipelines](#Fuller-Partial-Pipelines)  
+[Thread-Safe Basic Pipelines](#Thread-Safe-Basic-Pipelines)  
+&nbsp;&nbsp;&nbsp;[Thread-Safe Partial Pipelines](#Thread-Safe-Partial-Pipelines)  
+[Thread-Safe Fuller Pipelines](#Thread-Safe-Fuller-Pipelines)  
+&nbsp;&nbsp;&nbsp;[Thread-Safe Fuller Partial Pipelines](#Thread-Safe-Fuller-Partial-Pipelines)  
+
+---
+## ## Basic Pipelines
+
+Piper files containing pipelines that do not detect Sections or Lists.  
 | Name | Description |
 |---|---|
 |[Assertion Sub Pipe](ctakes-assertion#Assertion-Sub-Pipe)| Commands and parameters to create a default entity attributes processing sub-pipeline.|
@@ -22,6 +35,15 @@
 |[Pbj Starter](ctakes-pbj#Pbj-Starter)|  This is a piper file that will perform initial steps required for running a ctakes-pbj pipeline.|
 |[Pbj Stopper](ctakes-pbj#Pbj-Stopper)|  This is a piper file that will perform final steps required for stopping a ctakes-pbj pipeline.|
 |[Relation Sub Pipe](ctakes-relation-extractor#Relation-Sub-Pipe)| Commands and parameters to create a default relation extraction sub-pipeline.|
+|[Temporal Sub Pipe](ctakes-temporal#Temporal-Sub-Pipe)| Commands and parameters to create a temporal processing sub-pipeline.|
+|[Windowed Attribute Cleartk Sub Pipe](ctakes-assertion#Windowed-Attribute-Cleartk-Sub-Pipe)| Commands and parameters to create a default entity attributes processing sub-pipeline for large files.  This is not a full pipeline.|
+
+
+## Fuller Pipelines
+
+Piper files containing pipelines that do detect Sections and Lists.  
+| Name | Description |
+|---|---|
 |[Sectioned Advanced Pipeline](ctakes-coreference#Sectioned-Advanced-Pipeline)| Pipeline with section, paragraph and list detection, degree-of and location-of relations ...|
 |[Sectioned Coref Pipeline](ctakes-coreference#Sectioned-Coref-Pipeline)| Pipeline with section, paragraph and list detection and coreference resolution.|
 |[Sectioned Fast Pipeline](ctakes-clinical-pipeline#Sectioned-Fast-Pipeline)| Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists.|
@@ -30,7 +52,13 @@
 |[Sectioned Relation Temporal Pipeline](ctakes-temporal#Sectioned-Relation-Temporal-Pipeline)| Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations.|
 |[Sectioned Temporal Coref Pipeline](ctakes-coreference#Sectioned-Temporal-Coref-Pipeline)| Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations.|
 |[Sectioned Temporal Pipeline](ctakes-temporal#Sectioned-Temporal-Pipeline)| Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations.|
-|[Temporal Sub Pipe](ctakes-temporal#Temporal-Sub-Pipe)| Commands and parameters to create a temporal processing sub-pipeline.|
+
+
+## Thread-Safe Basic Pipelines
+
+Piper files containing pipelines that do not detect Sections or Lists.  Thread-Safe Annotation Engines and Writers are used in these pipelines.  
+| Name | Description |
+|---|---|
 |[Ts Attribute Cleartk Sub Pipe](ctakes-assertion#Ts-Attribute-Cleartk-Sub-Pipe)| Commands and parameters to create a thread-safe default entity attributes processing sub-pipeline.|
 |[Ts Chunker Sub Pipe](ctakes-chunker#Ts-Chunker-Sub-Pipe)| Commands and parameters to create a thread-safe default chunker processing sub-pipeline.|
 |[Ts Coref Sub Pipe](ctakes-coreference#Ts-Coref-Sub-Pipe)| Commands and parameters to create a thread-safe default coreference processing sub-pipeline.|
@@ -46,6 +74,14 @@
 |[Ts Dictionary Sub Pipe](ctakes-dictionary-lookup-fast#Ts-Dictionary-Sub-Pipe)|  Commands and parameters to create a default dictionary lookup sub-pipeline.|
 |[Ts Full Tokenizer Pipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)| Commands and parameters for a small thread-safe tokenization pipeline with sections, paragraphs and lists.|
 |[Ts Relation Sub Pipe](ctakes-relation-extractor#Ts-Relation-Sub-Pipe)| Commands and parameters to create a relation extraction sub-pipeline.|
+|[Ts Temporal Sub Pipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)| Commands and parameters to create a thread safe temporal processing sub-pipeline.|
+
+
+## Thread-Safe Fuller Pipelines
+
+Piper files containing pipelines that do detect Sections and Lists.  Thread-Safe Annotation Engines and Writers are used in these pipelines.  
+| Name | Description |
+|---|---|
 |[Ts Sectioned Advanced Pipeline](ctakes-coreference#Ts-Sectioned-Advanced-Pipeline)| Thread-safe Pipeline with section, paragraph and list detection, degree-of and location-of relations ...|
 |[Ts Sectioned Coref Pipeline](ctakes-coreference#Ts-Sectioned-Coref-Pipeline)| Thread-safe Pipeline with section, paragraph and list detection and coreference resolution.|
 |[Ts Sectioned Fast Pipeline](ctakes-clinical-pipeline#Ts-Sectioned-Fast-Pipeline)| Commands and parameters to create a thread-safe plaintext document processing pipeline with Sections, paragraphs and lists.|
@@ -54,5 +90,5 @@
 |[Ts Sectioned Relation Temporal Pipeline](ctakes-temporal#Ts-Sectioned-Relation-Temporal-Pipeline)| Thread safe Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations.|
 |[Ts Sectioned Temporal Coref Pipeline](ctakes-coreference#Ts-Sectioned-Temporal-Coref-Pipeline)| Thread-safe Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations.|
 |[Ts Sectioned Temporal Pipeline](ctakes-temporal#Ts-Sectioned-Temporal-Pipeline)| Thread safe Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations.|
-|[Ts Temporal Sub Pipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)| Commands and parameters to create a thread safe temporal processing sub-pipeline.|
-|[Windowed Attribute Cleartk Sub Pipe](ctakes-assertion#Windowed-Attribute-Cleartk-Sub-Pipe)| Commands and parameters to create a default entity attributes processing sub-pipeline for large files.  This is not a full pipeline.|
+
+

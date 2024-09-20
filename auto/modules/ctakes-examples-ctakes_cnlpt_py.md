@@ -12,7 +12,6 @@
 
 [Cnlpt Negation](https://github.com/apache/ctakes/blob/main/ctakes-examples-ctakes_cnlpt_py/src/user/resources/org/apache/ctakes/examples/ctakes_cnlpt_py/pipeline/CnlptNegation.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{\\# }}$<br>
 > $\textcolor{gray}{\textsf{\\#  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{\\# }}$<br>

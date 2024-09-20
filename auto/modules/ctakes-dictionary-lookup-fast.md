@@ -208,7 +208,6 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 
 [Dictionary Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/resources/org/apache/ctakes/dictionary/lookup/fast/pipeline/DictionarySubPipe.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//  Commands and parameters to create a dictionary lookup sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
@@ -228,7 +227,6 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 
 [Ts Dictionary Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/resources/org/apache/ctakes/dictionary/lookup/fast/pipeline/TsDictionarySubPipe.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//  Commands and parameters to create a default dictionary lookup sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>

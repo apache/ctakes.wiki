@@ -1223,7 +1223,6 @@ No available configuration parameters.
 
 [Default Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/DefaultTokenizerPipeline.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small tokenization pipeline. }}$<br>
 > <br>
 > $\textcolor{green}{\textbf{add}}$ [SimpleSegmentAnnotator](ctakes-core#Single-Sectionizer)<br>
@@ -1238,7 +1237,6 @@ No available configuration parameters.
 
 [Full Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/FullTokenizerPipeline.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small tokenization pipeline with sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Annotate sections by known regex }}$<br>
@@ -1272,7 +1270,6 @@ No available configuration parameters.
 
 [Ts Default Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/TsDefaultTokenizerPipeline.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small thread-safe tokenization pipeline. }}$<br>
 > <br>
 > $\textcolor{green}{\textbf{add}}$ [SimpleSegmentAnnotator](ctakes-core#Single-Sectionizer)<br>
@@ -1287,7 +1284,6 @@ No available configuration parameters.
 
 [Ts Full Tokenizer Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-core/src/user/resources/org/apache/ctakes/core/pipeline/TsFullTokenizerPipeline.piper)  
 
-\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters for a small thread-safe tokenization pipeline with sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Annotate sections by known regex }}$<br>
