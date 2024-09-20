@@ -1,15 +1,19 @@
+Prerequisites:
+
+Have latest cTAKES program installed 
+
 -recc python virtual env (venv)
 
 # Artemis Instructions For making a Broker:
--First download ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
--Naviagate to the downloaded apache-artemis folder in your command line<br/>
--from there cd into bin, then while in bin, type "./artemis create mybroker" for MAC or for windows "artemis create mybroker"<br/>
--This will prompt a Username and Password which can be anything you want<br/>
--It will also prompt something called `--allow-anonymous`, Press `Y` <br/>
--From here you can now cd into mybroker/bin<br/>
--Once you are in bin again you can run "./artemis run" for MAC or "artemis run" for windows to start the broker<br/>
--Here are more directions if you need more help or clarification<br/>
--https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html<br/>
+1. Download ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
+2. Navigate to the downloaded apache-artemis-version folder in your command line<br/>
+3. Navigate into bin, then use these commands `./artemis create [name of your broker]` for MAC or `artemis create [name of your broker]` for Windows (These commands will create brokers that are needed to run PBJ) <br/>
+4. You will be prompted to create a username and password, as well as `--allow-anonymous`, Press `Y` for this option <br/>
+5. Now navigate into your brokers' bin folder <br/>
+6. Run the command `./artemis run` for MAC or `artemis run` for Windows to start the broker <br/>
+
+Incase you have any more questions follow this [link](https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html) for further documentation. <br/>
+
 
 # Running an Example
 -You can start running an example by creating an application configuration<br/>
