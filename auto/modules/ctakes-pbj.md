@@ -208,6 +208,7 @@ allowing what we hoped for above and more.
 
 [Pbj Starter](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/user/resources/org/apache/ctakes/pbj/pipeline/PbjStarter.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//  This is a piper file that will perform initial steps required for running a ctakes-pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Add "load PbjStarter" to the beginning of your piper file. }}$<br>
@@ -262,6 +263,7 @@ allowing what we hoped for above and more.
 
 [Pbj Stopper](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/user/resources/org/apache/ctakes/pbj/pipeline/PbjStopper.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//  This is a piper file that will perform final steps required for stopping a ctakes-pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{// Add "load PbjStopper" to the end of your piper file. }}$<br>

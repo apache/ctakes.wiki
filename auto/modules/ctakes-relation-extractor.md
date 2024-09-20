@@ -441,6 +441,7 @@ No available configuration parameters.
 
 [Default Relation Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-relation-extractor/src/user/resources/org/apache/ctakes/relation/extractor/pipeline/DefaultRelationPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with degree-of and location-of relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Clinical Pipeline }}$<br>
@@ -457,6 +458,7 @@ No available configuration parameters.
 
 [Relation Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-relation-extractor/src/user/resources/org/apache/ctakes/relation/extractor/pipeline/RelationSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a default relation extraction sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
@@ -477,6 +479,7 @@ No available configuration parameters.
 
 [Sectioned Relation Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-relation-extractor/src/user/resources/org/apache/ctakes/relation/extractor/pipeline/SectionedRelationPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection and degree-of and location-of relations }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Clinical Pipeline with section, paragraph and list detection }}$<br>
@@ -493,6 +496,7 @@ No available configuration parameters.
 
 [Ts Default Relation Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-relation-extractor/src/user/resources/org/apache/ctakes/relation/extractor/pipeline/TsDefaultRelationPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread Safe Default Clinical Pipeline with degree-of and location-of relations }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Clinical Pipeline }}$<br>
@@ -509,6 +513,7 @@ No available configuration parameters.
 
 [Ts Relation Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-relation-extractor/src/user/resources/org/apache/ctakes/relation/extractor/pipeline/TsRelationSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a relation extraction sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>
@@ -529,6 +534,7 @@ No available configuration parameters.
 
 [Ts Sectioned Relation Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-relation-extractor/src/user/resources/org/apache/ctakes/relation/extractor/pipeline/TsSectionedRelationPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread Safe Clinical Pipeline with section, paragraph and list detection and degree-of and location-of relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Clinical Pipeline with section, paragraph and list detection }}$<br>

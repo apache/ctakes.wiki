@@ -126,6 +126,7 @@ No available configuration parameters.
 
 [Advanced Clinical To Fhir](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/AdvancedClinicalToFhir.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline that has a lot of annotation engines and writes files in FHIR format. }}$<br>
 > <br>
 > $\textcolor{magenta}{\textbf{load}}$ [SectionedRelationTemporalPipeline](ctakes-temporal#Sectioned-Relation-Temporal-Pipeline)<br>
@@ -145,6 +146,7 @@ No available configuration parameters.
 
 [Apache Con Demo](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemo.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Demo pipeline for case-sensitive dictionary lookup with custom reader. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Run using -p ApacheConDemo -i org/apache/ctakes/examples/notes/apache\\_con -o (your output directory) }}$<br>
@@ -188,6 +190,7 @@ No available configuration parameters.
 
 [Apache Con Demo Basic](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemoBasic.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Demo pipeline with a simple custom reader, custom annotation engine and custom writer. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Run using command line parameters }}$<br>
@@ -204,7 +207,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// Add our simple regex engine to the pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// Find Imaging mentions. }}$<br>
-> $\textcolor{green}{\textbf{add}}$ $\textcolor{blue}{\textsf{ApacheConDemoEngine}}$ $\textcolor{purple}{\textbf{REGEX\\_CUI}}$= $\textcolor{violet}{\textsf{AC456}}$ $\textcolor{purple}{\textbf{REGEX}}$= $\textcolor{violet}{\textsf{"diagnostic}}$ imaging|MRI"<br>
+> $\textcolor{green}{\textbf{add}}$ $\textcolor{blue}{\textsf{ApacheConDemoEngine}}$ $\textcolor{purple}{\textbf{REGEX\\_CUI}}$= $\textcolor{violet}{\textsf{AC456}}$ $\textcolor{purple}{\textbf{REGEX}}$= $\textcolor{violet}{\textsf{"diagnostic imaging|MRI"}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Use our simple extension of AbstractJCasFileWriter. }}$<br>
 > $\textcolor{green}{\textbf{add}}$ $\textcolor{blue}{\textsf{ApacheConDemoWriter}}$<br>
@@ -219,6 +222,7 @@ No available configuration parameters.
 
 [Apache Con Demo Relation](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemoRelation.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Demo pipeline with coreference resolution and a custom writer. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// use the standard tokenizer pipeline: }}$<br>
@@ -257,6 +261,7 @@ No available configuration parameters.
 
 [Apache Con Demo Section](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ApacheConDemoSection.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Demo pipeline with a custom writer. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Annotate sections by known regex }}$<br>
@@ -279,6 +284,7 @@ No available configuration parameters.
 
 [Assertion Defaults](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/AssertionDefaults.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Piper file that sets parameters for a pipeline but does not add components. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Parameters for AssertionAnalysisEngine and ConceptConverterAnalysisEngine }}$<br>
@@ -296,6 +302,7 @@ No available configuration parameters.
 
 [Big Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/BigPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//     An example pipeline that does a lot of stuff. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Write big "Welcome", "Starting", "Finished" Banners in log. }}$<br>
@@ -364,6 +371,7 @@ No available configuration parameters.
 
 [Cased2020aa](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/Cased2020aa.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Demo pipeline for case-sensitive dictionary lookup. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
@@ -387,6 +395,7 @@ No available configuration parameters.
 
 [Fhir To Output](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/FhirToOutput.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline that simply reads a FHIR json file and writes a marked-up html file. }}$<br>
 > <br>
 > $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.fhir.cr}}$<br>
@@ -403,6 +412,7 @@ No available configuration parameters.
 
 [Hello World](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorld.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the ctakes-examples "Hello World" pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
@@ -424,6 +434,7 @@ No available configuration parameters.
 
 [Hello World Assert Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldAssertProps.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another file }}$<br>
@@ -454,6 +465,7 @@ No available configuration parameters.
 
 [Hello World Cui](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldCui.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with UMLS Concept Unique Identifiers (CUI) output. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
@@ -481,6 +493,7 @@ No available configuration parameters.
 
 [Hello World Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldProps.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another file }}$<br>
@@ -500,6 +513,7 @@ No available configuration parameters.
 
 [Hello World Tk Props](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/HelloWorldTkProps.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another file }}$<br>
@@ -519,6 +533,7 @@ No available configuration parameters.
 
 [Pbj Sentence Printer](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjSentencePrinter.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// An example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{//  This piper will start the Apache Artemis broker pointed to by the -a parameter on the command line. }}$<br>
@@ -554,7 +569,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p PbjThirdStep -o \\$OutputDirectory -a \\$ArtemisBroker"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -566,7 +581,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textbf{LogFile}}$= $\textcolor{violet}{\textsf{sentence\\_printer\\_pipeline.log}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m \\$PbjSecondStep --receive\\_queue JavaToPy --send\\_queue PyToJava"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -588,6 +603,7 @@ No available configuration parameters.
 
 [Pbj Third Step](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjThirdStep.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//  This piper file just listens to a queue and saves cas information to output files. }}$<br>
 > <br>
 > <br>
@@ -614,6 +630,7 @@ No available configuration parameters.
 
 [Pbj Word Finder](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinder.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{//  This piper will start the Apache Artemis broker pointed to by the -a parameter on the command line. }}$<br>
@@ -649,7 +666,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p PbjThirdStep -o \\$OutputDirectory -a \\$ArtemisBroker"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -661,7 +678,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava" $\textcolor{purple}{\textbf{LogFile}}$= $\textcolor{violet}{\textsf{word\\_finder\\_pipeline.log}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m \\$PbjSecondStep --receive\\_queue JavaToPy --send\\_queue PyToJava"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -683,6 +700,7 @@ No available configuration parameters.
 
 [Pbj Word Finder In One](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinderInOne.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{//  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > $\textcolor{gray}{\textsf{//  This piper will start the Apache Artemis broker pointed to by the -a parameter on the command line. }}$<br>
@@ -718,7 +736,7 @@ No available configuration parameters.
 > <br>
 > $\textcolor{gray}{\textsf{// The receive and send queue names must be specified. }}$<br>
 > $\textcolor{gray}{\textsf{// --receive\\_queue and -rq are equivalent, as are --send\\_queue and -sq }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ $PbjSecondStep --receive_queue JavaToPy --send_queue PyToJava"<br>
+> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m \\$PbjSecondStep --receive\\_queue JavaToPy --send\\_queue PyToJava"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -757,6 +775,7 @@ No available configuration parameters.
 
 [Process Dir](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ProcessDir.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to run the "Hello World" pipeline with Entity Property output. }}$<br>
 > <br>
 > readFiles org/apache/ctakes/examples/notes<br>
@@ -789,6 +808,7 @@ No available configuration parameters.
 
 [Thread Safe Full Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/ThreadSafeFullPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline for: sections, paragraphs, sentences, lists, entities and attributes, relations, temporal info, coreferences. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// set the thread count }}$<br>
@@ -832,6 +852,7 @@ No available configuration parameters.
 
 [Xmi To Pretty](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/XmiToPretty.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with an XMI reader component to feed ctakes XMI files as input instead of plain text files. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Read XMI File using -i from the command line to specify input file }}$<br>

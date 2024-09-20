@@ -39,6 +39,7 @@ No available configuration parameters.
 
 [Default Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Write nice big banners when ctakes starts and finishes. }}$<br>
@@ -72,6 +73,7 @@ No available configuration parameters.
 
 [Sectioned Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/SectionedFastPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
@@ -98,6 +100,7 @@ No available configuration parameters.
 
 [Ts Default Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/TsDefaultFastPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe plaintext document processing pipeline with UMLS lookup. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// set the thread count }}$<br>
@@ -127,6 +130,7 @@ No available configuration parameters.
 
 [Ts Sectioned Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/TsSectionedFastPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe plaintext document processing pipeline with Sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// set the thread count }}$<br>

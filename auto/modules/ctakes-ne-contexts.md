@@ -74,6 +74,7 @@ To better understand the context annotator code you should start by reading the 
 
 [Ne Contexts Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-ne-contexts/src/user/resources/org/apache/ctakes/ne/contexts/pipeline/NeContextsSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Partial pipeline to add assertion (e.g. negation, uncertainty) attributes based upon context. }}$<br>
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>

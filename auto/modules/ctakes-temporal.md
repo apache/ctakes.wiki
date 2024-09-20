@@ -1090,6 +1090,7 @@ No available configuration parameters.
 
 [Default Relation Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/DefaultRelationTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with degree-of, location-of, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with degree-of and location-of relations. }}$<br>
@@ -1106,6 +1107,7 @@ No available configuration parameters.
 
 [Default Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/DefaultTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with events, times, event-event and event-time relations plus event-document creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline. }}$<br>
@@ -1122,6 +1124,7 @@ No available configuration parameters.
 
 [Sectioned Relation Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/SectionedRelationTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection with degree-of and location-of relations. }}$<br>
@@ -1138,6 +1141,7 @@ No available configuration parameters.
 
 [Sectioned Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/SectionedTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Clinical Pipeline with section, paragraph and list detection. }}$<br>
@@ -1154,6 +1158,7 @@ No available configuration parameters.
 
 [Temporal Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/TemporalSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a temporal processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
@@ -1183,6 +1188,7 @@ No available configuration parameters.
 
 [Ts Default Relation Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/TsDefaultRelationTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread Safe Clinical Pipeline with degree-of and location-of relations, events, times, temporal abd event-doc creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe Clinical Pipeline with degree-of and location-of relations. }}$<br>
@@ -1199,6 +1205,7 @@ No available configuration parameters.
 
 [Ts Default Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/TsDefaultTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread Safe Default Clinical Pipeline with events, times, event-event and event-time relations plus event-document creation time relations }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Thread safe Clinical Pipeline. }}$<br>
@@ -1215,6 +1222,7 @@ No available configuration parameters.
 
 [Ts Sectioned Relation Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/TsSectionedRelationTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread safe Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > <br>
@@ -1232,6 +1240,7 @@ No available configuration parameters.
 
 [Ts Sectioned Temporal Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/TsSectionedTemporalPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread safe Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations. }}$<br>
 > <br>
 > <br>
@@ -1249,6 +1258,7 @@ No available configuration parameters.
 
 [Ts Temporal Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-temporal/src/user/resources/org/apache/ctakes/temporal/pipeline/TsTemporalSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread safe temporal processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>

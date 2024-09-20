@@ -382,6 +382,7 @@ No available configuration parameters.
 
 [Coref Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/CorefSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a default coreference processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
@@ -402,6 +403,7 @@ No available configuration parameters.
 
 [Default Advanced Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/DefaultAdvancedPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with degree-of and location-of relations, events, times, temporal relations, document creation time relations and coreferences. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Relation and Temporal pipeline }}$<br>
@@ -418,6 +420,7 @@ No available configuration parameters.
 
 [Default Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/DefaultCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with  coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline }}$<br>
@@ -434,6 +437,7 @@ No available configuration parameters.
 
 [Default Relation Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/DefaultRelationCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with degree-of and location-of relations and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with degree-of and location-of relations }}$<br>
@@ -450,6 +454,7 @@ No available configuration parameters.
 
 [Default Temporal Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/DefaultTemporalCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with events, times, temporal relations, document creation time relations and coreferences. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Temporal pipeline }}$<br>
@@ -466,6 +471,7 @@ No available configuration parameters.
 
 [Sectioned Advanced Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/SectionedAdvancedPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection, degree-of and location-of relations ... }}$<br>
 > $\textcolor{gray}{\textsf{// events, times, temporal relations, document creation time relations and coreference resolution. }}$<br>
 > <br>
@@ -483,6 +489,7 @@ No available configuration parameters.
 
 [Sectioned Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/SectionedCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection }}$<br>
@@ -499,6 +506,7 @@ No available configuration parameters.
 
 [Sectioned Relation Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/SectionedRelationCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection, degree-of and location-of relations and coreferences. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection with degree-of and location-of relations }}$<br>
@@ -515,6 +523,7 @@ No available configuration parameters.
 
 [Sectioned Temporal Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/SectionedTemporalCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection and temporal }}$<br>
@@ -531,6 +540,7 @@ No available configuration parameters.
 
 [Ts Coref Sub Pipe](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsCorefSubPipe.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a thread-safe default coreference processing sub-pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
@@ -551,6 +561,7 @@ No available configuration parameters.
 
 [Ts Default Advanced Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsDefaultAdvancedPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with degree-of and location-of relations, events, times, temporal relations, document creation time relations and coreferences. }}$<br>
 > <br>
 > <br>
@@ -568,6 +579,7 @@ No available configuration parameters.
 
 [Ts Default Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsDefaultCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with  coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline }}$<br>
@@ -584,6 +596,7 @@ No available configuration parameters.
 
 [Ts Default Relation Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsDefaultRelationCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with degree-of and location-of relations and coreference resolution. }}$<br>
 > <br>
 > <br>
@@ -601,6 +614,7 @@ No available configuration parameters.
 
 [Ts Default Temporal Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsDefaultTemporalCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with events, times, temporal relations, document creation time relations and coreferences. }}$<br>
 > <br>
 > <br>
@@ -618,6 +632,7 @@ No available configuration parameters.
 
 [Ts Sectioned Advanced Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsSectionedAdvancedPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with section, paragraph and list detection, degree-of and location-of relations ... }}$<br>
 > $\textcolor{gray}{\textsf{// events, times, temporal relations, document creation time relations and coreference resolution. }}$<br>
 > <br>
@@ -635,6 +650,7 @@ No available configuration parameters.
 
 [Ts Sectioned Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsSectionedCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with section, paragraph and list detection and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection }}$<br>
@@ -651,6 +667,7 @@ No available configuration parameters.
 
 [Ts Sectioned Relation Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsSectionedRelationCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with section, paragraph and list detection, degree-of and location-of relations and coreferences. }}$<br>
 > <br>
 > <br>
@@ -668,6 +685,7 @@ No available configuration parameters.
 
 [Ts Sectioned Temporal Coref Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-coreference/src/user/resources/org/apache/ctakes/coreference/pipeline/TsSectionedTemporalCorefPipeline.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations. }}$<br>
 > <br>
 > <br>

@@ -12,6 +12,7 @@
 
 [Cnlpt Negation](https://github.com/apache/ctakes/blob/main/ctakes-examples-ctakes_cnlpt_py/src/user/resources/org/apache/ctakes/examples/ctakes_cnlpt_py/pipeline/CnlptNegation.piper)  
 
+\documentclass[12pt, letterpaper]{article}
 > $\textcolor{gray}{\textsf{\\# }}$<br>
 > $\textcolor{gray}{\textsf{\\#  This is an example piper file that will spin up a complete pbj pipeline. }}$<br>
 > $\textcolor{gray}{\textsf{\\# }}$<br>
@@ -49,7 +50,7 @@
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p}}$ PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"<br>
+> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p PbjThirdStep -o \\$OutputDirectory -a \\$ArtemisBroker"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -63,7 +64,7 @@
 > $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
 > $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
 > $\textcolor{gray}{\textsf{// TODO: Right now cnlpt isn't using --output\\_dir.  Need to figure out why. }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m}}$ ctakes_cnlpt.negation_pipeline --receive_queue JavaToPy --send_queue PyToJava --output_dir $OutputDirectory" $\textcolor{purple}{\textbf{LogFile}}$= $\textcolor{violet}{\textsf{negation\\_pipeline.log}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m ctakes\\_cnlpt.negation\\_pipeline --receive\\_queue JavaToPy --send\\_queue PyToJava --output\\_dir \\$OutputDirectory"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
