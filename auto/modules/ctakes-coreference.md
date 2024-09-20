@@ -388,11 +388,11 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// A Dependency Parser is necessary, but is usually added for assertion so don't add one here }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Constituency Parser adds Terminal Treebank Nodes, needed to create Markables }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ConstituencyParser](ctakes-constituency-parser#Constituency-Parser)<br>
+> $\textcolor{green}{\textbf{add}}$ [ConstituencyParser](ctakes-constituency-parser#Constituency-Parser)<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [DeterministicMarkableAnnotator](ctakes-coreference#Markable-Annotator-(Deterministic))<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [MarkableSalienceAnnotator](ctakes-coreference#Markable-Salience-Annotator) /org/apache/ctakes/temporal/models/salience/model.jar<br>
-> $\textcolor{green}{\textsf{addDescription}}$ [MentionClusterCoreferenceAnnotator](ctakes-coreference#Coreference-(Clusters)) /org/apache/ctakes/coreference/models/mention-cluster/model.jar<br>
+> $\textcolor{green}{\textbf{add}}$ [DeterministicMarkableAnnotator](ctakes-coreference#Markable-Annotator-(Deterministic))<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [MarkableSalienceAnnotator](ctakes-coreference#Markable-Salience-Annotator) /org/apache/ctakes/temporal/models/salience/model.jar<br>
+> $\textcolor{green}{\textbf{addDescription}}$ [MentionClusterCoreferenceAnnotator](ctakes-coreference#Coreference-(Clusters)) /org/apache/ctakes/coreference/models/mention-cluster/model.jar<br>
 </details>
 
 
@@ -405,10 +405,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with degree-of and location-of relations, events, times, temporal relations, document creation time relations and coreferences. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Relation and Temporal pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultRelationTemporalPipeline](ctakes-temporal#Default-Relation-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [DefaultRelationTemporalPipeline](ctakes-temporal#Default-Relation-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -421,10 +421,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with  coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultFastPipeline](ctakes-clinical-pipeline#Default-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [DefaultFastPipeline](ctakes-clinical-pipeline#Default-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -437,10 +437,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with degree-of and location-of relations and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with degree-of and location-of relations }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultRelationPipeline](ctakes-relation-extractor#Default-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [DefaultRelationPipeline](ctakes-relation-extractor#Default-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -453,10 +453,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with events, times, temporal relations, document creation time relations and coreferences. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Temporal pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTemporalPipeline](ctakes-temporal#Default-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [DefaultTemporalPipeline](ctakes-temporal#Default-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -470,10 +470,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// events, times, temporal relations, document creation time relations and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Sectioned Relation and Temporal pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [SectionedRelationTemporalPipeline](ctakes-temporal#Sectioned-Relation-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [SectionedRelationTemporalPipeline](ctakes-temporal#Sectioned-Relation-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -486,10 +486,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [SectionedFastPipeline](ctakes-clinical-pipeline#Sectioned-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [SectionedFastPipeline](ctakes-clinical-pipeline#Sectioned-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -502,10 +502,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection, degree-of and location-of relations and coreferences. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection with degree-of and location-of relations }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [SectionedRelationPipeline](ctakes-relation-extractor#Sectioned-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [SectionedRelationPipeline](ctakes-relation-extractor#Sectioned-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -518,10 +518,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection and temporal }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [SectionedTemporalPipeline](ctakes-temporal#Sectioned-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [SectionedTemporalPipeline](ctakes-temporal#Sectioned-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [CorefSubPipe](ctakes-coreference#Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -537,11 +537,11 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// A Dependency Parser is necessary, but is usually added for assertion so don't add one here }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Constituency Parser adds Terminal Treebank Nodes, needed to create Markables }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeConstituencyParser}}$<br>
+> $\textcolor{green}{\textbf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeConstituencyParser}}$<br>
 > <br>
-> $\textcolor{green}{\textsf{add}}$ [DeterministicMarkableAnnotator](ctakes-coreference#Markable-Annotator-(Deterministic))<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeMarkableSalienceAnnotator}}$ /org/apache/ctakes/temporal/models/salience/model.jar<br>
-> $\textcolor{green}{\textsf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeMentionClusterCoreferencer}}$ /org/apache/ctakes/coreference/models/mention-cluster/model.jar<br>
+> $\textcolor{green}{\textbf{add}}$ [DeterministicMarkableAnnotator](ctakes-coreference#Markable-Annotator-(Deterministic))<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeMarkableSalienceAnnotator}}$ /org/apache/ctakes/temporal/models/salience/model.jar<br>
+> $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeMentionClusterCoreferencer}}$ /org/apache/ctakes/coreference/models/mention-cluster/model.jar<br>
 </details>
 
 
@@ -555,10 +555,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Relation and Temporal pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultRelationTemporalPipeline](ctakes-temporal#Ts-Default-Relation-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsDefaultRelationTemporalPipeline](ctakes-temporal#Ts-Default-Relation-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -571,10 +571,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with  coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultFastPipeline](ctakes-clinical-pipeline#Ts-Default-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsDefaultFastPipeline](ctakes-clinical-pipeline#Ts-Default-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -588,10 +588,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with degree-of and location-of relations }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultRelationPipeline](ctakes-relation-extractor#Ts-Default-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsDefaultRelationPipeline](ctakes-relation-extractor#Ts-Default-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -605,10 +605,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default Temporal pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultTemporalPipeline](ctakes-temporal#Ts-Default-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsDefaultTemporalPipeline](ctakes-temporal#Ts-Default-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -622,10 +622,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// events, times, temporal relations, document creation time relations and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Sectioned Relation and Temporal pipeline }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedRelationTemporalPipeline](ctakes-temporal#Ts-Sectioned-Relation-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsSectionedRelationTemporalPipeline](ctakes-temporal#Ts-Sectioned-Relation-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -638,10 +638,10 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Thread-safe Pipeline with section, paragraph and list detection and coreference resolution. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedFastPipeline](ctakes-clinical-pipeline#Ts-Sectioned-Fast-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsSectionedFastPipeline](ctakes-clinical-pipeline#Ts-Sectioned-Fast-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -655,10 +655,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection with degree-of and location-of relations }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedRelationPipeline](ctakes-relation-extractor#Ts-Sectioned-Relation-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsSectionedRelationPipeline](ctakes-relation-extractor#Ts-Sectioned-Relation-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 
@@ -672,10 +672,10 @@ No available configuration parameters.
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// Pipeline with section, paragraph and list detection and temporal }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsSectionedTemporalPipeline](ctakes-temporal#Ts-Sectioned-Temporal-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsSectionedTemporalPipeline](ctakes-temporal#Ts-Sectioned-Temporal-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Coreference resolution }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsCorefSubPipe](ctakes-coreference#Ts-Coref-Sub-Pipe)<br>
 </details>
 
 

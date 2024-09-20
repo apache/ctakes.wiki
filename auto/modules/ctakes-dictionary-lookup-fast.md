@@ -212,12 +212,12 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 > $\textcolor{gray}{\textsf{// This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// path to the xml file containing information for dictionary lookup configuration. }}$<br>
-> $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{LookupXml}}$= $\textcolor{violet}{\textsf{l}}$<br>
+> $\textcolor{brown}{\textbf{cli}}$ $\textcolor{purple}{\textbf{LookupXml}}$= $\textcolor{violet}{\textsf{l}}$<br>
 > $\textcolor{gray}{\textsf{// umls credentials }}$<br>
-> $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{umlsKey}}$= $\textcolor{violet}{\textsf{key}}$<br>
+> $\textcolor{brown}{\textbf{cli}}$ $\textcolor{purple}{\textbf{umlsKey}}$= $\textcolor{violet}{\textsf{key}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [DefaultJCasTermAnnotator](ctakes-dictionary-lookup-fast#Dictionary-Lookup-(Default))<br>
+> $\textcolor{green}{\textbf{add}}$ [DefaultJCasTermAnnotator](ctakes-dictionary-lookup-fast#Dictionary-Lookup-(Default))<br>
 </details>
 
 
@@ -231,12 +231,12 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 > $\textcolor{gray}{\textsf{//  This is not a full pipeline. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// path to the xml file containing information for dictionary lookup configuration. }}$<br>
-> $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{LookupXml}}$= $\textcolor{violet}{\textsf{l}}$<br>
+> $\textcolor{brown}{\textbf{cli}}$ $\textcolor{purple}{\textbf{LookupXml}}$= $\textcolor{violet}{\textsf{l}}$<br>
 > $\textcolor{gray}{\textsf{// umls credentials }}$<br>
-> $\textcolor{brown}{\textsf{cli}}$ $\textcolor{purple}{\textsf{umlsKey}}$= $\textcolor{violet}{\textsf{key}}$<br>
+> $\textcolor{brown}{\textbf{cli}}$ $\textcolor{purple}{\textbf{umlsKey}}$= $\textcolor{violet}{\textsf{key}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Default fast dictionary lookup }}$<br>
-> $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeFastLookup}}$<br>
+> $\textcolor{green}{\textbf{add}}$ $\textcolor{blue}{\textsf{concurrent.ThreadSafeFastLookup}}$<br>
 </details>
 
 

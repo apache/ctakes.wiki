@@ -79,9 +79,9 @@ To better understand the context annotator code you should start by reading the 
 > <br>
 > $\textcolor{gray}{\textsf{// Add the context annotator for simple annotation properties }}$<br>
 > $\textcolor{gray}{\textsf{// The default call sets it to detect negation }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextAnnotator](ctakes-ne-contexts#Context-Annotator)<br>
+> $\textcolor{green}{\textbf{add}}$ [ContextAnnotator](ctakes-ne-contexts#Context-Annotator)<br>
 > $\textcolor{gray}{\textsf{// It can also detect Status if you change some parameters from the defaults }}$<br>
-> $\textcolor{green}{\textsf{add}}$ [ContextAnnotator](ctakes-ne-contexts#Context-Annotator) $\textcolor{purple}{\textsf{ContextAnalyzerClass}}$= $\textcolor{violet}{\textsf{org.apache.ctakes.necontexts.status.StatusContextAnalyzer}}$ $\textcolor{purple}{\textsf{ContextHitConsumerClass}}$= $\textcolor{violet}{\textsf{org.apache.ctakes.necontexts.status.StatusContextHitConsumer}}$ $\textcolor{purple}{\textsf{MaxLeftScopeSize}}$= $\textcolor{violet}{\textsf{10}}$ $\textcolor{purple}{\textsf{MaxRightScopeSize}}$= $\textcolor{violet}{\textsf{10}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [ContextAnnotator](ctakes-ne-contexts#Context-Annotator) $\textcolor{purple}{\textbf{ContextAnalyzerClass}}$= $\textcolor{violet}{\textsf{org.apache.ctakes.necontexts.status.StatusContextAnalyzer}}$ $\textcolor{purple}{\textbf{ContextHitConsumerClass}}$= $\textcolor{violet}{\textsf{org.apache.ctakes.necontexts.status.StatusContextHitConsumer}}$ $\textcolor{purple}{\textbf{MaxLeftScopeSize}}$= $\textcolor{violet}{\textsf{10}}$ $\textcolor{purple}{\textbf{MaxRightScopeSize}}$= $\textcolor{violet}{\textsf{10}}$<br>
 </details>
 
 
