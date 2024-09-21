@@ -1,4 +1,4 @@
-# ctakes-ytex-web
+# ctakes-ytex-web module
 > 
 
 ctakes-ytex-web is a web application that provides the following:

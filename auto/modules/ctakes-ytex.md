@@ -1,4 +1,4 @@
-# ctakes-ytex
+# ctakes-ytex module
 > 
 
 Contains the following components:

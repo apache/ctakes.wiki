@@ -1,4 +1,4 @@
-# ctakes-side-effect
+# ctakes-side-effect module
 > 
 
 This side effect extraction system extracts physician-asserted drug side effects from clinical notes.

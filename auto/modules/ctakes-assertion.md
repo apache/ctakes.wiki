@@ -1,4 +1,4 @@
-# ctakes-assertion
+# ctakes-assertion module
 > 
 
 The assertion annotators provide a mechanism for examining and documenting the real-world implications for annotations in text.  

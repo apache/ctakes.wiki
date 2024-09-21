@@ -1,4 +1,4 @@
-# ctakes-clinical-pipeline
+# ctakes-clinical-pipeline module
 > 
 
 The Default Clinical Pipeline produces the most commonly desired output from cTAKES.  

@@ -1,4 +1,4 @@
-# ctakes-relation-extractor
+# ctakes-relation-extractor module
 > 
 
 The relation extractor is designed to annotation relations between certain Event, Entity and Modifier annotations.  

@@ -1,4 +1,4 @@
-# ctakes-smoking-status
+# ctakes-smoking-status module
 > 
 
 This is version 1.2 of the cTAKES smoking status annotator.

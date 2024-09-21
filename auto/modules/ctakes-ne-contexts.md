@@ -1,4 +1,4 @@
-# ctakes-ne-contexts
+# ctakes-ne-contexts module
 > 
 
 The context annotator provides a mechanism for examining the context of existing annotations, finding 

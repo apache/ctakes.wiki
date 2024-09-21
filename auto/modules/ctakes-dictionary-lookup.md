@@ -1,4 +1,4 @@
-# ctakes-dictionary-lookup
+# ctakes-dictionary-lookup module
 > 
 
 <details>

@@ -1,4 +1,4 @@
-# ctakes-gui
+# ctakes-gui module
 > 
 
 

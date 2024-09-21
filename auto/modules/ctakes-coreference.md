@@ -1,4 +1,4 @@
-# ctakes-coreference
+# ctakes-coreference module
 > 
 
 Performs coreference resolution for several types of coreference, excluding person mentions and some rare pronouns.

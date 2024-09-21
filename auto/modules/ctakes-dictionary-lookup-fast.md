@@ -1,4 +1,4 @@
-# ctakes-dictionary-lookup-fast
+# ctakes-dictionary-lookup-fast module
 > 
 
 The fast dictionary lookup annotator identifies terms in text and normalizes them to codes in an ontology:

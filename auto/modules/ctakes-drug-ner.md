@@ -1,4 +1,4 @@
-# ctakes-drug-ner
+# ctakes-drug-ner module
 > 
 
 Can identify attributes of  drug mentions such as Dosage, Frequency, Frequency Unit, Route and Strength 

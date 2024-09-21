@@ -1,4 +1,4 @@
-# ctakes-fhir
+# ctakes-fhir module
 > 
 [Collection Readers](#Collection-Readers)  
 [Output Writers](#Output-Writers)  

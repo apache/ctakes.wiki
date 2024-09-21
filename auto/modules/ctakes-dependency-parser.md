@@ -1,4 +1,4 @@
-# ctakes-dependency-parser
+# ctakes-dependency-parser module
 > 
 
 Dependency parsers provide syntactic information about sentences. 

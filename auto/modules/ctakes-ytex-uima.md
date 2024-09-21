@@ -1,4 +1,4 @@
-# ctakes-ytex-uima
+# ctakes-ytex-uima module
 > 
 
 Contains uima/ctakes-related ytex components:

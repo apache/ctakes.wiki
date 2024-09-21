@@ -1,11 +1,10 @@
-# Piper File List
-
 [Basic Pipelines](#Basic-Pipelines)  
 [Partial Pipelines](#Partial-Pipelines)  
-[Fuller Pipelines](#Fuller-Pipelines)  
+[Pipelines with Sectionizer](#Pipelines-with-Sectionizer)  
+---  
 [Thread-Safe Basic Pipelines](#Thread-Safe-Basic-Pipelines)  
 [Thread-Safe Partial Pipelines](#Thread-Safe-Partial-Pipelines)  
-[Thread-Safe Fuller Pipelines](#Thread-Safe-Fuller-Pipelines)  
+[Thread-Safe Pipelines with Sectionizer](#Thread-Safe-Pipelines-with-Sectionizer)  
 
 ---
 ## Basic Pipelines
@@ -42,9 +41,9 @@ Piper files containing partial pipelines that cannot run alone, but are intended
 |[Temporal Sub Pipe](ctakes-temporal#Temporal-Sub-Pipe)| Commands and parameters to create a temporal processing sub-pipeline.|
 |[Windowed Attribute Cleartk Sub Pipe](ctakes-assertion#Windowed-Attribute-Cleartk-Sub-Pipe)| Commands and parameters to create a default entity attributes processing sub-pipeline for large files.  This is not a full pipeline.|
 
-## Fuller Pipelines
+## Pipelines with Sectionizer
 
-Piper files containing pipelines that do detect Sections and Lists.  
+Piper files containing pipelines that detect Sections and Lists.  
 | Name | Description |
 |---|---|
 |[Sectioned Advanced Pipeline](ctakes-coreference#Sectioned-Advanced-Pipeline)| Pipeline with section, paragraph and list detection, degree-of and location-of relations ...|
@@ -55,7 +54,6 @@ Piper files containing pipelines that do detect Sections and Lists.
 |[Sectioned Relation Temporal Pipeline](ctakes-temporal#Sectioned-Relation-Temporal-Pipeline)| Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations.|
 |[Sectioned Temporal Coref Pipeline](ctakes-coreference#Sectioned-Temporal-Coref-Pipeline)| Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations.|
 |[Sectioned Temporal Pipeline](ctakes-temporal#Sectioned-Temporal-Pipeline)| Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations.|
-
 
 ## Thread-Safe Basic Pipelines
 
@@ -85,9 +83,9 @@ Piper files containing partial pipelines that cannot run alone, but are intended
 |[Ts Relation Sub Pipe](ctakes-relation-extractor#Ts-Relation-Sub-Pipe)| Commands and parameters to create a relation extraction sub-pipeline.|
 |[Ts Temporal Sub Pipe](ctakes-temporal#Ts-Temporal-Sub-Pipe)| Commands and parameters to create a thread safe temporal processing sub-pipeline.|
 
-## Thread-Safe Fuller Pipelines
+## Thread-Safe Pipelines with Sectionizer
 
-Piper files containing pipelines that do detect Sections and Lists.  Thread-Safe Annotation Engines and Writers are used in these pipelines.  
+Piper files containing pipelines that detect Sections and Lists.  Thread-Safe Annotation Engines and Writers are used in these pipelines.  
 | Name | Description |
 |---|---|
 |[Ts Sectioned Advanced Pipeline](ctakes-coreference#Ts-Sectioned-Advanced-Pipeline)| Thread-safe Pipeline with section, paragraph and list detection, degree-of and location-of relations ...|
@@ -98,5 +96,4 @@ Piper files containing pipelines that do detect Sections and Lists.  Thread-Safe
 |[Ts Sectioned Relation Temporal Pipeline](ctakes-temporal#Ts-Sectioned-Relation-Temporal-Pipeline)| Thread safe Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations.|
 |[Ts Sectioned Temporal Coref Pipeline](ctakes-coreference#Ts-Sectioned-Temporal-Coref-Pipeline)| Thread-safe Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations.|
 |[Ts Sectioned Temporal Pipeline](ctakes-temporal#Ts-Sectioned-Temporal-Pipeline)| Thread safe Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations.|
-
 

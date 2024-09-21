@@ -1,4 +1,4 @@
-# ctakes-distribution
+# ctakes-distribution module
 > 
 
 Builds a binary installation of the cTAKES application.

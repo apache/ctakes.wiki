@@ -1,4 +1,4 @@
-# ctakes-tiny-rest
+# ctakes-tiny-rest module
 > 
 
 

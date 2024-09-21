@@ -1,4 +1,4 @@
-# ctakes-chunker
+# ctakes-chunker module
 > 
 
 In cTAKES when we refer to a "chunker" we often mean a shallow parser, i.e. a component that tags noun phrases, verb phrases, etc.  

@@ -1,9 +1,10 @@
 Shell Scripts included in the bin/ directory of a cTAKES installation.  
 These scripts can only be run in a cTAKES installation.  
-They cannot be used within a source code project.
+They cannot be used within a source code project.  
 
 [Linux / Mac shell scripts](#Linux-Mac-shell-scripts)  
 [Windows batch shell scripts](#Windows-batch-shell-scripts)  
+
 ---
 ## Linux Mac shell scripts
 
@@ -306,6 +307,7 @@ java -cp "${CLASSPATH}" -XX:MaxPermSize=128m -Xmx512m org.eclipse.jetty.runner.R
 
 ```
 </details>
+
 
 
 
@@ -635,6 +637,7 @@ java -cp "%CLASSPATH%" -XX:MaxPermSize=128m -Xmx512m org.eclipse.jetty.runner.Ru
 @endlocal
 ```
 </details>
+
 
 
 
