@@ -1,4 +1,2 @@
-# ctakes-type-system module
-> 
 
 

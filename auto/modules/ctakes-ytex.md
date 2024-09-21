@@ -1,5 +1,3 @@
-# ctakes-ytex module
-> 
 
 Contains the following components:
 * Semantic Similarity - compute the similarity between concepts

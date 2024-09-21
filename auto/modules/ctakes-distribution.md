@@ -1,5 +1,3 @@
-# ctakes-distribution module
-> 
 
 Builds a binary installation of the cTAKES application.
 The installation is placed in a zip file in the ```target/``` directory. 

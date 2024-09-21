@@ -1,4 +1,2 @@
-# ctakes-template-filler module
-> 
 
 

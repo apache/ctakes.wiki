@@ -1,5 +1,3 @@
-# ctakes-dictionary-lookup module
-> 
 
 <details>
 <summary>The dictionary lookup annotator finds the entries from one or more dictionaries that match the

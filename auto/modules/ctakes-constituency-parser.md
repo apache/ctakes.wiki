@@ -1,5 +1,3 @@
-# ctakes-constituency-parser module
-> 
 [Annotation Engines](#Annotation-Engines)  
 [Output Writers](#Output-Writers)  
 

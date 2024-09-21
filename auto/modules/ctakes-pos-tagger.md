@@ -1,5 +1,3 @@
-# ctakes-pos-tagger module
-> 
 
 Provides a UIMA wrapper around the popular OpenNLP part-of-speech tagger.  
 The UIMA examples project provides a default wrapper from which we have borrowed liberally.

@@ -1,5 +1,3 @@
-# ctakes-web-rest module
-> 
 
 The ctakes-web-rest module builds a standalone product, Apache cTaKES Web REST.  
 

@@ -1,4 +1,2 @@
-# ctakes-regression-test module
-> 
 
 

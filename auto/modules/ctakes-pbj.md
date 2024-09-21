@@ -1,5 +1,3 @@
-# ctakes-pbj module
-> 
 
 A Python Bridge to Java (PBJ). 
 <details>

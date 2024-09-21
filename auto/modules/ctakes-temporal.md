@@ -1,5 +1,3 @@
-# ctakes-temporal module
-> 
 
 This module is dedicated to processing electronic medical records for meaningful events, temporal expressions, and their relations on a timeline.  
 

@@ -1,5 +1,3 @@
-# ctakes-context-tokenizer module
-> 
 
 This annotator creates annotations from one or more tokens, using surrounding tokens as clues.
 - DateAnnotation

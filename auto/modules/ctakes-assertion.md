@@ -1,5 +1,3 @@
-# ctakes-assertion module
-> 
 
 The assertion annotators provide a mechanism for examining and documenting the real-world implications for annotations in text.  
 For example, one might assume that a mention of "diabetes" in text implies that patient has diabetes.

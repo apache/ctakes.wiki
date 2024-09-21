@@ -1,5 +1,3 @@
-# ctakes-clinical-pipeline module
-> 
 
 The Default Clinical Pipeline produces the most commonly desired output from cTAKES.  
 This includes annotations for Anatomical sites, Signs/Symptoms,

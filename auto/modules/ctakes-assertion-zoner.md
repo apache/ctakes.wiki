@@ -1,4 +1,2 @@
-# ctakes-assertion-zoner module
-> 
 
 

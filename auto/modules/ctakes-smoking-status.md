@@ -1,5 +1,3 @@
-# ctakes-smoking-status module
-> 
 
 This is version 1.2 of the cTAKES smoking status annotator.
 The pipeline has been tested on flat text files and CDA documents.

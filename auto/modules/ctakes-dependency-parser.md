@@ -1,5 +1,3 @@
-# ctakes-dependency-parser module
-> 
 
 Dependency parsers provide syntactic information about sentences. 
 Unlike deep parsers, they do not explicitly find phrases (e.g., NP or VP); rather, they find the dependencies between words.

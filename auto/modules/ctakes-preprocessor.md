@@ -1,5 +1,3 @@
-# ctakes-preprocessor module
-> 
 [Annotation Engines](#Annotation-Engines)  
 
 

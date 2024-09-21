@@ -1,5 +1,3 @@
-# ctakes-ne-contexts module
-> 
 
 The context annotator provides a mechanism for examining the context of existing annotations, finding 
 events of interest in the context, and acting on those events in some way.  The negation and status 

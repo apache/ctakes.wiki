@@ -1,5 +1,3 @@
-# ctakes-examples module
-> 
 [Collection Readers](#Collection-Readers)  
 [Annotation Engines](#Annotation-Engines)  
 [Output Writers](#Output-Writers)  

@@ -1,5 +1,3 @@
-# ctakes-ytex-uima module
-> 
 
 Contains uima/ctakes-related ytex components:
 * DBCollectionReader - UIMA collection reader to retrieve documents from a database

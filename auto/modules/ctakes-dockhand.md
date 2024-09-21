@@ -1,4 +1,2 @@
-# ctakes-dockhand module
-> 
 
 

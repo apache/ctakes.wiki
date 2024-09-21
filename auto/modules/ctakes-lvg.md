@@ -1,5 +1,3 @@
-# ctakes-lvg module
-> 
 [Annotation Engines](#Annotation-Engines)  
 
 

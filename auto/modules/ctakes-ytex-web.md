@@ -1,5 +1,3 @@
-# ctakes-ytex-web module
-> 
 
 ctakes-ytex-web is a web application that provides the following:
 * searching the annotated corpus by concepts (implemented by queries to ytex tables)
