@@ -16,7 +16,6 @@
 ### Pipelines
 
 - **[Pipeline Introduction](Default-Clinical-Pipeline)**
-- [Default Clinical Pipeline](ctakes-clinical-pipeline)
 - [Piper File Introduction](Piper+Files)
 - [Piper File List](Piper+File+List)
 
@@ -27,6 +26,31 @@
 - [Dictionary Creator](Dictionary-Creator)
 - [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)
 - [Pipeline Installation Facility](Installation-Facility)
+
+### Pipeline Components
+
+- [Collection Readers](Collection-Readers)
+- [Annotation Engines](Annotation-Engines)
+- [Output Writers](Writers-or-Consumers)
+- [Utilities](Utilities)
+
+### Python Bridge to Java
+
+- **[ctakes-pbj module](ctakes-pbj)**
+- **[Get Started with PBJ](getting_started_with_pbj)**
+- [pbj-component](pbj_component)
+- [pbj-pipeline](pbj_pipeline)
+- [pbj-scripts](pbj_scripts)
+- [pbj-tools](pbj_tools)
+- [pbj-typesystem](pbj_type_system)
+- [pbj-user-pipeline](pbj_user_pipeline)
+- [examples](ctakes+pbj+and+ctakes+cnlpt+examples)
+
+### Examples
+
+- [ctakes-examples module](ctakes-examples)
+- [Notes](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated)
+- [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
 
 ### Code Modules
 
@@ -44,7 +68,7 @@
 - [ctakes-distribution](ctakes-distribution)
 - [ctakes-dockhand](ctakes-dockhand)
 - [ctakes-drug-ner](ctakes-drug-ner)
-- [ctakes-examples-ctakes_cnlpt_py](ctakes-examples-ctakes_cnlpt_py)
+- [ctakes-examples](ctakes-examples)
 - [ctakes-fhir](ctakes-fhir)
 - [ctakes-gui](ctakes-gui)
 - [ctakes-lvg](ctakes-lvg)
@@ -66,31 +90,6 @@
 - [ctakes-ytex](ctakes-ytex)
 - [ctakes-ytex-uima](ctakes-ytex-uima)
 - [ctakes-ytex-web](ctakes-ytex-web)
-
-### Pipeline Components
-
-- [Collection Readers](Collection-Readers)
-- [Annotation Engines](Annotation-Engines)
-- [Output Writers](Writers-or-Consumers)
-- [Utilities](Utilities)
-
-### Examples
-
-- [ctakes-examples module](ctakes-examples)
-- [Notes](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated)
-- [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
-
-### Python Bridge to Java
-
-- **[ctakes-pbj module](ctakes-pbj)**
-- **[Get Started with PBJ](getting_started_with_pbj)**
-- [pbj-component](pbj_component)
-- [pbj-pipeline](pbj_pipeline)
-- [pbj-scripts](pbj_scripts)
-- [pbj-tools](pbj_tools)
-- [pbj-typesystem](pbj_type_system)
-- [pbj-user-pipeline](pbj_user_pipeline)
-- [examples](ctakes+pbj+and+ctakes+cnlpt+examples)
 
 ### General
 

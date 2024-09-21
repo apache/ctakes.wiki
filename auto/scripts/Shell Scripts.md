@@ -1,4 +1,4 @@
-Shell Scripts included in the bin/ directory of a cTAKES installation.  
+Several shell scripts are included in the bin/ directory of a cTAKES installation.  
 These scripts can only be run in a cTAKES installation.  
 They cannot be used within a source code project.  
 
@@ -12,6 +12,7 @@ They cannot be used within a source code project.
 <details>
 <summary><B>Starts a simple GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 </B></summary>
+
   
 
 
@@ -36,18 +37,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $DICT_DOWNLOADER "$@"
 
 
 ### runClinicalPipeline.sh
-Required parameters are:  
--i , --inputDir {inputDirectory}  
--o , --outputDir {outputDirectory}  
---key {umlsKey}  
-Optional standard parameters are:  
--s , --subDir {subDirectory}  (for i/o)  
---xmiOut {xmiOutputDirectory} (if different from -o)  
--l , --lookupXml {dictionaryConfigFile} (fast only)  
--? , --help  
 <details>
 <summary><B>Runs the default clinical pipeline with provided parameters.  
 </B></summary>
+
 Required parameters are:  
 -i , --inputDir {inputDirectory}  
 -o , --outputDir {outputDirectory}  
@@ -91,11 +84,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER -p $FAST_PIPER "$@"
 
 
 ### runDictionaryCreator.sh
-The created dictionary contains SQL that can be used by the  
-[ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast) module.  
 <details>
 <summary><B>Starts a GUI that can facilitate creation of a dictionary.  
 </B></summary>
+
 The created dictionary contains SQL that can be used by the  
 [ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast) module.  
   
@@ -127,6 +119,7 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g org.apache.ctakes.gui.dictionary.Dictiona
 <details>
 <summary><B>Starts a GUI that can facilitate creation of a pipeline.  
 </B></summary>
+
   
 
 
@@ -160,24 +153,10 @@ java -cp "$CLASS_PATH" $ALL_IMPL -Xms512M -Xmx3g org.apache.ctakes.gui.pipeline.
 
 
 ### runPiperFile.sh
-Standard parameters are:  
--i , --inputDir {inputDirectory}  
--o , --outputDir {outputDirectory}  
--s , --subDir {subDirectory}  (for i/o)  
---xmiOut {xmiOutputDirectory} (if different from -o)  
--l , --lookupXml {dictionaryConfigFile} (fast only)  
---key {umlsKey}  
--? , --help  
-Other parameters may be declared in the piper file using the cli command:  
-cli {parameterName}={singleCharacter}  
-For instance, for declaration of ParagraphAnnotator path to regex file optional parameter PARAGRAPH_TYPES_PATH,  
-in the custom piper file add the line:  
-cli PARAGRAPH_TYPES_PATH=t  
-and when executing this script use:  
-runPiperFile -p path/to/my/custom.piper -t path/to/my/custom.bsv  ...  
 <details>
 <summary><B>Runs the pipeline in the piper file specified by -p {piperfile} with provided parameters.  
 </B></summary>
+
 Standard parameters are:  
 -i , --inputDir {inputDirectory}  
 -o , --outputDir {outputDirectory}  
@@ -236,6 +215,7 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER "$@"
 <details>
 <summary><B>Starts a GUI that can run a pipeline.  
 </B></summary>
+
   
 
 
@@ -260,10 +240,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER_GUI "$@"
 
 
 ### runPiperSubmitter.sh
-Deprecated: Identical to the runPiperGUI script.  
 <details>
 <summary><B>Starts a GUI that can run a pipeline.  
 </B></summary>
+
 Deprecated: Identical to the runPiperGUI script.  
   
 
@@ -290,10 +270,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER_GUI "$@"
 
 
 ### setenv.sh
-This script is called by cTAKES run scripts.  
 <details>
 <summary><B>Sets up the standard environment for cTAKES.  
 </B></summary>
+
 This script is called by cTAKES run scripts.  
   
 
@@ -338,6 +318,7 @@ FAST_PIPER=resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.pip
 ### ytexweb.sh
 <details>
 <summary><B>Script Contents</B></summary>
+
   
 
 
@@ -369,6 +350,7 @@ java -cp "${CLASSPATH}" -XX:MaxPermSize=128m -Xmx512m org.eclipse.jetty.runner.R
 <details>
 <summary><B>Starts a simple GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 </B></summary>
+
   
 
 
@@ -396,18 +378,10 @@ cd %CURRENT_DIR%
 
 
 ### runClinicalPipeline.bat
-Required parameters are:  
--i , --inputDir {inputDirectory}  
--o , --outputDir {outputDirectory}  
---key {umlsKey}  
-Optional standard parameters are:  
--s , --subDir {subDirectory}  (for i/o)  
---xmiOut {xmiOutputDirectory} (if different from -o)  
--l , --lookupXml {dictionaryConfigFile} (fast only)  
--? , --help  
 <details>
 <summary><B>Runs the default clinical pipeline with provided parameters.  
 </B></summary>
+
 Required parameters are:  
 -i , --inputDir {inputDirectory}  
 -o , --outputDir {outputDirectory}  
@@ -454,11 +428,10 @@ cd %CURRENT_DIR%
 
 
 ### runDictionaryCreator.bat
-The created dictionary contains SQL that can be used by the  
-[ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast) module.  
 <details>
 <summary><B>Starts a GUI that can facilitate creation of a dictionary.  
 </B></summary>
+
 The created dictionary contains SQL that can be used by the  
 [ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast) module.  
   
@@ -491,6 +464,7 @@ cd %CURRENT_DIR%
 <details>
 <summary><B>Starts a GUI that can facilitate creation of a pipeline.  
 </B></summary>
+
   
 
 
@@ -516,24 +490,10 @@ cd %CURRENT_DIR%
 
 
 ### runPiperFile.bat
-Standard parameters are:  
--i , --inputDir {inputDirectory}  
--o , --outputDir {outputDirectory}  
--s , --subDir {subDirectory}  (for i/o)  
---xmiOut {xmiOutputDirectory} (if different from -o)  
--l , --lookupXml {dictionaryConfigFile} (fast only)  
---key {umlsKey}  
--? , --help  
-Other parameters may be declared in the piper file using the cli command:  
-cli {parameterName}={singleCharacter}  
-For instance, for declaration of ParagraphAnnotator path to regex file optional parameter PARAGRAPH_TYPES_PATH,  
-in the custom piper file add the line:  
-cli PARAGRAPH_TYPES_PATH=t  
-and when executing this script use:  
-runPiperFile -p path/to/my/custom.piper -t path/to/my/custom.bsv  ...  
 <details>
 <summary><B>Runs the pipeline in the piper file specified by -p {piperfile} with provided parameters.  
 </B></summary>
+
 Standard parameters are:  
 -i , --inputDir {inputDirectory}  
 -o , --outputDir {outputDirectory}  
@@ -595,6 +555,7 @@ cd %CURRENT_DIR%
 <details>
 <summary><B>Starts a GUI that can run a pipeline.  
 </B></summary>
+
   
 
 
@@ -622,10 +583,10 @@ cd %CURRENT_DIR%
 
 
 ### runPiperSubmitter.bat
-Deprecated: Identical to the runPiperGUI script.  
 <details>
 <summary><B>Starts a GUI that can run a pipeline.  
 </B></summary>
+
 Deprecated: Identical to the runPiperGUI script.  
   
 
@@ -655,10 +616,10 @@ cd %CURRENT_DIR%
 
 
 ### setenv.bat
-This script is called by cTAKES run scripts.  
 <details>
 <summary><B>Sets up the standard environment for cTAKES.  
 </B></summary>
+
 This script is called by cTAKES run scripts.  
   
 
@@ -706,6 +667,7 @@ set FAST_PIPER=resources\org\apache\ctakes\clinical\pipeline\DefaultFastPipeline
 ### ytexweb.bat
 <details>
 <summary><B>Script Contents</B></summary>
+
   
 
 

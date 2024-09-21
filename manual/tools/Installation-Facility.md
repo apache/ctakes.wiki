@@ -10,4 +10,4 @@
 * DockerFile starts a simple REST demo page
 * Local Binary starts the Piper File Submitter GUI.
 
-![](../../images/dockhand_img.png)
+![](images/dockhand_img.png)
