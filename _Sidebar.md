@@ -10,7 +10,7 @@
 ### Running cTAKES
 
 - **[Piper File Submitter](Piper-File-Submitter)**
-- [Scripts](Shell+Scripts)
+- [Shell Scripts](Shell+Scripts)
 - [PiperFileRunner class](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PiperFileRunner.java)
 
 ### Pipelines
