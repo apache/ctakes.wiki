@@ -1,8 +1,7 @@
 # Prerequisites:
 
-- Have latest cTAKES program installed 
-- you need python installed on your computer
-- compile 
+- Latest cTAKES version installed
+- Python installed
 
 # Artemis Instructions For making a Broker:
 1. Download ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
@@ -13,8 +12,6 @@
 Optional: cTakes should run your broker for you but if it does not work, run the command `./artemis run` for MAC or `artemis run` for Windows to start the broker <br/>
 
 In case you have any more questions follow this [link](https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html) for further documentation. <br/>
-
-We want java 17
 
 # Run Your First Example 
 1. Start by creating an application configuration in your IDE (I will be using Intellij for this example) <br/>
