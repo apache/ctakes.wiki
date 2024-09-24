@@ -67,7 +67,7 @@ default dictionary for Named Entity Recognition (NER) using cTAKES Fast Dictiona
 All source code for cTAKES versions 5+ is available from the [cTAKES GitHub repository](https://github.com/apache/ctakes).
 1. Clone this repository
 ```
-$ git clone https://github.com/apache/ctakes.git
+git clone https://github.com/apache/ctakes.git
 ```
 2. Open your local copy of the repository in an IDE of your choice.
 3. Find a maven Tab on your IDE
