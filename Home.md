@@ -30,7 +30,7 @@ We encourage people from all backgrounds to get involved! (link)
 <br>
 
 ## Supported Environments
-1. **Java 1.8 or Java 1.11** is required to run cTAKES. Run this command to check your Java version:
+1. **Java 8 or Java 11** is required to run cTAKES 5. Java 17 is required to run cTAKES 6.  Run this command to check your Java version:
 ```
 $ java -version
 ```
