@@ -32,18 +32,18 @@ We encourage people from all backgrounds to get involved! (link)
 ## Supported Environments
 1. **Java 8 or Java 11** is required to run cTAKES 5. **Java 17** is required to run cTAKES 6.  Run this command to check your Java version:
 ```
-$ java -version
+java -version
 ```
 2. **Maven 3** is required to build cTAKES. Run this to command to check your Maven version:
 ```
-$ mvn -version
+mvn -version
 ```
 3. A license for the [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html)
    is required to use the named entity recognition module (dictionary lookup) with the default dictionary.
 4. **Python 3** is required to use cTAKES [Python Bridge to Java (PBJ)](ctakes-pbj).
    Run this to command to check your Python version:
 ```
-$ python -V
+python -V
 ```
 
 
