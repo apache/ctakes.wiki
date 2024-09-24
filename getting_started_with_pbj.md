@@ -21,7 +21,7 @@ In case you have any more questions follow this [link](https://activemq.apache.o
 
 3. In this next step you will need to have made an artimis broker as well as have python installed, we also recommend creating a venv for this project which you can do by following this [guide](https://docs.python.org/3/library/venv.html) 
 4. In the program arguments section include these parameters <br/>
-`-p "org/apache/ctakes/pbj/pipeline/StartAllExample"` (path to program you would like to run) <br/>
+`-p "PbjSentencePrinter"` (path to program you would like to run) <br/>
 `-i "org/apache/ctakes/examples/notes/annotated"` (path to input folder) <br/>
 `-a "[Destination of your Artemis Broker]"` <br/>
 `-v "[Destinaiton of your virtual env]"` <br/>
