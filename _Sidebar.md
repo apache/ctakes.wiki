@@ -5,6 +5,7 @@
 
 - **[New in v6](Differences+between+5.0+and+6.0)**
 - [New in v5](Differences+between+4.0+and+5.0)
+- [Planned for v7](Planned-for-7.0)
 - [Videos](Videos)
 
 ### Running cTAKES
@@ -37,12 +38,11 @@
 ### Python Bridge to Java
 
 - **[ctakes-pbj module](ctakes-pbj)**
-- **[Get Started with PBJ](getting_started_with_pbj)**
-- **[Getting started with PBJ](Getting-Started-with-PBJ)**
-- [pbj-component](pbj_component)
-- [pbj-pipeline](pbj_pipeline)
-- [pbj-scripts](pbj_scripts)
-- [pbj-tools](pbj_tools)
+- **[Getting started with PBJ](Getting-Started-with-PBJ.md)**
+- [Python pbj-component](pbj_component)
+- [Python pbj-pipeline](pbj_pipeline)
+- [Python pbj-scripts](pbj_scripts)
+- [Python pbj-tools](pbj_tools)
 - [pbj-user-pipeline](pbj_user_pipeline)
 - [examples](ctakes+pbj+and+ctakes+cnlpt+examples)
 
