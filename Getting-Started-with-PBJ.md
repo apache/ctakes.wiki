@@ -16,3 +16,12 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 
 # Run Your First Example
 
+For this example we will use the [Piper File Submitter](Piper-File-Submitter).  You can also run the example using a [shell script](Shell+Scripts#runpiperfilesh) if you prefer.
+
+1. Start the Piper File Submitter.  
+  - You should see a GUI.  
+**IMAGE**
+2. Load the piper file in the [ctakes-examples](ctakes-examples) module called [PbjSentencePrinter](ctakes-examples#pbj-sentence-printer).  
+  - The GUI should have loaded the piper file and appear as below.  
+**IMAGE**
+
