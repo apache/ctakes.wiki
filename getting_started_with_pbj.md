@@ -20,10 +20,10 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 - ClassPath: `ctakes-examples`
 - Main class: `org.apache.ctakes.core.pipeline.PiperFileRunner`
 - In the program arguments section include these parameters <br/>
-`-p "PbjSentencePrinter"` (path to program you would like to run) <br/>
-`-i "org/apache/ctakes/examples/notes/annotated"` (path to input folder) <br/>
-`-a "[Destination of your Artemis Broker]"` <br/>
-`-v "[Destinaiton of your virtual env]"` <br/>
+`-p "PbjSentencePrinter"`<br/>
+`-i "org/apache/ctakes/examples/notes/annotated"`<br/>
+`-a "[Location of your Artemis Broker]"` <br/>
+`-v "[Location of your Python virtual environment]"` <br/>
 `-o "output folder" ` <br/>
 2. For this example I will be using Intellij as shown in the images below <br/>
 
