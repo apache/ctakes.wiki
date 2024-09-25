@@ -28,9 +28,9 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 
 For this example you should use `PbjSentencePrinter` as the piper file<br/>
 
-You can use the documents in ctakes-examples:`org/apache/ctakes/examples/notes/annotated` as the input<br/>
+For input you can use the documents in ctakes-examples:`org/apache/ctakes/examples/notes/annotated`<br/>
 
-For this example I will be using Intellij as shown in the images below <br/>
+I will be using Intellij as shown in the images below <br/>
 
 ![step3](images/pbj_example_1.png)<br/>
 
