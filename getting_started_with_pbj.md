@@ -15,15 +15,13 @@ You should now have an Artemis broker and can now run the following pbj example 
 For more information see [apache-artemis documentation](https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html). <br/>
 
 # Run Your First Example 
-1. Start by creating an application configuration in your IDE (I will be using Intellij for this example) <br/>
-2. Create a name for it and copy down the information you see in the picture below <br/>
-
-![step3](images/pbj_example_1.png)<br/>
-
-NOTE: We used 
+1. Create a run configuration with the parameters below. <br/>
 - Java Version: `Java-17`
 - ClassPath: `ctakes-examples`
 - Main class: `org.apache.ctakes.core.pipeline.PiperFileRunner`
+2. For this example I will be using Intellij and it should look like the image below <br/>
+
+![step3](images/pbj_example_1.png)<br/>
 
 3. In this next step you will need to have made an artimis broker as well as have python installed, we also recommend creating a venv for this project which you can do by following this [guide](https://docs.python.org/3/library/venv.html) 
 4. In the program arguments section include these parameters <br/>
