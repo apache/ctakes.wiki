@@ -6,7 +6,7 @@
 
 # Artemis Instructions For making a Broker:
 1. Download Apache ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
-2. Navigate to the apache-artemis folder in your command line<br/>
+2. In a terminal, navigate to the apache-artemis folder<br/>
 3. Navigate into bin, then use these commands `./artemis create [name of your broker]` for Mac and Linux or `artemis create [name of your broker]` for Windows (These commands will create a broker that is needed to run PBJ)
  - You will be prompted to create a username and password, as well as `--allow-anonymous`, Press `Y` for this option <br/>
 
