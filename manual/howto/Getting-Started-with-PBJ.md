@@ -20,11 +20,11 @@ For this example we will use the [Piper File Submitter](Piper-File-Submitter).  
 
 1. Start the Piper File Submitter.  
   - You should see the GUI.  
-![](images/PiperSubmitter1)
+![](images/PiperSubmitter1.png)
 2. Load the piper file in the [ctakes-examples](ctakes-examples) module called [PbjSentencePrinter](ctakes-examples#pbj-sentence-printer).  
 - The file path is `[ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjSentencePrinter.piper`  
   - The GUI should have loaded the piper file and appear as below.  
-![](images/PbjSentencePiper)
+![](images/PbjSentencePiper.jpg)
 3. In the parameter table, set parameter values for your system.  
 
 | Parameter Name | Option | Value                                          |
@@ -40,13 +40,13 @@ An example from my system is below.
 The value for input directory is set to the example notes distributed with cTAKES:  
 `ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated/`  
 The first time you run PBJ you should use 'yes' to pip its code and obtain required libraries.    
-![](images/PbjParmsSet)
+![](images/PbjParmsSet.jpg)
 
 4. Click the **RUN** button.
 - You should see run output similar to that in the image below.  
-![](images/PbjSentenceStarted)
+![](images/PbjSentenceStarted.jpg)
 - When the run is complete you should see output similar to that in the image below.
-![](images/PbjSentenceComplete)
+![](images/PbjSentenceComplete.jpg)
 
 **NOTE**
 Any PBJ pipeline is composed of 2 or more sub-pipelines.  For the PBJ Sentence Printer there are 3.  
@@ -61,17 +61,17 @@ You can check the progress of sub-pipelines (and therefore the entire PBJ pipeli
 ### Log Files
 
 Any PBJ run will create 4 log files in your specified output directory.  
-![](images/PbjSentenceOutDir)  
+![](images/PbjSentenceOutDir.jpg)  
 `ctakes_artemis_start.log` will contain run information from the Apache Artemis broker.  
 `ctakes_artemis_stop.log` may contain additional run information from the broker, but is normally empty.  
 `ctakes_PbjThirdStep.log` contains output from the cTAKES pipeline that ran after the Python pipeline.  
 `sentence_printer_pipeline.log` contains output from the Python pipeline.  
 
 `sentence_printer_pipeline.log` should have contents similar to:  
-![](images/PbjSentencePyLog)  
+![](images/PbjSentencePyLog.jpg)  
 
 `ctakes_PbjThirdStep.log` should have contents similar to:  
-![](images/PbjSentenceStep3)  
+![](images/PbjSentenceStep3.jpg)  
 
 ### Per-Document Output Files
 
@@ -83,10 +83,10 @@ The PBJ Sentence Printer example places per-document output in three directories
 As the Python pipeline of the PbjSentencePrinter example only detects sentences, 
 the best output files for inspection are those in the `text/` directory.  
 Your directory should have contents similar to:  
-![](images/PbjSentenceTextOutput)  
+![](images/PbjSentenceTextOutput.jpg)  
 
 An text file should have contents similar to:  
-![](images/PbjSentenceTextFile)  
+![](images/PbjSentenceTextFile.jpg)  
 
 ### Known Issues
 
