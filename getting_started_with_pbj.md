@@ -19,17 +19,18 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 - Java Version: `Java-17`
 - ClassPath: `ctakes-examples`
 - Main class: `org.apache.ctakes.core.pipeline.PiperFileRunner`
-2. For this example I will be using Intellij and it should look like the image below <br/>
-
-![step3](images/pbj_example_1.png)<br/>
-
-3. In this next step you will need to have made an artimis broker as well as have python installed, we also recommend creating a venv for this project which you can do by following this [guide](https://docs.python.org/3/library/venv.html) 
-4. In the program arguments section include these parameters <br/>
+- In the program arguments section include these parameters <br/>
 `-p "PbjSentencePrinter"` (path to program you would like to run) <br/>
 `-i "org/apache/ctakes/examples/notes/annotated"` (path to input folder) <br/>
 `-a "[Destination of your Artemis Broker]"` <br/>
 `-v "[Destinaiton of your virtual env]"` <br/>
 `-o "output folder" ` <br/>
+2. For this example I will be using Intellij and it should look like the image below <br/>
+
+![step3](images/pbj_example_1.png)<br/>
+
+3. In this next step you will need to have made an artimis broker as well as have python installed, we also recommend creating a venv for this project which you can do by following this [guide](https://docs.python.org/3/library/venv.html) 
+
 ![step1](images/pbj_example_2.png)<br/>
 
 
