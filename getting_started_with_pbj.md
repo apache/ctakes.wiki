@@ -34,6 +34,6 @@ I will be using Intellij as shown in the images below <br/>
 
 ![step3](images/pbj_example_1.png)<br/>
 
-![step1](images/pbj_example_2.png)<br/>
+![step1](images/parameters_img.PNG)<br/>
 
 
