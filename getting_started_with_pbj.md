@@ -5,14 +5,14 @@
 - Artemis installed
 
 # Artemis Instructions For making a Broker:
-1. Download ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
+1. Download Apache ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
 2. Navigate to the downloaded apache-artemis-version folder in your command line<br/>
-3. Navigate into bin, then use these commands `./artemis create [name of your broker]` for Mac and Linux or `artemis create [name of your broker]` for Windows (These commands will create brokers that are needed to run PBJ) <br/>
+3. Navigate into bin, then use these commands `./artemis create [name of your broker]` for Mac and Linux or `artemis create [name of your broker]` for Windows (These commands will create a broker that is needed to run PBJ) <br/>
 4. You will be prompted to create a username and password, as well as `--allow-anonymous`, Press `Y` for this option <br/>
 5. Now navigate into your brokers' bin folder <br/>
 Optional: cTakes should run your broker for you but if it does not work, run the command `./artemis run` for Mac and Linux or `artemis run` for Windows to start the broker <br/>
 
-In case you have any more questions follow this [link](https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html) for further documentation. <br/>
+For more information see [apache-artemis documentation](https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html) for further documentation. <br/>
 
 # Run Your First Example 
 1. Start by creating an application configuration in your IDE (I will be using Intellij for this example) <br/>
