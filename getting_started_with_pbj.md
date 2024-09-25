@@ -20,6 +20,8 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 
 ![step3](images/pbj_example_1.png)<br/>
 
+NOTE: We used Java-17, we used cp(class path) cTAKES examples, the main class org.apache.ctakes.core.pipeline.PiperFileRunner
+
 3. In this next step you will need to have made an artimis broker as well as have python installed, we also recommend creating a venv for this project which you can do by following this [guide](https://docs.python.org/3/library/venv.html) 
 4. In the program arguments section include these parameters <br/>
 `-p "PbjSentencePrinter"` (path to program you would like to run) <br/>
