@@ -38,7 +38,7 @@
 ### Python Bridge to Java
 
 - **[ctakes-pbj module](ctakes-pbj)**
-- **[Getting started with PBJ](Getting-Started-with-PBJ.md)**
+- **[Getting started with PBJ](Getting-Started-with-PBJ)**
 - [Python pbj-component](pbj_component)
 - [Python pbj-pipeline](pbj_pipeline)
 - [Python pbj-scripts](pbj_scripts)
