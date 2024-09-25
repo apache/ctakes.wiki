@@ -20,7 +20,7 @@ For this example we will use the [Piper File Submitter](Piper-File-Submitter).  
 
 1. Start the Piper File Submitter.  
   - You should see a GUI.  
-**IMAGE**
+![](images/PiperSubmitter1.png)
 2. Load the piper file in the [ctakes-examples](ctakes-examples) module called [PbjSentencePrinter](ctakes-examples#pbj-sentence-printer).  
   - The GUI should have loaded the piper file and appear as below.  
 **IMAGE**
