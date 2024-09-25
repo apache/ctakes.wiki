@@ -23,6 +23,12 @@ For this example we will use the [Piper File Submitter](Piper-File-Submitter).  
 ![](images/PiperSubmitter1.png)
 2. Load the piper file in the [ctakes-examples](ctakes-examples) module called [PbjSentencePrinter](ctakes-examples#pbj-sentence-printer).  
   - The GUI should have loaded the piper file and appear as below.  
+- In the program arguments section include these parameters <br/>
+`-p "[Location of piper file]"`<br/>
+`-i "[Location for input]"`<br/>
+`-a "[Location of your Artemis Broker]"` <br/>
+`-v "[Location of your Python virtual environment]"` <br/>
+`-o "[Location for output]" ` <br/>
 
 **IMAGE**
 
