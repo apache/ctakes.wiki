@@ -1,8 +1,8 @@
 # Prerequisites:
 
-- Latest cTAKES version installed
-- Python installed
-- Artemis installed
+- cTAKES 
+- Python 
+- Artemis 
 
 # Artemis Instructions For making a Broker:
 1. Download Apache ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
@@ -10,7 +10,7 @@
 3. Navigate into bin, then use these commands `./artemis create [name of your broker]` for Mac and Linux or `artemis create [name of your broker]` for Windows (These commands will create a broker that is needed to run PBJ)
  - You will be prompted to create a username and password, as well as `--allow-anonymous`, Press `Y` for this option <br/>
 
-You should now have a Artemis broker and can now run the following pbj example below
+You should now have an Artemis broker and can now run the following pbj example below
 
 For more information see [apache-artemis documentation](https://activemq.apache.org/components/artemis/documentation/1.0.0/running-server.html). <br/>
 
