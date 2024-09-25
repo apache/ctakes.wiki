@@ -8,8 +8,7 @@
 1. Download Apache ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
 2. In a terminal, navigate to the apache-artemis folder<br/>
 3. Navigate into bin, then use these commands `./bin/artemis create [name of your broker]` for Mac and Linux or `bin\artemis create [name of your broker]` for Windows 
- - You should have a broker that is needed to run PBJ
- - You will be prompted to create a username and password, as well as `--allow-anonymous`, Press `Y` for this option <br/>
+ - You will be prompted to create a username and password, as well as `--allow-anonymous`, Press `Y` for this option 
 
 You should now have an Artemis broker and can now run the following pbj example below
 
