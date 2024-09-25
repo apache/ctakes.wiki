@@ -20,7 +20,7 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 - ClassPath: `ctakes-examples`
 - Main class: `org.apache.ctakes.core.pipeline.PiperFileRunner`
 - In the program arguments section include these parameters <br/>
-`-p "[Location of program]"`<br/>
+`-p "[Location of piper file]"`<br/>
 `-i "[Location for input]"`<br/>
 `-a "[Location of your Artemis Broker]"` <br/>
 `-v "[Location of your Python virtual environment]"` <br/>
