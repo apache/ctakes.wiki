@@ -26,7 +26,7 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 `-v "[Location of your Python virtual environment]"` <br/>
 `-o "[Location for output]" ` <br/>
 
-For this example you should use `PbjSentencePrinter` as the piper file.<br/>
+For this example you should use `PbjSentencePrinter` as the piper file<br/>
 
 You can use the documents in ctakes-examples:`org/apache/ctakes/examples/notes/annotated` as the input<br/>
 
