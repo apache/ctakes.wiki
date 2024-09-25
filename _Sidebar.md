@@ -38,6 +38,7 @@
 
 - **[ctakes-pbj module](ctakes-pbj)**
 - **[Get Started with PBJ](getting_started_with_pbj)**
+- **[Getting started with PBJ](Getting-Started-with-PBJ)**
 - [pbj-component](pbj_component)
 - [pbj-pipeline](pbj_pipeline)
 - [pbj-scripts](pbj_scripts)
