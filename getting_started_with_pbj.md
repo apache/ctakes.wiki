@@ -2,6 +2,7 @@
 
 - Latest cTAKES version installed
 - Python installed
+- Artemis installed
 
 # Artemis Instructions For making a Broker:
 1. Download ActiveMQ Artemis here: https://activemq.apache.org/components/artemis/download/<br/>
