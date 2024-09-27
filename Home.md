@@ -80,8 +80,6 @@ Optional: If you want a bundled zip with all libraries run the command `package`
 
 ## More information
 
-Much more information can be found on the [cTAKES wiki](https://github.com/apache/ctakes/wiki).
-
 You can also write to the cTAKES user and developer mailing lists: user at ctakes.apache.org and dev at apache.ctakes.org
 and find answers to previously asked questions by searching the [user](https://lists.apache.org/list.html?user@ctakes.apache.org)
 and [developer](https://lists.apache.org/list.html?dev@ctakes.apache.org) mail archives.
