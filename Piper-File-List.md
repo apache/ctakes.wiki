@@ -1,7 +1,8 @@
-Several piper files are included in cTAKES that are capable of running  
-typical pipelines, including the [Default Clinical Pipeline](Default-Clinical-Pipeline).  
-Create your own [piper files](Piper-Files) to build custom pipelines.  
-Run piper files using a [GUI](Piper-File-Submitter), from the command line(Shell-Scripts#runpiperfilesh), or [programmatically](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PipelineBuilder.java).
+# Please Note
+
+- Several piper files are included in cTAKES that are capable of running typical pipelines, including the [Default Clinical Pipeline](Default-Clinical-Pipeline).  
+- Create your own [piper files](Piper-Files) to build custom pipelines.  
+- Run piper files using a [GUI](Piper-File-Submitter), from the command line(Shell-Scripts#runpiperfilesh), or [programmatically](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PipelineBuilder.java).
 
 [Basic Pipelines](#Basic-Pipelines)  
 [Partial Pipelines](#Partial-Pipelines)  
