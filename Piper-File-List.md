@@ -1,4 +1,4 @@
-# Please Note
+# Note
 
 - Several piper files are included in cTAKES that are capable of running typical pipelines, including the [Default Clinical Pipeline](Default-Clinical-Pipeline).  
 - Create your own [piper files](Piper-Files) to build custom pipelines.  
