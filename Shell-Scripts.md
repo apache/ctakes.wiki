@@ -1,4 +1,4 @@
-# Please Note
+# Note
 - Shell scripts are included in the `bin/` directory of a **cTAKES installation**  
 - These scripts can **ONLY** be run in a cTAKES installation  
 - They **cannot** be used within a source code project
