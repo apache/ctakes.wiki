@@ -18,10 +18,6 @@ For more information see [apache-artemis documentation](https://activemq.apache.
 
 For this example we will use the [Piper File Submitter](Piper-File-Submitter).  You can also run the example using a [shell script](Shell+Scripts#runpiperfilesh) with a cTAKES installation if you prefer.
 
-1. You can start the Piper File Submitter in an IDE with the configuration below.
-
-![](images/PiperRunnerGui_config.png)
-
 1. Start the Piper File Submitter.  
   - You should see the GUI.  
 ![](images/PiperSubmitter1.png)
