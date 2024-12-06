@@ -1,9 +1,11 @@
-### Word
+### WordToken
 
 <details>
 <summary>Differentiates a token as being a word rather than a punctuation, symbol, newline, contraction, or number. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.WordToken</summary>
 
-**Parent Name:** BaseToken
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```BaseToken```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -13,12 +15,14 @@
 | canonicalForm |  | uima.cas.String |  |
 </details>
 
-### Base
+### BaseToken
 
 <details>
 <summary>A supertype for tokens subsuming word, punctuation, symbol, newline, contraction, or number. Includes parts of speech, which are grammatical categories, e.g., noun (NN) or preposition (IN) that use Penn Treebank tags with a few additions. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.BaseToken</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -28,14 +32,16 @@
 | lemmaEntries |  | uima.cas.FSList | Lemma |
 </details>
 
-### Contraction
+### ContractionToken
 
 <details>
 <summary>Differentiates a token as being a contraction rather than a punctuation, symbol, newline, word, or number. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.ContractionToken</summary>
 
-**Parent Name:** BaseToken
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```BaseToken```
+
+No variables specific to this type.
 
 </details>
 
@@ -44,7 +50,9 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: org.apache.ctakes.typesystem.type.DocumentID, but its supertype changed to uima.cas.TOP</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.structured```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -56,7 +64,9 @@ No <features> found in this section.
 <details>
 <summary>Can specify a prefix to a document ID. Useful for directory tree retention.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.structured```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -68,7 +78,9 @@ No <features> found in this section.
 <details>
 <summary>Can specify the full path to a document source. Useful for directory retention.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.structured```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -80,7 +92,9 @@ No <features> found in this section.
 <details>
 <summary>Stores a lemma (canonical form of a token). Inherits from uima.cas.TOP, allowing for reuse of standardized forms across the CAS. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.Lemma</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -88,23 +102,27 @@ No <features> found in this section.
 | posTag |  | uima.cas.String |  |
 </details>
 
-### Newline
+### NewlineToken
 
 <details>
 <summary>Differentiates a token as being a newline rather than a punctuation, symbol, contraction, word, or number. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.NewlineToken</summary>
 
-**Parent Name:** BaseToken
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```BaseToken```
+
+No variables specific to this type.
 
 </details>
 
-### Num
+### NumToken
 
 <details>
 <summary>Differentiates a token as being a number rather than a punctuation, symbol, newline, word, or contraction. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.NumToken</summary>
 
-**Parent Name:** BaseToken
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```BaseToken```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -116,7 +134,9 @@ No <features> found in this section.
 <details>
 <summary>Ontologies (e.g., SNOMED-CT) provide an expert semantic representation for concepts. They typically assign a code to a concept and normalize across various textual representations of that concept. IdentifiedAnnotation and Elements may point to these normalized concept representations to indicate clinical concepts. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.OntologyConcept</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -128,14 +148,16 @@ No <features> found in this section.
 | disambiguated | Word Sense disambiguation: if this named entity is assigned multiple ontologyConcepts, then the OntologyConcept with disambiguated=true is the most likely sense | uima.cas.Boolean |  |
 </details>
 
-### Punctuation
+### PunctuationToken
 
 <details>
 <summary>Differentiates a token as being punctuation rather than a contraction, symbol, newline, word, or number. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.PunctuationToken</summary>
 
-**Parent Name:** BaseToken
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```BaseToken```
+
+No variables specific to this type.
 
 </details>
 
@@ -144,7 +166,9 @@ No <features> found in this section.
 <details>
 <summary>A section of a clinical text, e.g., Diagnosis, Current Medications, Problem List. Different segments often have differing sublanguages and clinical relevance. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.Segment</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textspan```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -158,7 +182,9 @@ No <features> found in this section.
 <details>
 <summary>Sentences may or may not be fully-formed and grammatical. They form the unit of analysis for some downstream components (e.g., constituency parsers). Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.Sentence</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textspan```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -166,14 +192,16 @@ No <features> found in this section.
 | segmentId |  | uima.cas.String |  |
 </details>
 
-### Symbol
+### SymbolToken
 
 <details>
 <summary>Differentiates a token as being a symbol rather than a punctuation, contraction, newline, word, or number. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.SymbolToken</summary>
 
-**Parent Name:** BaseToken
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```BaseToken```
+
+No variables specific to this type.
 
 </details>
 
@@ -182,7 +210,9 @@ No <features> found in this section.
 <details>
 <summary>Concepts in the Unified Medical Language System (UMLS) Metathesaurus have a concept unique identifier (CUI) and a type unique identifier (TUI, i.e., semantic type) which are curated, normalized codes. For example, "pain" would have a cui=C0030193 and tui=T184. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.UmlsConcept</summary>
 
-**Parent Name:** OntologyConcept
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```OntologyConcept```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -196,7 +226,9 @@ No <features> found in this section.
 <details>
 <summary>Chunks are syntactic groupings of tokens, and are the results of a shallow parser (chunker). Possible chunkTypes follow Penn Treebank guidelines, e.g., noun phrase (NP) or prepositional phrase (PP) Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.Chunk</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -208,9 +240,11 @@ No <features> found in this section.
 <details>
 <summary>A noun phrase Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.NP</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -219,9 +253,11 @@ No <features> found in this section.
 <details>
 <summary>An adjective phrase Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.ADJP</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -230,9 +266,11 @@ No <features> found in this section.
 <details>
 <summary>An adverb phrase Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.ADVP</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -241,9 +279,11 @@ No <features> found in this section.
 <details>
 <summary>A phrase-level conjunction Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.CONJP</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -252,9 +292,11 @@ No <features> found in this section.
 <details>
 <summary>An interjection Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.INTJ</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -263,9 +305,11 @@ No <features> found in this section.
 <details>
 <summary>A list item, usually intra-sentential Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.LST</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -274,9 +318,11 @@ No <features> found in this section.
 <details>
 <summary>A prepositional phrase Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.PP</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -285,9 +331,11 @@ No <features> found in this section.
 <details>
 <summary>A particle, e.g., "out" in "rule out" Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.PRT</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -296,9 +344,11 @@ No <features> found in this section.
 <details>
 <summary>A subordinate clause Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.SBAR</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -307,9 +357,11 @@ No <features> found in this section.
 <details>
 <summary>An unlike coordinating phrase, e.g., a NP and a PP conjoined via "and" Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.UCP</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -318,9 +370,11 @@ No <features> found in this section.
 <details>
 <summary>A verb phrase Equivalent to cTAKES: edu.mayo.bmi.uima.chunker.type.VP</summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -329,9 +383,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** Chunk
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```Chunk```
+
+No variables specific to this type.
 
 </details>
 
@@ -340,9 +396,11 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: edu.mayo.bmi.uima.cdt.type.RomanNumeralAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -351,9 +409,11 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: edu.mayo.bmi.uima.cdt.type.FractionAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -362,9 +422,11 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: edu.mayo.bmi.uima.cdt.type.DateAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -373,9 +435,11 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: edu.mayo.bmi.uima.cdt.type.TimeAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -384,9 +448,11 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: edu.mayo.bmi.uima.cdt.type.RangeAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -395,9 +461,11 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: edu.mayo.bmi.uima.cdt.type.MeasurementAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -406,9 +474,11 @@ No <features> found in this section.
 <details>
 <summary>Equivalent to cTAKES: edu.mayo.bmi.uima.cdt.type.PersonTitleAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -417,7 +487,9 @@ No <features> found in this section.
 <details>
 <summary>Contextual information of an entity. Equivalent to cTAKES: edu.mayo.bmi.uima.context.type.ContextAnnotation</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```IdentifiedAnnotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -430,9 +502,11 @@ No <features> found in this section.
 <details>
 <summary>Defines a window within which dictionary terms may match. An auxiliary spanned type. Equivalent to cTAKES: edu.mayo.bmi.uima.lookup.type.LookupWindowAnnotation</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textspan```
 
-No <features> found in this section.
+**Parent Type:** ```Annotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -441,7 +515,9 @@ No <features> found in this section.
 <details>
 <summary>Means by which the medication was taken or administered. Value set includes Topical, Enteral_Oral, Parenteral_Intravenous, Other, undetermined, etc.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -453,7 +529,9 @@ No <features> found in this section.
 <details>
 <summary>Form of this medication. Value set includes tablet, capsule, liquid, inhalant, gel, other, etc.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -465,7 +543,9 @@ No <features> found in this section.
 <details>
 <summary>Strength indicates the strength number and unit of the prescribed drug. E.g. "5 mg" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -478,7 +558,9 @@ No <features> found in this section.
 <details>
 <summary>The amount of time after which a medication should stop being used, e.g., "2 weeks" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -490,7 +572,9 @@ No <features> found in this section.
 <details>
 <summary>Dosage indicates how much of a prescribed drug should be taken. E.g. "one" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -502,7 +586,9 @@ No <features> found in this section.
 <details>
 <summary>How often a medication should be used. e.g., BID or b.i.d. or "twice-a-day" would have a number=2 and unit=day.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -515,7 +601,9 @@ No <features> found in this section.
 <details>
 <summary>Status refers to the whether the medication is currently being taken or not. Value set: start, stop, increase, decrease, no change.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -527,7 +615,9 @@ No <features> found in this section.
 <details>
 <summary>Corresponds to the UMLS Devices semantic group: medical device and research device. Example: arterial line has a Medical Device semantic type. This is qualifying information on how a procedure was done.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -539,7 +629,9 @@ No <features> found in this section.
 <details>
 <summary>The way or the equipment used to give or administration something (medication, test). This corresponds to the Procedures UMLS semantic group. More qualifying information on how the procedure was done.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -551,7 +643,9 @@ No <features> found in this section.
 <details>
 <summary>An indicator to warn that the laboratory test result has changed significantly from the previous identical laboratory test result.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -563,7 +657,9 @@ No <features> found in this section.
 <details>
 <summary>Quantitative results of a laboratory, with number and unit.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -576,7 +672,9 @@ No <features> found in this section.
 <details>
 <summary>Holds a narrative (i.e. string) reference range</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -588,7 +686,9 @@ No <features> found in this section.
 <details>
 <summary>The proximity of the location in anatomical terms (distal, proximal, superior, anterior and etc.). This is finer-grained to allow combinations of values.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -600,7 +700,9 @@ No <features> found in this section.
 <details>
 <summary>Value set: unmarked (default), left, right, bilateral</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -612,7 +714,9 @@ No <features> found in this section.
 <details>
 <summary>An indication of progress or decline of a condition. Value set: unmarked (default), changed, increased, decreased, improved, worsened, resolved</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -624,7 +728,9 @@ No <features> found in this section.
 <details>
 <summary>An explicitly-mentioned indication of the seriousness of a condition. Value Set: unmarked (default), severe, moderate, slight</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -636,7 +742,9 @@ No <features> found in this section.
 <details>
 <summary>A body part or area, corresponding to the UMLS semantic group of Anatomy. An Entity based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** Entity
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Entity```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -649,7 +757,9 @@ No <features> found in this section.
 <details>
 <summary>This is an Event from the UMLS semantic group of Chemicals and Drugs, pruned by RxNORM source. Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** Event
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Event```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -678,7 +788,9 @@ No <features> found in this section.
 <details>
 <summary>This is an Event from the UMLS semantic group of Procedures (except that Laboratory procedures are separate). Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** Event
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Event```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -706,7 +818,9 @@ No <features> found in this section.
 <details>
 <summary>This is an Event from the UMLS semantic group of Sign or Symptom. Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** Event
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Event```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -728,7 +842,9 @@ No <features> found in this section.
 <details>
 <summary>This is an Event from the UMLS semantic group of Disorders (except that Sign and Symptom types are separate). Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** Event
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Event```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -750,7 +866,9 @@ No <features> found in this section.
 <details>
 <summary>This is an Event from the UMLS semantic group of Laboratory Procedures. Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** Event
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Event```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -766,7 +884,9 @@ No <features> found in this section.
 <details>
 <summary>A basic semantic unit that refers to something in the real world, including Entities, Events, Attributes, Dates. Element inherits from uima.cas.TOP to combine textual mentions of these real-world objects.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -788,7 +908,9 @@ No <features> found in this section.
 <details>
 <summary>A normalized form for Time annotations. Inherits from Element, but some fields may be unused.</summary>
 
-**Parent Name:** Element
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Element```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -800,7 +922,9 @@ No <features> found in this section.
 <details>
 <summary>A normalized form for dates, namely with day, month, and year. A subtype of Element but may not use all inherited attributes.</summary>
 
-**Parent Name:** Element
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Element```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -814,7 +938,9 @@ No <features> found in this section.
 <details>
 <summary>A real-world event; similar to Entity, but may bear some temporal properties and relationships. In the constrained clinical context, many concepts are discussed as instances with some temporal component, e.g., Medications, Labs.</summary>
 
-**Parent Name:** Element
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Element```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -826,9 +952,11 @@ No <features> found in this section.
 <details>
 <summary>A real-world entity such as a body part. For example, multiple Procedures may have the same AnatomicalSite entity for their locations.</summary>
 
-**Parent Name:** Element
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
 
-No <features> found in this section.
+**Parent Type:** ```Element```
+
+No variables specific to this type.
 
 </details>
 
@@ -837,9 +965,11 @@ No <features> found in this section.
 <details>
 <summary>The semantic encapsulation of a modifer. E.g., for Clinical Elements, Attributes may be used to specify Body Side for a Procedure.</summary>
 
-**Parent Name:** Element
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
 
-No <features> found in this section.
+**Parent Type:** ```Element```
+
+No variables specific to this type.
 
 </details>
 
@@ -848,7 +978,9 @@ No <features> found in this section.
 <details>
 <summary>A set of mostly temporal properties that are unique to Events.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -867,7 +999,9 @@ No <features> found in this section.
 <details>
 <summary>A superclass for semantic relationships between Elements. For example, one might consider TemporalRelations or UMLSRelations between a Medication and a Disorder. The "category" feature indicates what kind of relation it is.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -885,7 +1019,9 @@ No <features> found in this section.
 <details>
 <summary>Relations are like lines connecting two or more endpoints. RelationArguments are used as endpoints that are text spans via the "argument" feature. The directed relations should specify a "role" feature.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -900,7 +1036,9 @@ No <features> found in this section.
 <details>
 <summary>A super-type for relationships between two spans of text.</summary>
 
-**Parent Name:** Relation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
+
+**Parent Type:** ```Relation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -913,7 +1051,9 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** Relation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
+
+**Parent Type:** ```Relation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -925,9 +1065,11 @@ No <features> found in this section.
 <details>
 <summary>A biomedical relationship between two spans of text that have been mapped to UMLS concepts. Inherits "category" from Relation, with values such as affects, causes, complicates, contraindicates, degree_of, etc.</summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -936,9 +1078,11 @@ No <features> found in this section.
 <details>
 <summary>A coreference pair, with antecedent as arg1 and anaphor as arg2</summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -947,7 +1091,9 @@ No <features> found in this section.
 <details>
 <summary>A super-type referring to real-world semantic relationships, e.g., TemporalRelations between two Events.</summary>
 
-**Parent Name:** Relation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
+
+**Parent Type:** ```Relation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -960,7 +1106,9 @@ No <features> found in this section.
 <details>
 <summary>A real-world relationship between an Element and an Attribute.</summary>
 
-**Parent Name:** Relation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
+
+**Parent Type:** ```Relation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -973,9 +1121,11 @@ No <features> found in this section.
 <details>
 <summary>Based on ISO TimeML's TLINK.</summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -984,9 +1134,11 @@ No <features> found in this section.
 <details>
 <summary>A UMLS relation between clinical elements.</summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -995,9 +1147,11 @@ No <features> found in this section.
 <details>
 <summary>A UMLS relation between clinical elements.</summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1006,9 +1160,11 @@ No <features> found in this section.
 <details>
 <summary>A UMLS relation between clinical elements.</summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1017,9 +1173,11 @@ No <features> found in this section.
 <details>
 <summary>A UMLS relation between clinical elements.</summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1028,9 +1186,11 @@ No <features> found in this section.
 <details>
 <summary>A UMLS relation between an attribute and an entity/event.</summary>
 
-**Parent Name:** AttributeRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```AttributeRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1039,9 +1199,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1050,9 +1212,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1061,9 +1225,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1072,9 +1238,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1083,9 +1251,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1094,9 +1264,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1105,9 +1277,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1116,9 +1290,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1127,9 +1303,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1138,9 +1316,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1149,9 +1329,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1160,9 +1342,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1171,9 +1355,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1182,9 +1368,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1193,9 +1381,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** ElementRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```ElementRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1204,9 +1394,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1215,9 +1407,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1226,9 +1420,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1237,9 +1433,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1248,9 +1446,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1259,9 +1459,11 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1270,9 +1472,11 @@ No <features> found in this section.
 <details>
 <summary>A UMLS relation between clinical elements.</summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1281,9 +1485,11 @@ No <features> found in this section.
 <details>
 <summary>A UMLS relation between clinical elements.</summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1292,7 +1498,9 @@ No <features> found in this section.
 <details>
 <summary>Demographic information about the patient in a clinical document. Typically comes from structured metadata.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.structured```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1311,7 +1519,9 @@ No <features> found in this section.
 <details>
 <summary>Information about the caregiving setting for the clinical document. Typically comes from structured metadata.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.structured```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1333,7 +1543,9 @@ No <features> found in this section.
 <details>
 <summary>Structured data that captures information about the document, patient, or context of the clinical text.</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.structured```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1349,7 +1561,9 @@ No <features> found in this section.
 <details>
 <summary>A Penn Treebank-style tree node. Conforms to PTB 2.0 guidelines.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1367,7 +1581,9 @@ No <features> found in this section.
 <details>
 <summary>A Penn Treebank Node; as a terminal, there is an associated word, and the index of the word is a feature.</summary>
 
-**Parent Name:** TreebankNode
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```TreebankNode```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1380,7 +1596,9 @@ No <features> found in this section.
 <details>
 <summary>A Penn Treebank Node; as the top node, this stores the whole subsumed sentence's parse tree as a string. It also stores all the terminals, allowing for traversal of the tree bottom-up (top-down is implied through the TreebankNode's 'children' attribute).</summary>
 
-**Parent Name:** TreebankNode
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```TreebankNode```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1393,7 +1611,9 @@ No <features> found in this section.
 <details>
 <summary>A dependency parser node in the CONLL-X format, namely, where each node is a token with 10 fields.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1414,9 +1634,11 @@ No <features> found in this section.
 <details>
 <summary>Stanford dependencies provide a representation of grammatical relations between words in a sentence. Stanford dependencies are triplets: name of the relation, governor and dependent.</summary>
 
-**Parent Name:** BinaryTextRelation
+**Package Name:** ```org.apache.ctakes.typesystem.type.syntax```
 
-No <features> found in this section.
+**Parent Type:** ```BinaryTextRelation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1425,7 +1647,9 @@ No <features> found in this section.
 <details>
 <summary>Any span of text that has been discovered or flagged for some reason, such as a Named Entity. Allows for mapping to an ontology. Generalized from cTAKES: org.apache.ctakes.typesystem.type.IdentifiedAnnotation.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1450,7 +1674,9 @@ No <features> found in this section.
 <details>
 <summary>A cue phrase indicating potential negation, uncertainty, or conditional</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.temporary.assertion```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1466,7 +1692,9 @@ No <features> found in this section.
 <details>
 <summary>A text string (IdentifiedAnnotation) that refers to an Entity.</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```IdentifiedAnnotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1478,7 +1706,9 @@ No <features> found in this section.
 <details>
 <summary>A text string (IdentifiedAnnotation) that refers to an Event.</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```IdentifiedAnnotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1490,7 +1720,9 @@ No <features> found in this section.
 <details>
 <summary>Deprecated. As of cTAKEs 3.1, see org.apache.ctakes.typesystem.type.textsem.MedicationMention.</summary>
 
-**Parent Name:** EventMention
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```EventMention```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1510,7 +1742,9 @@ No <features> found in this section.
 <details>
 <summary>A text string (IdentifiedAnnotation) that refers to a Time (i.e., TIMEX3).</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```IdentifiedAnnotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1524,7 +1758,9 @@ No <features> found in this section.
 <details>
 <summary>A text string (IdentifiedAnnotation) that refers to an Attribute.</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```IdentifiedAnnotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1537,7 +1773,9 @@ No <features> found in this section.
 <details>
 <summary>Predicates are typically verbs and may participate in SemanticRoleRelations. Follows PropBank standards with a few clinical additions.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1550,7 +1788,9 @@ No <features> found in this section.
 <details>
 <summary>SemanticArguments are used for predicate-argument structures (SemanticRoleRelations). The "label" features should contain the type of semantic role (e.g., ARG0, ARGM) that this argument has w.r.t. the predicate.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1563,7 +1803,9 @@ No <features> found in this section.
 <details>
 <summary>Predicate-argument structure used for semantic role labeling output.</summary>
 
-**Parent Name:** Relation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Relation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1576,9 +1818,11 @@ No <features> found in this section.
 <details>
 <summary>A text span corresponding to a paragraph, typically containing multiple sentences.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textspan```
 
-No <features> found in this section.
+**Parent Type:** ```Annotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1587,7 +1831,9 @@ No <features> found in this section.
 <details>
 <summary>A semi-structured text span, containing other Annotations (typically Sentences, other Lists, etc).</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textspan```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1600,9 +1846,11 @@ No <features> found in this section.
 <details>
 <summary>A text span corresponding to a list entry, typically a single line in a multiline List.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textspan```
 
-No <features> found in this section.
+**Parent Type:** ```Annotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -1611,7 +1859,9 @@ No <features> found in this section.
 <details>
 <summary>An Attribute-Value tuple. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.Property</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.util```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1624,7 +1874,9 @@ No <features> found in this section.
 <details>
 <summary>A brute force "hash" that stores multiple Pairs in a list. Equivalent to cTAKES: edu.mayo.bmi.uima.core.type.Properties</summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.util```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1636,9 +1888,11 @@ No <features> found in this section.
 <details>
 <summary>A brute force probability distribution for discrete variables.</summary>
 
-**Parent Name:** Pairs
+**Package Name:** ```org.apache.ctakes.typesystem.type.util```
 
-No <features> found in this section.
+**Parent Type:** ```Pairs```
+
+No variables specific to this type.
 
 </details>
 
@@ -1647,7 +1901,9 @@ No <features> found in this section.
 <details>
 <summary></summary>
 
-**Parent Name:** TOP
+**Package Name:** ```org.apache.ctakes.typesystem.type.structured```
+
+**Parent Type:** ```TOP```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1659,9 +1915,11 @@ No <features> found in this section.
 <details>
 <summary>Means by which the medication was taken or administered. Value set includes Topical, Enteral_Oral, Parenteral_Intravenous, Other, undetermined, etc.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1670,9 +1928,11 @@ No <features> found in this section.
 <details>
 <summary>Form of this medication. Value set includes tablet, capsule, liquid, inhalant, gel, other, etc.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1681,9 +1941,11 @@ No <features> found in this section.
 <details>
 <summary>Strength indicates the strength number and unit of the prescribed drug. E.g. "5 mg" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1692,9 +1954,11 @@ No <features> found in this section.
 <details>
 <summary>The amount of time after which a medication should stop being used, e.g., "2 weeks" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1703,9 +1967,11 @@ No <features> found in this section.
 <details>
 <summary>Dosage indicates how much of a prescribed drug should be taken. E.g. "one" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1714,9 +1980,11 @@ No <features> found in this section.
 <details>
 <summary>How often a medication should be used. e.g., BID or b.i.d. or "twice-a-day" would have a number=2 and unit=day.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1725,9 +1993,11 @@ No <features> found in this section.
 <details>
 <summary>Status refers to the whether the medication is currently being taken or not. Value set: start, stop, increase, decrease, no change.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1736,9 +2006,11 @@ No <features> found in this section.
 <details>
 <summary>Corresponds to the UMLS Devices semantic group: medical device and research device. Example: arterial line has a Medical Device semantic type. This is qualifying information on how a procedure was done.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1747,9 +2019,11 @@ No <features> found in this section.
 <details>
 <summary>The way or the equipment used to give or administration something (medication, test). This corresponds to the Procedures UMLS semantic group. More qualifying information on how the procedure was done.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1758,9 +2032,11 @@ No <features> found in this section.
 <details>
 <summary>An indicator to warn that the laboratory test result has changed significantly from the previous identical laboratory test result.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1769,9 +2045,11 @@ No <features> found in this section.
 <details>
 <summary>Quantitative results of a laboratory, with number and unit.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1780,9 +2058,11 @@ No <features> found in this section.
 <details>
 <summary>Holds a narrative (i.e. string) reference range</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1791,9 +2071,11 @@ No <features> found in this section.
 <details>
 <summary>The proximity of the location in anatomical terms (distal, proximal, superior, anterior and etc.). This is finer-grained to allow combinations of values.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1802,9 +2084,11 @@ No <features> found in this section.
 <details>
 <summary>Value set: unmarked (default), left, right, bilateral</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1813,9 +2097,11 @@ No <features> found in this section.
 <details>
 <summary>An indication of progress or decline of a condition. Value set: unmarked (default), changed, increased, decreased, improved, worsened, resolved</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1824,9 +2110,11 @@ No <features> found in this section.
 <details>
 <summary>An explicitly-mentioned indication of the seriousness of a condition. Value Set: unmarked (default), severe, moderate, slight</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -1835,7 +2123,9 @@ No <features> found in this section.
 <details>
 <summary>Used to indicate that a procedure or assertion did not occur or does not exist. If indicated, negation is present and polarity should be -1. If not indicated, negation is not present and polarity should be +1 by default.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1847,7 +2137,9 @@ No <features> found in this section.
 <details>
 <summary>The Conditional modifier refers to mentions which could exist under certain circumstances. If indicated, there are conditions under which an associated Named Entity mention might not be truly asserted.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1859,7 +2151,9 @@ No <features> found in this section.
 <details>
 <summary>An introduction of a measure of doubt into a statement. If indicated, there is uncertainty.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1871,7 +2165,9 @@ No <features> found in this section.
 <details>
 <summary>The Generic modifier indicates that a named entity mention is generic, i.e., not related to the instance of a disorder, sign/symptom, etc.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1883,7 +2179,9 @@ No <features> found in this section.
 <details>
 <summary>The person the observation is on, i.e., a Person mention. This modifier refers to the entity experiencing the disorder.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1895,7 +2193,9 @@ No <features> found in this section.
 <details>
 <summary>An indication of explicit mentioning of a past history. The indicator captures only very explicit mentions of historicity.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1907,7 +2207,9 @@ No <features> found in this section.
 <details>
 <summary>Test result interpretations organized in a valued list e.g., "rare cells seen" or "few cells seen" in urinalysis, now combined with very_abnormal and abnormal.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1919,7 +2221,9 @@ No <features> found in this section.
 <details>
 <summary>Indication of whether the medication is mentioned in the context of Allergies.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1931,7 +2235,9 @@ No <features> found in this section.
 <details>
 <summary>Signals that the lab value was estimated, e.g., "GFR (estimated): 81". True means that there is an indicator signalling that there was an estimation of the value.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```Modifier```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1943,7 +2249,9 @@ No <features> found in this section.
 <details>
 <summary>A text string that refers to a (AnatomicalSite) Entity. A body part or area, corresponding to the UMLS semantic group of Anatomy. Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** EntityMention
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```EntityMention```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1956,7 +2264,9 @@ No <features> found in this section.
 <details>
 <summary>A text string that refers to a (Medication) Event. This is an Event from the UMLS semantic group of Chemicals and Drugs, pruned by RxNORM source. Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** EventMention
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```EventMention```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -1986,7 +2296,9 @@ No <features> found in this section.
 <details>
 <summary>A text string that refers to a (Procedure) Event. This is from the UMLS semantic group of Procedures (except that Laboratory procedures are separate). Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** EventMention
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```EventMention```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2014,7 +2326,9 @@ No <features> found in this section.
 <details>
 <summary>A text string that refers to a (SignSymptom) Event. This is from the UMLS semantic group of Sign or Symptom. Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** EventMention
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```EventMention```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2036,7 +2350,9 @@ No <features> found in this section.
 <details>
 <summary>A text string that refers to a (DiseaseDisorder) Event. This is from the UMLS semantic group of Disorders (except that Sign and Symptom types are separate). Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** EventMention
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```EventMention```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2059,7 +2375,9 @@ No <features> found in this section.
 <details>
 <summary>A text string that refers to a (Lab) Event. This is from the UMLS semantic group of Laboratory Procedures. Based on generic Clinical Element Models (CEMs)</summary>
 
-**Parent Name:** EventMention
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
+
+**Parent Type:** ```EventMention```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2075,9 +2393,11 @@ No <features> found in this section.
 <details>
 <summary>A type for representing text spans that can potentially be linked together via coreference.</summary>
 
-**Parent Name:** IdentifiedAnnotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```IdentifiedAnnotation```
+
+No variables specific to this type.
 
 </details>
 
@@ -2086,7 +2406,9 @@ No <features> found in this section.
 <details>
 <summary>A relation between a chain relation and an identified annotation mention. Useful for relating a new mention to a collection of previous mentions, e.g., in coreference resolution.</summary>
 
-**Parent Name:** Relation
+**Package Name:** ```org.apache.ctakes.typesystem.type.relation```
+
+**Parent Type:** ```Relation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2099,7 +2421,9 @@ No <features> found in this section.
 <details>
 <summary>An annotation within a text span for an Episode.</summary>
 
-**Parent Name:** Annotation
+**Package Name:** ```org.apache.ctakes.typesystem.type.textspan```
+
+**Parent Type:** ```Annotation```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2111,7 +2435,9 @@ No <features> found in this section.
 <details>
 <summary>How many Medication or Procedure Dosage expressions. e.g. "one" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2123,7 +2449,9 @@ No <features> found in this section.
 <details>
 <summary>Dose indicates the 'strength' number and unit of a medication or procedure. e.g. 5 mg, 100 cGy, etc.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2136,7 +2464,9 @@ No <features> found in this section.
 <details>
 <summary>Indicates the total dose number and unit of a medication or procedure. e.g. Two 5mg tabs = 10mg.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2149,7 +2479,9 @@ No <features> found in this section.
 <details>
 <summary>Form of a medication or procedure. e.g. tablet, brachytherapy, etc.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2161,7 +2493,9 @@ No <features> found in this section.
 <details>
 <summary>Means by which the medication or procedure was taken or administered. e.g. Oral, beam path, etc.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2173,7 +2507,9 @@ No <features> found in this section.
 <details>
 <summary>How often a Medication or Procedure should occur. e.g., BID or b.i.d. or "twice-a-day" would have a number=2 and unit=day.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2186,7 +2522,9 @@ No <features> found in this section.
 <details>
 <summary>Amount of time over which a medication or procedure should occur. e.g. 2 weeks</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2199,7 +2537,9 @@ No <features> found in this section.
 <details>
 <summary>Does this Medication or Procedure represent a change in state. e.g. start of use, increase of strength, no change.</summary>
 
-**Parent Name:** Attribute
+**Package Name:** ```org.apache.ctakes.typesystem.type.refsem```
+
+**Parent Type:** ```Attribute```
 
 | Feature Name | Description | Type | Element Type |
 | --- | --- | --- | --- |
@@ -2211,9 +2551,11 @@ No <features> found in this section.
 <details>
 <summary>How many Medication or Procedure Dosage expressions. e.g. "one" in "one 5 mg tablet twice-a-day for 2 weeks"</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -2222,9 +2564,11 @@ No <features> found in this section.
 <details>
 <summary>Dose indicates the 'strength' number and unit of a medication or procedure. e.g. 5 mg, 100 cGy, etc.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -2233,9 +2577,11 @@ No <features> found in this section.
 <details>
 <summary>Indicates the total dose number and unit of a medication or procedure. e.g. Two 5mg tabs = 10mg.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -2244,9 +2590,11 @@ No <features> found in this section.
 <details>
 <summary>Form of a medication or procedure. e.g. tablet, brachytherapy, etc.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -2255,9 +2603,11 @@ No <features> found in this section.
 <details>
 <summary>Means by which the medication or procedure was taken or administered. e.g. Oral, beam path, etc.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -2266,9 +2616,11 @@ No <features> found in this section.
 <details>
 <summary>How often a Medication or Procedure should occur. e.g., BID or b.i.d. or "twice-a-day" would have a number=2 and unit=day.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -2277,9 +2629,11 @@ No <features> found in this section.
 <details>
 <summary>Amount of time over which a medication or procedure should occur. e.g. 2 weeks</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
@@ -2288,9 +2642,11 @@ No <features> found in this section.
 <details>
 <summary>Does this Medication or Procedure represent a change in state. e.g. start of use, increase of strength, no change.</summary>
 
-**Parent Name:** Modifier
+**Package Name:** ```org.apache.ctakes.typesystem.type.textsem```
 
-No <features> found in this section.
+**Parent Type:** ```Modifier```
+
+No variables specific to this type.
 
 </details>
 
