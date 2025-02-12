@@ -70,6 +70,29 @@ Step-by-step guide
 
 This wiki contains a list of [standard piper files distributed with cTAKES](Piper+File+List).
 
+```mermaid
+graph LR;
+    A[**load**  DefaultTokenizerPipeline.piper] --> AA[**add** SimpleSegmentAnnotator]
+    A --> AB[**add** SentenceDetector]
+    A --> AC[**add** TokenizerAnnotatorPTB] 
+    B[**add**  ContextDependentTokenizerAnnotator] 
+    C[**addDescription**  POSTagger]
+    D[**load**  ChunkerSubPipe.piper] --> DA[**add** Chunker]
+    D --> DB[**addDescription** adjuster.ChunkAdjuster NP, NP 1]
+    D --> DC[**addDescription** adjuster.ChunkAdjuster NP, PP, NP 1]
+    E[**add**  DefaultJcasTermAnnotator] 
+    F[**load**  AttributeCleartkSubPipe.piper] --> FA[**addDescription** ClearNLPDependencyParserAE]
+    F --> FB[**addLogged** ClearNLPSemanticRoleLabelerAE]
+    F --> FC[**package** org.apache.ctakes.assertion.medfacts.cleartk]
+    F --> FD[**addDescription** PolarityCleartkAnalysisEngine]
+    F --> FE[**addDescription** UncertanityCleartkAnalysisEngine]
+    F --> FF[**addDescription** HistoryCleartkAnalysisEngine]
+    F --> FG[**addDescription** ConditonalCleartkAnalysisEngine]
+    F --> FH[**addDescription** GenericCleartkAnalysisEngine]
+    F --> FI[**addDescription** SubjectCleartkAnalysisEngine]
+
+```
+
 ![DefaultFastPipeline.piper](https://cwiki.apache.org/confluence/download/attachments/69405901/DefaultFastPipeline.piper.png?version=3&modificationDate=1492195144000&api=v2)
 
 Diagram 1. Piper files used in the cTAKES default Clinical Pipeline. Upper left is [DefaultFastPipeline.piper](ctakes-clinical#Default+Fast+Pipeline)
