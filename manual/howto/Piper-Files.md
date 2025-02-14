@@ -73,6 +73,7 @@ This wiki contains a list of [standard piper files distributed with cTAKES](Pipe
 ```mermaid
 graph LR;
     A[**load**  DefaultTokenizerPipeline.piper] --> AA[**add** SimpleSegmentAnnotator]
+    click AA "https://github.com/apache/ctakes/wiki/ctakes-core#single-sectionizer" "Go to Process Details"
     A --> AB[**add** SentenceDetector]
     A --> AC[**add** TokenizerAnnotatorPTB] 
     B[**add**  ContextDependentTokenizerAnnotator] 
