@@ -75,12 +75,17 @@ graph LR;
     A[**load**  DefaultTokenizerPipeline.piper] --> AA[**add** SimpleSegmentAnnotator]
     click AA "https://github.com/apache/ctakes/wiki/ctakes-core#single-sectionizer" "Go to Process Details"
     A --> AB[**add** SentenceDetector]
+    click AB "https://github.com/apache/ctakes/wiki/ctakes-core#sentence-detector" "Go to Process Details"
     A --> AC[**add** TokenizerAnnotatorPTB] 
+    click AC "https://github.com/apache/ctakes/wiki/ctakes-core#ptb-tokenizer" "Go to Process Details"
     B[**add**  ContextDependentTokenizerAnnotator] 
     C[**addDescription**  POSTagger]
     D[**load**  ChunkerSubPipe.piper] --> DA[**add** Chunker]
+    click DA "https://github.com/apache/ctakes/wiki/ctakes-chunker#chunker" "Go to Process Details"
     D --> DB[**addDescription** adjuster.ChunkAdjuster NP, NP 1]
+    click DB "https://github.com/apache/ctakes/wiki/ctakes-chunker#utilities" "Go to Process Details"
     D --> DC[**addDescription** adjuster.ChunkAdjuster NP, PP, NP 1]
+    click DC "https://github.com/apache/ctakes/wiki/ctakes-chunker#utilities" "Go to Process Details"
     E[**add**  DefaultJcasTermAnnotator] 
     F[**load**  AttributeCleartkSubPipe.piper] --> FA[**addDescription** ClearNLPDependencyParserAE]
     F --> FB[**addLogged** ClearNLPSemanticRoleLabelerAE]
