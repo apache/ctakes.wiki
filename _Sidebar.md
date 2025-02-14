@@ -19,6 +19,7 @@
 - **[Pipeline Introduction](Default-Clinical-Pipeline)**
 - [Piper File Introduction](Piper+Files)
 - [Piper File List](Piper+File+List)
+- [Piper File List Diagrams](Piper+File+List+Diagrams)
 
 ### GUI Tools
 
