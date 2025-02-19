@@ -18,3 +18,30 @@ graph TD;
         end
 end
 ```
+
+
+***
+
+
+### Degree-of and location-of relation, events,times, temporal relations, document creation time relations and core 
+### (Default Advanced Pipeline)
+```mermaid
+graph TD;
+    A[Clinical Pipeline with degree-of, location-of, events, times, temporal and event-doc creation time relations] --> B[Commands and parameters to create a default coreference processing sub-pipeline.]
+
+```
+
+***
+
+## Pipeline with coreference resolution.
+## (Default Coref Pipeline)
+```mermaid
+graph TD;
+    A[Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup. ] --> B[Commands and parameters to create a default coreference processing sub-pipeline.]
+
+```
+
+## Pipeline with coreference resolution.
+## (Default Coref Pipeline)
+
+
