@@ -129,7 +129,26 @@ graph TD;
     F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
 ```
 
+***
 
+### This is a piper file that will perform initial steps required for running a ctakes-pbj pipeline.
+## (Pbj Starter)
+```mermaid
+graph TD;
+    A[ Starting Artemis Broker Instance] --> B[ Pip the dependency packages in case your environment doesn’t have them or needs an update]
+    B --> C[Add the Finished Logger for some run statistics]
+    C --> D[Force a stop, just in case some external process is trying to stay connected]
+```
+
+***
+
+### This is a piper file that will perform final steps required for stopping a ctakes-pbj pipeline.
+## (Pbj Starter)
+```mermaid
+graph TD;
+    A[ Stop the Artemis Broker ] --> B[Add the Finished Logger for some run statistics]
+    B --> C[Force a stop, just in case some external process is trying to stay connected]
+```
 
 
 
