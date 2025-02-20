@@ -3,7 +3,6 @@
 ### Cnlpt Negation
 ```mermaid
 graph TD;
-    subgraph "Complete PBJ Pipeline"
         A[Annotation Engine wrapper for the PbjStarter] --> B[Start 2nd Ctakes Java Pipeline]
         B --> C[Pip Pbj]
         C --> D[Start PBJ Python Pipeline]
@@ -16,7 +15,6 @@ graph TD;
         subgraph final[Finalization]
             H[Create a dictionary lookup] --> I[Send jcas to Artemis Queue]
         end
-end
 ```
 
 
@@ -47,7 +45,7 @@ graph TD;
 ## (Default Fast Pipeline)
 ```mermaid
 graph TD;
-    A[Load a simple token processin] --> B[Add non-core annotators]
+    A[Start simple token processing] --> B[Add non-core annotators]
     B --> C[Add Chunkers]
     C --> D[Default fast dictionary lookup]
     D --> E[Add Cleartk Entity Attribute annotators]
@@ -57,18 +55,79 @@ graph TD;
 
 ***
 
-### Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup.
-## (Default Fast Pipeline)
+### Pipeline with degree-of and location-of relations and coreference resolution.
+## (Default Relation Coref Pipeline)
 ```mermaid
 graph TD;
-    A[Load a simple token processin] --> B[Add non-core annotators]
-    B --> C[Add Chunkers]
-    C --> D[Default fast dictionary lookup]
-    D --> E[Add Cleartk Entity Attribute annotators]
-    E --> F[Log run time stats and completion]
+    A[Pipeline with degree-of and location-of relations] --> B[Coreference resolution]
 
 ```
 
+***
+
+### Clinical Pipeline with degree-of and location-of relations.
+## (Default Relation Pipeline)
+```mermaid
+graph TD;
+    A[Default Clinical Pipeline] --> B[degree-of, relation-of Pipeline]
+
+```
+
+***
+
+### Clinical Pipeline with degree-of, location-of, events, times, temporal and event-doc creation time relations.
+## (Default Relation Temporal Pipeline)
+```mermaid
+graph TD;
+    A[Clinical Pipeline with degree-of and location-of relations] --> B[events, times, event-event, event-time and event-doc creation time relations]
+
+```
+
+***
+
+### Pipeline with events, times, temporal relations, document creation time relations and coreferences.
+## (Default Temporal Coref Pipeline)
+```mermaid
+graph TD;
+    A[Default Temporal pipeline] --> B[Coreference resolution]
+
+```
+
+***
+
+### Clinical Pipeline with events, times, event-event and event-time relations plus event-document creation time relations.
+## (Default Temporal Pipeline)
+```mermaid
+graph TD;
+    A[Clinical Pipeline] --> B[events, times, event-event, event-time and event-doc creation time relations]
+
+```
+
+
+***
+
+### Commands and parameters for a small tokenization pipeline.
+## (Default Tokenizer Pipeline)
+```mermaid
+graph TD;
+    A[Annotates Document as a single Section] --> B[Annotates Sentences based upon an OpenNLP model]
+    B --> C[Annotates Document Penn TreeBank Tokens]
+
+```
+
+***
+
+### Commands and parameters for a small tokenization pipeline with sections, paragraphs and lists.
+## (Full Tokenizer Pipeline)
+```mermaid
+graph TD;
+    A[ Annotate sections by known regex ] --> B[Annotates Sentences based upon an OpenNLP model]
+    B --> C[paragraphs are parsed using empty lines as separators]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+```
 
 
 
