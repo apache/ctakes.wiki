@@ -49,7 +49,7 @@ graph TD;
 ### (Default Coref Pipeline)
 ```mermaid
 graph TD;
-    V --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
     W --> X[Deterministic Markable Annotator]
 
 ```
@@ -203,7 +203,7 @@ graph TD;
 ## (Full Tokenizer Pipeline)
 ```mermaid
 graph TD;
-    A[Annotates Document Sections by detecting Section Headers using Regular Expressions provided in a Bar-Separated-Value (BSV) File] --> B[Annotates Sentences based upon an OpenNLP model]
+    A[Annotates Document Sections by detecting Section Headers using Regular Expressions provided in a Bar-Separated-Value bsv File] --> B[Annotates Sentences based upon an OpenNLP model]
     B --> C[paragraphs are parsed using empty lines as separators]
     C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
     D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
