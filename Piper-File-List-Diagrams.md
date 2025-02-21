@@ -1,31 +1,45 @@
-## Clinical NLP Transformers
+# Clinical NLP Transformers
 
-### Cnlpt Negation
+## This is an example piper file that will spin up a complete pbj pipeline.
+### (Cnlpt Negation)
 ```mermaid
 graph TD;
-        A[Annotation Engine wrapper for the PbjStarter] --> B[Start 2nd Ctakes Java Pipeline]
-        B --> C[Pip Pbj]
-        C --> D[Start PBJ Python Pipeline]
-        D --> DefaultTokenizerPipeline
-        subgraph DefaultTokenizerPipeline[Text Processing]
-            E[Discover Sections] --> F[Sentence Detector]
-            F --> G[Identify Tokens]
-        end
-        DefaultTokenizerPipeline --> final
-        subgraph final[Finalization]
-            H[Create a dictionary lookup] --> I[Send jcas to Artemis Queue]
-        end
+        A[ArtemisStopper] --> B[Add the Finished Logger for some run statistics]
+        B --> C[Forcibly Exits cTAKES]
+        C --> D[Starts a new instance of cTAKES with the given piper parameters]
+        D --> E[Will pip a specified python package]
+        E --> F[Starts a Python process with the given parameters]
+        F --> G[Single Sectionizer]
+        G --> H[Sentence Detector]
+        H --> I[PTB Tokenizer]
+        I --> J[Fast dictionary lookup]
+        J --> K[Send jcas to Artemis Queue]
 ```
 
-
 ***
-
 
 ## Degree-of and location-of relation, events,times, temporal relations, document creation time relations and core 
 ### (Default Advanced Pipeline)
 ```mermaid
 graph TD;
-    A[Clinical Pipeline with degree-of, location-of, events, times, temporal and event-doc creation time relations] --> B[Commands and parameters to create a default coreference processing sub-pipeline.]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
+    I --> J[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    J --> K[Part of Speech Tagger]
+    K --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Degree of Annotator]
+    P --> Q[Location of Annotator]
+    Q --> R[Event Annotator]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Annotates Temporal Events]
+    U --> V[Creates Event - Event TLinks]
+    V --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W --> X[Deterministic Markable Annotator]
 
 ```
 
@@ -35,7 +49,8 @@ graph TD;
 ### (Default Coref Pipeline)
 ```mermaid
 graph TD;
-    A[Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup. ] --> B[Commands and parameters to create a default coreference processing sub-pipeline.]
+    V --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W --> X[Deterministic Markable Annotator]
 
 ```
 
@@ -45,11 +60,14 @@ graph TD;
 ## (Default Fast Pipeline)
 ```mermaid
 graph TD;
-    A[Start simple token processing] --> B[Add non-core annotators]
-    B --> C[Add Chunkers]
-    C --> D[Default fast dictionary lookup]
-    D --> E[Add Cleartk Entity Attribute annotators]
-    E --> F[Log run time stats and completion]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
+    I --> J[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    J --> K[Part of Speech Tagger]
+    K --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
 
 ```
 
@@ -59,7 +77,19 @@ graph TD;
 ## (Default Relation Coref Pipeline)
 ```mermaid
 graph TD;
-    A[Pipeline with degree-of and location-of relations] --> B[Coreference resolution]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
+    I --> J[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    J --> K[Part of Speech Tagger]
+    K --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Degree of Annotator]
+    P --> Q[Location of Annotator]
+    Q --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W --> X[Deterministic Markable Annotator]
 
 ```
 
@@ -69,7 +99,17 @@ graph TD;
 ## (Default Relation Pipeline)
 ```mermaid
 graph TD;
-    A[Default Clinical Pipeline] --> B[degree-of, relation-of Pipeline]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
+    I --> J[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    J --> K[Part of Speech Tagger]
+    K --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Degree of Annotator]
+    P --> Q[Location of Annotator]
 
 ```
 
@@ -79,7 +119,22 @@ graph TD;
 ## (Default Relation Temporal Pipeline)
 ```mermaid
 graph TD;
-    A[Clinical Pipeline with degree-of and location-of relations] --> B[events, times, event-event, event-time and event-doc creation time relations]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
+    I --> J[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    J --> K[Part of Speech Tagger]
+    K --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Degree of Annotator]
+    P --> Q[Location of Annotator]
+    Q --> R[Event Annotator]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Annotates Temporal Events]
+    U --> V[Creates Event - Event TLinks]
 
 ```
 
@@ -89,7 +144,21 @@ graph TD;
 ## (Default Temporal Coref Pipeline)
 ```mermaid
 graph TD;
-    A[Default Temporal pipeline] --> B[Coreference resolution]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
+    I --> J[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    J --> K[Part of Speech Tagger]
+    K --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> R[Event Annotator]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Annotates Temporal Events]
+    U --> V[Creates Event - Event TLinks]
+    V --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W --> X[Deterministic Markable Annotator]
 
 ```
 
@@ -99,7 +168,19 @@ graph TD;
 ## (Default Temporal Pipeline)
 ```mermaid
 graph TD;
-    A[Clinical Pipeline] --> B[events, times, event-event, event-time and event-doc creation time relations]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
+    I --> J[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    J --> K[Part of Speech Tagger]
+    K --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> R[Event Annotator]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Annotates Temporal Events]
+    U --> V[Creates Event - Event TLinks]
 
 ```
 
@@ -110,8 +191,9 @@ graph TD;
 ## (Default Tokenizer Pipeline)
 ```mermaid
 graph TD;
-    A[Annotates Document as a single Section] --> B[Annotates Sentences based upon an OpenNLP model]
-    B --> C[Annotates Document Penn TreeBank Tokens]
+    G[Single Sectionizer]
+    G --> H[Sentence Detector]
+    H --> I[PTB Tokenizer]
 
 ```
 
@@ -121,7 +203,7 @@ graph TD;
 ## (Full Tokenizer Pipeline)
 ```mermaid
 graph TD;
-    A[ Annotate sections by known regex ] --> B[Annotates Sentences based upon an OpenNLP model]
+    A[Annotates Document Sections by detecting Section Headers using Regular Expressions provided in a Bar-Separated-Value (BSV) File] --> B[Annotates Sentences based upon an OpenNLP model]
     B --> C[paragraphs are parsed using empty lines as separators]
     C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
     D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
