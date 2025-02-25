@@ -232,5 +232,200 @@ graph TD;
     B --> C[Force a stop, just in case some external process is trying to stay connected]
 ```
 
+***
+### ADVANCED PIPELINES
+
+### Pipeline with section, paragraph and list detection, degree-of and location-of relations ...
+## (Sectioned Advanced Pipeline)
+```mermaid
+graph TD;
+    sectionRElationtemporalpipeline
+    sectionrelationpipeline
+    sectionedfastpipeline
+    FullTokenizerPipeline
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    FUllTokenizerPipeline
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    sectionedfastpipeline
+    RelationSUbPipe
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Annotates Degree Of relations]
+    P --> Q[Annotates Location Of relations]
+    RelationSubPipe
+    sectionrelationpipeline
+    TemporalSubPipe
+    Q --> R[Annotates Temporal Events]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Creates Event - Time TLinks]
+    U --> V[Creates Event - Event TLinks]
+    TemporalSubPipe
+    sectionrelationpipeline
+    Coref
+    V --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W --> X[Deterministic Markable Annotator]
+    X --> Y[Annotates Markable Salience]
+    Y --> Z[MentionClusterCoreferenceAnnotator]
+    Coref
+
+```
+
+
+***
+
+### Pipeline with section, paragraph and list detection and coreference resolution.
+## (Sectioned Coref Pipeline)
+```mermaid
+graph TD;
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W --> X[Deterministic Markable Annotator]
+    X --> Y[Annotates Markable Salience]
+    Y --> Z[MentionClusterCoreferenceAnnotator]
+```
+
+
+***
+
+### Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists
+## (Sectioned Fast Pipeline)
+```mermaid
+graph TD;
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+```
+
+
+***
+
+### Pipeline with section, paragraph and list detection, degree-of and location-of relations and coreferences
+## (Sectioned Relation Coref Pipeline)
+```mermaid
+graph TD;
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Annotates Degree Of relations]
+    P --> Q[Annotates Location Of relations]
+    Q --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
+    W --> X[Deterministic Markable Annotator]
+    X --> Y[Annotates Markable Salience]
+    Y --> Z[MentionClusterCoreferenceAnnotator]
+```
+
+
+***
+
+### Clinical Pipeline with section, paragraph and list detection and degree-of and location-of relations
+## (Section Relation Pipeline)
+```mermaid
+graph TD;
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Annotates Degree Of relations]
+    P --> Q[Annotates Location Of relations]
+```
+
+
+***
+
+### Clinical Pipeline with sections, paragraphs, lists, degree-of, location-of, events, times, temporal and event-doc creation time relations
+## (Section Relation Temporal Pipeline)
+```mermaid
+graph TD;
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Annotates Degree Of relations]
+    P --> Q[Annotates Location Of relations]
+    Q --> R[Annotates Temporal Events]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Creates Event - Time TLinks]
+    U --> V[Creates Event - Event TLinks]
+```
+
+***
+
+### Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations.
+## (Section Temporal Coref Pipeline)
+```mermaid
+graph TD;
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> O[Annotates Modifiers and Chunks]
+    O --> P[Annotates Degree Of relations]
+    P --> Q[Annotates Location Of relations]
+    Q --> R[Annotates Temporal Events]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Creates Event - Time TLinks]
+    U --> V[Creates Event - Event TLinks]
+```
 
 
