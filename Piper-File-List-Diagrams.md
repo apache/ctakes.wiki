@@ -4,16 +4,17 @@
 ### (Cnlpt Negation)
 ```mermaid
 graph TD;
-        A[ArtemisStopper] --> B[Add the Finished Logger for some run statistics]
-        B --> C[Forcibly Exits cTAKES]
-        C --> D[Starts a new instance of cTAKES with the given piper parameters]
-        D --> E[Will pip a specified python package]
+        A[Artemis Starter] -->  D[Starts a new instance of cTAKES with the given piper parameters]
+        A --> E[Will pip a specified python package]
         E --> F[Starts a Python process with the given parameters]
         F --> G[Single Sectionizer]
         G --> H[Sentence Detector]
         H --> I[PTB Tokenizer]
         I --> J[Fast dictionary lookup]
         J --> K[Send jcas to Artemis Queue]
+        K --> L[Add the Finished Logger for some run statistics]
+        L --> M[Forcibly Exits cTAKES]
+        
 ```
 
 ***
