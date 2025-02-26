@@ -7,7 +7,7 @@ graph TD;
         A[Artemis Starter] -->  D[Starts a new instance of cTAKES with the given piper parameters]
         A --> E[Will pip a specified python package]
         E --> F[Starts a Python process with the given parameters]
-        F --> G[Single Sectionizer]
+        E --> G[Single Sectionizer]
         G --> H[Sentence Detector]
         H --> I[PTB Tokenizer]
         I --> J[Fast dictionary lookup]
