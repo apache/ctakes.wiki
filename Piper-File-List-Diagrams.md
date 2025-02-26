@@ -239,43 +239,29 @@ graph TD;
 ## (Sectioned Advanced Pipeline)
 ```mermaid
 graph TD;
-    sectionRElationtemporalpipeline
-    sectionrelationpipeline
-    sectionedfastpipeline
-    FullTokenizerPipeline
     A[Annotate sections by known regex] --> B[Sentence Detector]
     B --> C[Paragraph Annotator]
     C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
     D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
     E --> F[Fix sentences so that no sentence spans across two or more list entries]
     F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
-    FUllTokenizerPipeline
     G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
     H --> I[Annotate Parts of Speech]
     I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
     L --> M[Default fast dictionary lookup]
     M --> N[Adds Semantic Roles Relations]
-    sectionedfastpipeline
-    RelationSUbPipe
     N --> O[Annotates Modifiers and Chunks]
     O --> P[Annotates Degree Of relations]
     P --> Q[Annotates Location Of relations]
-    RelationSubPipe
-    sectionrelationpipeline
-    TemporalSubPipe
     Q --> R[Annotates Temporal Events]
     R --> S[Annotates absolute time / date Temporal expressions]
     S --> T[Annotates event relativity to document creation time]
     T --> U[Creates Event - Time TLinks]
     U --> V[Creates Event - Event TLinks]
-    TemporalSubPipe
-    sectionrelationpipeline
-    Coref
     V --> W[Adds Terminal Treebank Nodes, necessary for Coreference Markables]
     W --> X[Deterministic Markable Annotator]
     X --> Y[Annotates Markable Salience]
     Y --> Z[MentionClusterCoreferenceAnnotator]
-    Coref
 
 ```
 
@@ -403,8 +389,8 @@ graph TD;
 
 ***
 
-### Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations.
-## (Section Temporal Coref Pipeline)
+### Pipeline with section, paragraph and list detection, events, times, temporal relations and document creation time relations
+## (Sectioned Temporal Coref Pipeline)
 ```mermaid
 graph TD;
     A[Annotate sections by known regex] --> B[Sentence Detector]
@@ -428,4 +414,27 @@ graph TD;
     U --> V[Creates Event - Event TLinks]
 ```
 
+***
+
+### Clinical Pipeline with sections, paragraphs, lists, events, times, temporal and event-doc creation time relations
+## (Sectioned Temporal Pipeline)
+```mermaid
+graph TD;
+    A[Annotate sections by known regex] --> B[Sentence Detector]
+    B --> C[Paragraph Annotator]
+    C --> D[Fix sentences so that no sentence spans across two or more paragraphs]
+    D --> E[Use regular expressions created for the Pitt notes to discover formatted lists and tables]
+    E --> F[Fix sentences so that no sentence spans across two or more list entries]
+    F --> G[Now we can finally tokenize, tag parts of speech and chunk using adjusted sentences]
+    G --> H[Finds tokens based upon context. Time, Date, Roman numeral, Fraction, Range, Measurement, Person title]
+    H --> I[Annotate Parts of Speech]
+    I --> L[Annotator that generates chunks of any kind as specified by the chunker model and the chunk creator]
+    L --> M[Default fast dictionary lookup]
+    M --> N[Adds Semantic Roles Relations]
+    N --> R[Annotates Temporal Events]
+    R --> S[Annotates absolute time / date Temporal expressions]
+    S --> T[Annotates event relativity to document creation time]
+    T --> U[Creates Event - Time TLinks]
+    U --> V[Creates Event - Event TLinks]
+```
 
