@@ -15,7 +15,7 @@ Step-by-step guide
  
 2. Load a Piper File using the Open Piper File button.  (Blue folder with blue gear)
 * The contents of the selected piper file will appear in the panel on the right.
-* In the image below the [Default Clinical Pipeline](Default-Clinical-Pipeline) was selected from `\resources\org\apache\ctakes\clinical\pipeline`.
+* In the image below the [Default Clinical Pipeline](Default-Clinical-Pipeline) was selected from `resources\org\apache\ctakes\clinical\pipeline\DefaultFastPipeline.piper`.
 * If the piper loads additional piper files they can be viewed by selecting labeled tabs.
     ![](images/PiperSubmitter2.png)
 <br><br><br>
