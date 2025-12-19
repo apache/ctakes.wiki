@@ -20,6 +20,8 @@ clinical notes, discharge summaries) in various institution formats as well as o
 health-related narrative (e.g. twitter feeds), using multiple data standards (e.g. Health Level 7 (HL7),
 Clinical Document Architecture (CDA), Fast Healthcare Interoperability Resources (FHIR), SNOMED-CT, RxNORM).
 
+For more information, you can view this 2014 [introduction video](https://www.youtube.com/watch?v=TpGZIKEDYMw).
+
 cTAKES is the NLP platform for many initiatives across the world covering a variety of research purposes
 and large datasets.
 Contributors include professionals at medical and commercial institutions, NLP and Machine Learning researchers,
@@ -30,11 +32,11 @@ We encourage people from all backgrounds to get involved! (link)
 <br>
 
 ## Supported Environments
-1. **Java 17** is required to run cTAKES 6.0.0 and higher.  **Java 8 or Java 11** is required to run cTAKES 5.
-   Run this command to check your Java version:
+1. **Java 17** is required to run cTAKES 6.0.0 and higher.  **Java 8 or Java 11** is required to run cTAKES 5.  Run this command to check your Java version:
 ```
 java -version
 ```
+
 2. A license for the National Library of Medicine's [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html)
    is required to use the named entity recognition module (dictionary lookup) with the default dictionary.
 3. **Python 3** is required to use cTAKES [Python Bridge to Java (PBJ)](pbj_intro).
@@ -42,17 +44,14 @@ java -version
 ```
 python -V
 ```
-> [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using git, Java, Python, and Apache Maven.
-> You should be able to use features in your IDE instead of running commands in a terminal.
-
-<br/>
-### For developers:
-
-1. Apache **Maven 3** is required to build cTAKES. Run this to command to check your Maven version:
+4. Apache **Maven 3** is required if you are a developer and want to build cTAKES from its source code. Run this to command to check your Maven version:
 ```
 mvn -version
 ```
+
+> [!NOTE]
+> If you are using an integrated development environment (IDE), please see its documentation on using git, Java, Python, and Apache Maven.
+> You should be able to use features in your IDE instead of running commands in a terminal.
 
 <br/>
 
@@ -83,34 +82,29 @@ mvn clean compile
 3. [Download](https://sourceforge.net/projects/ctakesresources/files/sno_rx_16ab.zip) the default cTAKES dictionary zip file.
 4. Copy the contents of the zip file to the `resources/org/apache/ctakes/dictionary/lookup/fast` directory.
 
-> [!TIP]
+> [!NOTE]
 > As an alternative to steps 3 and 4, you can use the [UMLS Package Fetcher](cTAKES+UMLS+Package+Fetcher) GUI.
 > Run the class `DictionaryDownloader.java` to launch that tool, or use the `getUmlsDictionary` script if using a full build of cTAKES.
-
 5. Run the cTAKES default pipeline using the Java class `PiperFileRunner.java`. To use the [Piper File Submitter](Piper+File+Submitter) GUI, run the `PiperRunnerGui.java` class.
-
 > [!NOTE]
 > To run the cTAKES Java classes, the full Java classpath must be configured. Setting up a classpath is beyond the scope of this document.  
 > An integrated development environment (IDE) should set up the classpath for you, please see its documentation.
 
+<br>
+
 > [!IMPORTANT]
-> You cannot run scripts in the `bin/` directory within a development environment.
+> You cannot run scripts in the `bin/` directory within a development environment (the source code).
 > Within a cTAKES development environment you can run Java classes and Maven profiles, but no scripts in the `bin` directory.
 
 > [!TIP]
 > You can build your own cTAKES installation from a development environment using Apache Maven.
 > A cTAKES installation is required to run scripts in the `bin/` directory.
-
 6. Build using Apache Maven:
 ```
 mvn clean compile package
 ```
-
-> [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using Apache Maven.
-
-After packaging, there should be tar and zip files for `apache-ctakes-#.#.#.-bin` and ` apache-ctakes-#.#.#.-src` in your `ctakes-distribution/target/` directory.
-7. Unzip the `apache-ctakes-#.#.#.-bin` into a directory *outside* your cTAKES development area.
+After packaging, there should be tar and zip files for `apache-ctakes-#.#.#-bin` and ` apache-ctakes-#.#.#-src` in your `ctakes-distribution/target/` directory.
+7. Unzip the `apache-ctakes-#.#.#-bin` into a directory *outside* your cTAKES development area.
 
 
 ## More information
