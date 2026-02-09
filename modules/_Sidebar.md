@@ -1,17 +1,31 @@
 [![Apache cTAKES](images/ctakes_logo.jpg)](Home)
 
-
 ### [Home](Home)
 
 ### Code Modules
 
+- [Module Basics](Module-Basics)
+- [Essential Modules](../code/Essential-Modules.md)
+- [for Basic Pipeline](Basic-Pipeline-Modules)
+- [for Default Pipeline](Default-Pipeline-Modules)
+- [for Relations](Clinical-Relation-Modules)
+- [for Temporal Information](Temporal-Information-Modules)
+- [for Coreferences](Coreference-Information-Modules)
+
+### Creating Modules
+
+- [Manual Module Creation](Creating-Modules)
+
+### Module List
+
+- **[Modules List](Code-Modules)**
 - [ctakes-assertion](ctakes-assertion)
 - [ctakes-assertion-zoner](ctakes-assertion-zoner)
 - [ctakes-chunker](ctakes-chunker)
 - [ctakes-clinical-pipeline](ctakes-clinical-pipeline)
 - [ctakes-constituency-parser](ctakes-constituency-parser)
 - [ctakes-context-tokenizer](ctakes-context-tokenizer)
-- [ctakes-core](ctakes-core)
+- [ctakes-core](../core/ctakes-core.md)
 - [ctakes-coreference](ctakes-coreference)
 - [ctakes-dependency-parser](ctakes-dependency-parser)
 - [ctakes-dictionary-lookup](ctakes-dictionary-lookup)
@@ -41,6 +55,7 @@
 - [ctakes-ytex](ctakes-ytex)
 - [ctakes-ytex-uima](ctakes-ytex-uima)
 - [ctakes-ytex-web](ctakes-ytex-web)
+
 
 ### General
 
