@@ -13,12 +13,12 @@ Step-by-step guide
 ------------------
 
 1.  From a command-line in the cTAKES root directory, execute:   `bin\runDictionaryCreator`  
-      ![](/images/ctakes_dictionary_creator.jpg)
+      ![](images/ctakes_dictionary_creator.jpg)
     
 2.  Select a **cTAKES installation** directory.  The default directory should be correct.
 3.  Select a **UMLS installation** directory.  This is the directory containing the `META/` subdirectory (which contains [RRF files](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_006.html)). Specifically, the MRCONSO.RRF and MRSTY.RRF files are used.  
     After selecting the UMLS installation directory, the available vocabularies are gathered.  
-      ![](/images/loaded_dictionary.jpg)
+      ![](images/loaded_dictionary.jpg)
 4.  Select **Read**.  Source vocabularies contain CUIs that interest you. Selecting a vocabulary will include all CUIs that exist in that source, and all the synonyms for those CUIs from all installed vocabularies. 
 5.  Select **Record**.  The dictionary will contain target vocabulary-specific codes for any vocabularies selected here. The most likely scenario is that you want to choose a vocabulary as Source and Target. This includes the strings associated with the terms from that vocabulary and that vocabulary's specific codes. If the vocabulary is not included as a Target the Dictionary Lookup will only be able to populate the results with the UMLS CUIs, rather than the specific codes from that vocabulary.
 6.  Select **Semantic Types**.  The standard cTAKES types are selected by default. Each UMLS term is assigned a semantic type, designated by a TUI. Not all semantic types are clinical in nature. The TUIs you choose will limit the terms from Source dictionaries that will be included in your cTAKES dictionary. Semantic types outside the defaults may be of interest depending on your use case. The Dictionary Lookup uses the semantic type of a UMLS term to determine which [type of mention in the cTAKES type system](http://ctakes.apache.org/apidocs/trunk/org/apache/ctakes/typesystem/type/textsem/IdentifiedAnnotation.html) to assign to an instance of that term found in the text. If a TUI does not have a mapping to a specific cTAKES mention type, it will be assigned a type of [EntityMention](http://ctakes.apache.org/apidocs/trunk/org/apache/ctakes/typesystem/type/textsem/EntityMention.html).
